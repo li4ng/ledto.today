@@ -1,0 +1,606 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+<channel>
+<title>led to today</title>
+<link>https://ledto.today/</link>
+<description>今天的事，是怎么一路走到今天的。由公开报道自动整理，以原文为准。</description>
+<language>zh-cn</language>
+<lastBuildDate>Sun, 13 Dec 2026 03:00:00 +0800</lastBuildDate>
+<ttl>60</ttl>
+<item data-src="outlet">
+<title>比利时国王接受总理辞职，预算僵局导致政府垮台</title>
+<link>https://www.bbc.co.uk/news/articles/c9772g3v4ng6o</link>
+<guid isPermaLink="false">https://ledto.today/2026/12/13/#s-zs64yr</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
+<description>据BBC、The New York Times、France 24等 3 家媒体报道</description>
+</item>
+<item data-src="report">
+<title>霍尔木兹海峡油轮连环触雷 · 12-12</title>
+<link>https://ledto.today/e/mwkd4a/#d-2026-12-12</link>
+<guid isPermaLink="true">https://ledto.today/e/mwkd4a/#d-2026-12-12</guid>
+<pubDate>Sat, 12 Dec 2026 23:00:00 +0800</pubDate>
+<description>指责美方要求油轮隐瞒触雷以制造海峡通行假象；能源部长在伦敦要求船东和贸易商增加过航油轮</description>
+</item>
+<item data-src="report">
+<title>美联储逆势加息掀风暴 · 12-12</title>
+<link>https://ledto.today/e/cva8ud/#d-2026-12-12</link>
+<guid isPermaLink="true">https://ledto.today/e/cva8ud/#d-2026-12-12</guid>
+<pubDate>Sat, 12 Dec 2026 23:00:00 +0800</pubDate>
+<description>基本撤销对2027年美联储加息超过两次的押注</description>
+</item>
+<item data-src="report">
+<title>AI驱动极速网络入侵扩散 · 12-12</title>
+<link>https://ledto.today/e/v39f96/#d-2026-12-12</link>
+<guid isPermaLink="true">https://ledto.today/e/v39f96/#d-2026-12-12</guid>
+<pubDate>Sat, 12 Dec 2026 23:00:00 +0800</pubDate>
+<description>全美波及增至至少25州，马里兰州长宣布全州进入紧急状态</description>
+</item>
+<item data-src="report">
+<title>特斯拉与SpaceX合并终止 · 12-12</title>
+<link>https://ledto.today/e/vk333c/#d-2026-12-12</link>
+<guid isPermaLink="true">https://ledto.today/e/vk333c/#d-2026-12-12</guid>
+<pubDate>Sat, 12 Dec 2026 23:00:00 +0800</pubDate>
+<description>公开发声否认有关SpaceX与特斯拉合并的估值内幕</description>
+</item>
+<item data-src="report">
+<title>AOC宣布角逐2028参议员 · 12-12</title>
+<link>https://ledto.today/e/gnvgbp/#d-2026-12-12</link>
+<guid isPermaLink="true">https://ledto.today/e/gnvgbp/#d-2026-12-12</guid>
+<pubDate>Sat, 12 Dec 2026 23:00:00 +0800</pubDate>
+<description>纽约州总检察长詹乐霞宣布不参选并祝贺其投入选战</description>
+</item>
+<item data-src="report">
+<title>美参院放行拨款避政府停摆 · 12-11</title>
+<link>https://ledto.today/e/ncbvw8/#d-2026-12-11</link>
+<guid isPermaLink="true">https://ledto.today/e/ncbvw8/#d-2026-12-11</guid>
+<pubDate>Fri, 11 Dec 2026 23:00:00 +0800</pubDate>
+<description>改口表示为避免政府停摆可能不得不采用众议院方案；参院以82对14票最终通过该短期法案并送交白宫；参院领袖图恩宣布将推进众院短期案表决以防关门</description>
+</item>
+<item data-src="report">
+<title>埃森科特接任以色列新总理 · 12-11</title>
+<link>https://ledto.today/e/qtexch/#d-2026-12-11</link>
+<guid isPermaLink="true">https://ledto.today/e/qtexch/#d-2026-12-11</guid>
+<pubDate>Fri, 11 Dec 2026 23:00:00 +0800</pubDate>
+<description>与内塔尼亚胡交接会谈2小时，组建8人国安部长级委员会；自称下任总理，号召支持者12日晚在卡普兰街集会抗议</description>
+</item>
+<item data-src="report">
+<title>Anthropic将纳入纳指10 · 12-11</title>
+<link>https://ledto.today/e/nd78vj/#d-2026-12-11</link>
+<guid isPermaLink="true">https://ledto.today/e/nd78vj/#d-2026-12-11</guid>
+<pubDate>Fri, 11 Dec 2026 23:00:00 +0800</pubDate>
+<description>FTSE Russell于收盘后将ANT纳入罗素美国指数；纳斯达克正式公布调入ANT等5家公司、剔除CoreWeave</description>
+</item>
+<item data-src="report">
+<title>微短剧监管风暴多平台严整 · 12-11</title>
+<link>https://ledto.today/e/bg4zj2/#d-2026-12-11</link>
+<guid isPermaLink="true">https://ledto.today/e/bg4zj2/#d-2026-12-11</guid>
+<pubDate>Fri, 11 Dec 2026 23:00:00 +0800</pubDate>
+<description>推进微信等平台落实巡查，微信通报11月下架违规微短剧3.8万部；用户收藏夹剧目大面积变灰，平台持续严打拜金炫富与儿童成人化内容</description>
+</item>
+<item data-src="report">
+<title>AOC宣布竞选2028参议员 · 12-11</title>
+<link>https://ledto.today/e/gnvgbp/#d-2026-12-11</link>
+<guid isPermaLink="true">https://ledto.today/e/gnvgbp/#d-2026-12-11</guid>
+<pubDate>Fri, 11 Dec 2026 23:00:00 +0800</pubDate>
+<description>前副总统哈里斯发筹款邮件力挺，号召支持者捐款分账；参选后首个24小时内筹集超过260万美元竞选资金</description>
+</item>
+<item data-src="report">
+<title>马航MH370印度洋重启深海搜寻 · 12-11</title>
+<link>https://ledto.today/e/wg4m6q/#d-2026-12-11</link>
+<guid isPermaLink="true">https://ledto.today/e/wg4m6q/#d-2026-12-11</guid>
+<pubDate>Fri, 11 Dec 2026 23:00:00 +0800</pubDate>
+<description>指出按每天565平方公里效率理论5天可搜完新区域；深海船在南印度洋正式展开对剩余海域扫测</description>
+</item>
+<item data-src="report">
+<title>美联储加息与特朗普激烈交锋 · 12-11</title>
+<link>https://ledto.today/e/cva8ud/#d-2026-12-11</link>
+<guid isPermaLink="true">https://ledto.today/e/cva8ud/#d-2026-12-11</guid>
+<pubDate>Fri, 11 Dec 2026 23:00:00 +0800</pubDate>
+<description>理事沃勒公开称对白宫施压邮件读完即删，四官员放鹰</description>
+</item>
+<item data-src="report">
+<title>AI驱动网络攻击频率剧增 · 12-11</title>
+<link>https://ledto.today/e/v39f96/#d-2026-12-11</link>
+<guid isPermaLink="true">https://ledto.today/e/v39f96/#d-2026-12-11</guid>
+<pubDate>Fri, 11 Dec 2026 23:00:00 +0800</pubDate>
+<description>全美至少17个州失业保险系统遭AI网络攻击被迫下线停摆</description>
+</item>
+<item data-src="report">
+<title>霍尔木兹海峡油轮连环爆炸 · 12-11</title>
+<link>https://ledto.today/e/mwkd4a/#d-2026-12-11</link>
+<guid isPermaLink="true">https://ledto.today/e/mwkd4a/#d-2026-12-11</guid>
+<pubDate>Fri, 11 Dec 2026 23:00:00 +0800</pubDate>
+<description>宣布击落美军无人机并通报两艘油轮触雷爆炸</description>
+</item>
+<item data-src="report">
+<title>中国商业航天与遥感卫星加速 · 12-11</title>
+<link>https://ledto.today/e/rc22u7/#d-2026-12-11</link>
+<guid isPermaLink="true">https://ledto.today/e/rc22u7/#d-2026-12-11</guid>
+<pubDate>Fri, 11 Dec 2026 23:00:00 +0800</pubDate>
+<description>长四乙在太原成功发射高分七号02星；媒体披露银河航天以320亿元估值冲刺IPO</description>
+</item>
+<item data-src="report">
+<title>英伟达10-Q季报大考 · 12-10</title>
+<link>https://ledto.today/e/ntrrsj/#d-2026-12-10</link>
+<guid isPermaLink="true">https://ledto.today/e/ntrrsj/#d-2026-12-10</guid>
+<pubDate>Thu, 10 Dec 2026 23:00:00 +0800</pubDate>
+<description>基本年薪砍至1美元并停发奖金至2028年，复职放弃1.89亿股权；出席众议院情报委员会机密听证会，承诺配合确认全公司文件保全令；提交8-K宣布黄仁勋年薪降至1美元，放弃未归属股权；在补交的10-Q中警告台湾芯片转运或致重大合规罚款</description>
+</item>
+<item data-src="report">
+<title>美联储加息与白宫交锋 · 12-10</title>
+<link>https://ledto.today/e/cva8ud/#d-2026-12-10</link>
+<guid isPermaLink="true">https://ledto.today/e/cva8ud/#d-2026-12-10</guid>
+<pubDate>Thu, 10 Dec 2026 23:00:00 +0800</pubDate>
+<description>12比0全票加息25基点，点阵图调升2027年利率中值；推动两年期与五年期美债倒挂，警告执意紧缩构成历史错误；决议后痛批美联储患通胀焦虑症，正竭尽所能扼杀经济</description>
+</item>
+<item data-src="report">
+<title>以色列埃森科特成功组阁 · 12-10</title>
+<link>https://ledto.today/e/qtexch/#d-2026-12-10</link>
+<guid isPermaLink="true">https://ledto.today/e/qtexch/#d-2026-12-10</guid>
+<pubDate>Thu, 10 Dec 2026 23:00:00 +0800</pubDate>
+<description>议会以58比50通过信任投票，宣誓就任新总理；致电祝贺艾森科特就职，并邀请他近期访白宫；议会信任投票定于当日下午</description>
+</item>
+<item data-src="report">
+<title>美国政府停摆危机博弈 · 12-10</title>
+<link>https://ledto.today/e/ncbvw8/#d-2026-12-10</link>
+<guid isPermaLink="true">https://ledto.today/e/ncbvw8/#d-2026-12-10</guid>
+<pubDate>Thu, 10 Dec 2026 23:00:00 +0800</pubDate>
+<description>领袖舒默公开呼吁议员支持众院通过的拨款法案；公开表态支持国会通过众议院版本的拨款法案；以197对224否决推进国防授权法等程序规则</description>
+</item>
+<item data-src="report">
+<title>特斯拉与SpaceX合并终止 · 12-10</title>
+<link>https://ledto.today/e/vk333c/#d-2026-12-10</link>
+<guid isPermaLink="true">https://ledto.today/e/vk333c/#d-2026-12-10</guid>
+<pubDate>Thu, 10 Dec 2026 23:00:00 +0800</pubDate>
+<description>CFO证实估值分歧致交易告吹，但双方芯片及星链合作将继续；CFO称估值分歧是终止核心原因，业务合作仍继续；CFO确认因估值分歧终止，但将在储能和芯片等领域继续合作</description>
+</item>
+<item data-src="report">
+<title>霍尔木兹海峡油轮危机 · 12-10</title>
+<link>https://ledto.today/e/mwkd4a/#d-2026-12-10</link>
+<guid isPermaLink="true">https://ledto.today/e/mwkd4a/#d-2026-12-10</guid>
+<pubDate>Thu, 10 Dec 2026 23:00:00 +0800</pubDate>
+<description>鲁比奥称美方将在可预见未来维持经济施压，不打大仗；再封锁海峡，油价暴涨10%，美债收益率飙升；通报三艘油轮在美机掩护下经非法航线过峡触雷起火</description>
+</item>
+<item data-src="report">
+<title>AOC宣布角逐参议院 · 12-10</title>
+<link>https://ledto.today/e/gnvgbp/#d-2026-12-10</link>
+<guid isPermaLink="true">https://ledto.today/e/gnvgbp/#d-2026-12-10</guid>
+<pubDate>Thu, 10 Dec 2026 23:00:00 +0800</pubDate>
+<description>副总统哈里斯发筹款邮件力挺AOC，号召选民分账捐款；托雷斯称对挑战她竞选参议员零兴趣；希拉里·克林顿称这场选战会比看上去更激烈</description>
+</item>
+<item data-src="report">
+<title>中东部强寒潮暴雪来袭 · 12-10</title>
+<link>https://ledto.today/e/fm4tka/#d-2026-12-10</link>
+<guid isPermaLink="true">https://ledto.today/e/fm4tka/#d-2026-12-10</guid>
+<pubDate>Thu, 10 Dec 2026 23:00:00 +0800</pubDate>
+<description>提示防道路结冰与积雪压垮房棚，力保交通能源；陕西榆林多条高速入口临时管控，北京地铁延保；提示12日起中东部将有低温雨雪冰冻天气</description>
+</item>
+<item data-src="report">
+<title>中国商业航天布局提速 · 12-10</title>
+<link>https://ledto.today/e/rc22u7/#d-2026-12-10</link>
+<guid isPermaLink="true">https://ledto.today/e/rc22u7/#d-2026-12-10</guid>
+<pubDate>Thu, 10 Dec 2026 23:00:00 +0800</pubDate>
+<description>长四乙在酒泉成功发射遥感五十六号22-27星；北京证监局公示银河航天辅导状态变更为辅导验收</description>
+</item>
+<item data-src="report">
+<title>AI驱动网安威胁蔓延 · 12-10</title>
+<link>https://ledto.today/e/v39f96/#d-2026-12-10</link>
+<guid isPermaLink="true">https://ledto.today/e/v39f96/#d-2026-12-10</guid>
+<pubDate>Thu, 10 Dec 2026 23:00:00 +0800</pubDate>
+<description>南京二厂恢复运转历时87小时全球15座工厂全部复产；澳大利亚总理呼吁国际社会联手应对AI网络威胁</description>
+</item>
+<item data-src="report">
+<title>后量子密码迁移竞赛 · 12-10</title>
+<link>https://ledto.today/e/suxr8e/#d-2026-12-10</link>
+<guid isPermaLink="true">https://ledto.today/e/suxr8e/#d-2026-12-10</guid>
+<pubDate>Thu, 10 Dec 2026 23:00:00 +0800</pubDate>
+<description>美众院网络安全小组举行听证，主席直言全美未对AI加密事件做好准备</description>
+</item>
+<item data-src="report">
+<title>英伟达对华芯片转运案 · 12-10</title>
+<link>https://ledto.today/e/hejqsg/#d-2026-12-10</link>
+<guid isPermaLink="true">https://ledto.today/e/hejqsg/#d-2026-12-10</guid>
+<pubDate>Thu, 10 Dec 2026 23:00:00 +0800</pubDate>
+<description>补交财报披露重大内控缺陷及大陪审团传票，黄仁勋薪酬降至1元</description>
+</item>
+<item data-src="report">
+<title>OpenAI营收预期受挫 · 12-10</title>
+<link>https://ledto.today/e/kuf8kb/#d-2026-12-10</link>
+<guid isPermaLink="true">https://ledto.today/e/kuf8kb/#d-2026-12-10</guid>
+<pubDate>Thu, 10 Dec 2026 23:00:00 +0800</pubDate>
+<description>软银5年期CDS飙升至622基点，创金融危机以来新高</description>
+</item>
+<item data-src="report">
+<title>沈海高速隧道火灾彻查 · 12-10</title>
+<link>https://ledto.today/e/ctpx6m/#d-2026-12-10</link>
+<guid isPermaLink="true">https://ledto.today/e/ctpx6m/#d-2026-12-10</guid>
+<pubDate>Thu, 10 Dec 2026 23:00:00 +0800</pubDate>
+<description>部署全省公路隧道专项排查，建立一隧一表一档方案</description>
+</item>
+<item data-src="report">
+<title>微短剧常态化从严监管 · 12-10</title>
+<link>https://ledto.today/e/bg4zj2/#d-2026-12-10</link>
+<guid isPermaLink="true">https://ledto.today/e/bg4zj2/#d-2026-12-10</guid>
+<pubDate>Thu, 10 Dec 2026 23:00:00 +0800</pubDate>
+<description>算法负面清单明令禁止黑箱与刷量，调权须全留痕</description>
+</item>
+<item data-src="report">
+<title>巴菲特逝世与长期主义 · 12-10</title>
+<link>https://ledto.today/e/qhkmez/#d-2026-12-10</link>
+<guid isPermaLink="true">https://ledto.today/e/qhkmez/#d-2026-12-10</guid>
+<pubDate>Thu, 10 Dec 2026 23:00:00 +0800</pubDate>
+<description>在致股东信中确认苹果、美国运通等为长期核心持股</description>
+</item>
+<item data-src="report">
+<title>Anthropic入指纳斯达克1 · 12-10</title>
+<link>https://ledto.today/e/nd78vj/#d-2026-12-10</link>
+<guid isPermaLink="true">https://ledto.today/e/nd78vj/#d-2026-12-10</guid>
+<pubDate>Thu, 10 Dec 2026 23:00:00 +0800</pubDate>
+<description>CEO阿莫代伊因主导AI竞赛并倡导护栏当选时代年度人物</description>
+</item>
+<item data-src="report">
+<title>美国政府停摆倒计时 · 12-09</title>
+<link>https://ledto.today/e/ncbvw8/#d-2026-12-09</link>
+<guid isPermaLink="true">https://ledto.today/e/ncbvw8/#d-2026-12-09</guid>
+<pubDate>Wed, 09 Dec 2026 23:00:00 +0800</pubDate>
+<description>默里以方案内容未定为由带头反对推进参院年终法案；以344票对74票通过短期拨款案并送交参院；众议长约翰逊表态拒绝参院捆绑，要求参院接手众院案；白宫表态拒限对伊动武权后，两党伊战妥协受挫；参院版拨款案出炉，坚持更大一揽子方案；两党参议员抨击Hegseth断援备忘录；安排周三表决短期拨款案；Lankford称假日停摆令人憎恶，愿谈到圣诞</description>
+</item>
+<item data-src="report">
+<title>AOC宣布竞选参议员 · 12-09</title>
+<link>https://ledto.today/e/gnvgbp/#d-2026-12-09</link>
+<guid isPermaLink="true">https://ledto.today/e/gnvgbp/#d-2026-12-09</guid>
+<pubDate>Wed, 09 Dec 2026 23:00:00 +0800</pubDate>
+<description>多位党内潜在竞争者相继退让，开始为她清理初选跑道；参选决定使进步派2028总统候选人出现空缺；Mamdani与El-Sayed公开欢迎其参选；被指让左翼2028总统路径面临分裂；费特曼称奥索夫现在不选总统是疯了；扬克斯市长考虑参选，党内并非完全无人挑战</description>
+</item>
+<item data-src="report">
+<title>以色列艾森科特组阁 · 12-09</title>
+<link>https://ledto.today/e/qtexch/#d-2026-12-09</link>
+<guid isPermaLink="true">https://ledto.today/e/qtexch/#d-2026-12-09</guid>
+<pubDate>Wed, 09 Dec 2026 23:00:00 +0800</pubDate>
+<description>司法改革关键法律遭议会废除，大批支持者到场抗议；公布名单任命利伯曼为防长、拉皮德为外长；与正直党签署联合执政协议，以兵役等妥协换取关键支持；七席支持到位，新政府预计至少54票</description>
+</item>
+<item data-src="report">
+<title>美联储加息与白宫施压 · 12-09</title>
+<link>https://ledto.today/e/cva8ud/#d-2026-12-09</link>
+<guid isPermaLink="true">https://ledto.today/e/cva8ud/#d-2026-12-09</guid>
+<pubDate>Wed, 09 Dec 2026 23:00:00 +0800</pubDate>
+<description>助理致信联储官员施压要求降息；助手Harp直接向美联储理事会成员发邮件转达降息要求；10年期美债收益率重新升破5%，美元逼近21个月高位</description>
+</item>
+<item data-src="report">
+<title>AI攻破加密与后量子迁移 · 12-09</title>
+<link>https://ledto.today/e/suxr8e/#d-2026-12-09</link>
+<guid isPermaLink="true">https://ledto.today/e/suxr8e/#d-2026-12-09</guid>
+<pubDate>Wed, 09 Dec 2026 23:00:00 +0800</pubDate>
+<description>更新安全政策，明确禁止用户利用Claude开发破密技术；正式更新政策，全面禁止旗下Claude AI用于破解密码学系统；与Anthropic向美众议院作机密简报，促两党支持加速迁移</description>
+</item>
+<item data-src="report">
+<title>霍尔木兹油轮遇袭与海峡封锁 · 12-09</title>
+<link>https://ledto.today/e/mwkd4a/#d-2026-12-09</link>
+<guid isPermaLink="true">https://ledto.today/e/mwkd4a/#d-2026-12-09</guid>
+<pubDate>Wed, 09 Dec 2026 23:00:00 +0800</pubDate>
+<description>通报两艘油轮在海峡以东进行原油过驳作业时爆炸起火；发言人宣称海峡将永远由德黑兰控制，将摧毁敌方残余能力；万斯称美国无意对伊朗展开大规模作战</description>
+</item>
+<item data-src="report">
+<title>沈海高速隧道火灾彻查 · 12-09</title>
+<link>https://ledto.today/e/ctpx6m/#d-2026-12-09</link>
+<guid isPermaLink="true">https://ledto.today/e/ctpx6m/#d-2026-12-09</guid>
+<pubDate>Wed, 09 Dec 2026 23:00:00 +0800</pubDate>
+<description>医疗专班救治显效，在院3名重症伤员全部转入普通病房；涉事客运公司被曝一年半被罚29次，列高风险名单第10位；督办要求省级政府60日内完成督办事项并形成调查报告</description>
+</item>
+<item data-src="report">
+<title>AI驱动网络攻击蔓延 · 12-09</title>
+<link>https://ledto.today/e/v39f96/#d-2026-12-09</link>
+<guid isPermaLink="true">https://ledto.today/e/v39f96/#d-2026-12-09</guid>
+<pubDate>Wed, 09 Dec 2026 23:00:00 +0800</pubDate>
+<description>警告黑客利用AI提速使入侵数据外泄最短不足3小时；14座已复产，仅剩南京二厂待开</description>
+</item>
+<item data-src="report">
+<title>中国商业航天与太空外交 · 12-09</title>
+<link>https://ledto.today/e/rc22u7/#d-2026-12-09</link>
+<guid isPermaLink="true">https://ledto.today/e/rc22u7/#d-2026-12-09</guid>
+<pubDate>Wed, 09 Dec 2026 23:00:00 +0800</pubDate>
+<description>箭元科技披露元行者一号计划2026年底首飞并海上回收；业内人士表示商业航天尚未成熟，关键在跑通商业闭环</description>
+</item>
+<item data-src="report">
+<title>MH370搜寻重启 · 12-09</title>
+<link>https://ledto.today/e/wg4m6q/#d-2026-12-09</link>
+<guid isPermaLink="true">https://ledto.today/e/wg4m6q/#d-2026-12-09</guid>
+<pubDate>Wed, 09 Dec 2026 23:00:00 +0800</pubDate>
+<description>与马方达成7000万美元无发现不收费协议并启航；发布新航线重建，圈出约2827平方公里海域</description>
+</item>
+<item data-src="report">
+<title>英伟达内控与10-Q危机 · 12-09</title>
+<link>https://ledto.today/e/ntrrsj/#d-2026-12-09</link>
+<guid isPermaLink="true">https://ledto.today/e/ntrrsj/#d-2026-12-09</guid>
+<pubDate>Wed, 09 Dec 2026 23:00:00 +0800</pubDate>
+<description>赶在5天宽限期截止前压线向监管机构补交10-Q表格，自曝面临多起诉讼</description>
+</item>
+<item data-src="report">
+<title>英伟达对华芯片走私案 · 12-09</title>
+<link>https://ledto.today/e/hejqsg/</link>
+<guid isPermaLink="false">https://ledto.today/e/hejqsg/#d-2026-12-09</guid>
+<pubDate>Wed, 09 Dec 2026 23:00:00 +0800</pubDate>
+<description>赶在最后宽限期补交10-Q季报，披露遭司法部SEC调查</description>
+</item>
+<item data-src="report">
+<title>Anthropic上市与纳指纳入 · 12-09</title>
+<link>https://ledto.today/e/nd78vj/</link>
+<guid isPermaLink="false">https://ledto.today/e/nd78vj/#d-2026-12-09</guid>
+<pubDate>Wed, 09 Dec 2026 23:00:00 +0800</pubDate>
+<description>标普道琼斯拒绝加快纳入标普500，坚守上市须满12个月门槛</description>
+</item>
+<item data-src="report">
+<title>巴菲特逝世与投资传承 · 12-09</title>
+<link>https://ledto.today/e/qhkmez/#d-2026-12-09</link>
+<guid isPermaLink="true">https://ledto.today/e/qhkmez/#d-2026-12-09</guid>
+<pubDate>Wed, 09 Dec 2026 23:00:00 +0800</pubDate>
+<description>遗产结构防单一子女独控，要求快速捐出</description>
+</item>
+<item data-src="report">
+<title>全国寒潮暴雪四警齐发 · 12-09</title>
+<link>https://ledto.today/e/fm4tka/#d-2026-12-09</link>
+<guid isPermaLink="true">https://ledto.today/e/fm4tka/#d-2026-12-09</guid>
+<pubDate>Wed, 09 Dec 2026 23:00:00 +0800</pubDate>
+<description>发布道路结冰黄色预警，防范10日凌晨小雪结冰</description>
+</item>
+<item data-src="report">
+<title>OpenAI营收失速拖累AI股 · 12-09</title>
+<link>https://ledto.today/e/kuf8kb/#d-2026-12-09</link>
+<guid isPermaLink="true">https://ledto.today/e/kuf8kb/#d-2026-12-09</guid>
+<pubDate>Wed, 09 Dec 2026 23:00:00 +0800</pubDate>
+<description>美联储加息25基点，高利率叠加失速疑虑压制科技股</description>
+</item>
+<item data-src="report">
+<title>减肥药头对头竞赛 · 12-09</title>
+<link>https://ledto.today/e/jc3hqw/#d-2026-12-09</link>
+<guid isPermaLink="true">https://ledto.today/e/jc3hqw/#d-2026-12-09</guid>
+<pubDate>Wed, 09 Dec 2026 23:00:00 +0800</pubDate>
+<description>宣布计划于2027年一季度向FDA提交该药减重上市申请</description>
+</item>
+<item data-src="report">
+<title>微短剧强监管落地 · 12-09</title>
+<link>https://ledto.today/e/bg4zj2/</link>
+<guid isPermaLink="false">https://ledto.today/e/bg4zj2/#d-2026-12-09</guid>
+<pubDate>Wed, 09 Dec 2026 23:00:00 +0800</pubDate>
+<description>官方口径为大幅降低重生等占比，非封禁</description>
+</item>
+<item data-src="report">
+<title>AOC宣布竞选参议员 · 12-08</title>
+<link>https://ledto.today/e/gnvgbp/#d-2026-12-08</link>
+<guid isPermaLink="true">https://ledto.today/e/gnvgbp/#d-2026-12-08</guid>
+<pubDate>Tue, 08 Dec 2026 23:00:00 +0800</pubDate>
+<description>发布视频正式宣布2028年参选参议员接替舒默席位；表态称其有才华且务实，表示愿意坐下来与她谈；公开盛赞她，称她既会是出色参议员也会是优秀总统；宣布2028不连任，纽约席位近30年来首次开放；Kalshi上获提名概率由64%升至90%；称AOC会是伟大的总统和参议员</description>
+</item>
+<item data-src="report">
+<title>美国政府停摆倒计时 · 12-08</title>
+<link>https://ledto.today/e/ncbvw8/#d-2026-12-08</link>
+<guid isPermaLink="true">https://ledto.today/e/ncbvw8/#d-2026-12-08</guid>
+<pubDate>Tue, 08 Dec 2026 23:00:00 +0800</pubDate>
+<description>威胁若政府停摆将暂停对乌援助并从欧洲撤军施压；公布205页临时拨款案，维持政府运转至3月19日；凯恩称与白宫接近就限制对伊朗进攻性行动达成共识；起草备忘录拟在停摆发生时即刻暂停所有援乌项目</description>
+</item>
+<item data-src="report">
+<title>微短剧强监管落地 · 12-08</title>
+<link>https://ledto.today/e/bg4zj2/#d-2026-12-08</link>
+<guid isPermaLink="true">https://ledto.today/e/bg4zj2/#d-2026-12-08</guid>
+<pubDate>Tue, 08 Dec 2026 23:00:00 +0800</pubDate>
+<description>新设产品战略部统筹业务，红果负责人张超向支颖汇报；收藏夹部分剧集封面变灰，霸总、逆袭等筛选标签陆续消失</description>
+</item>
+<item data-src="report">
+<title>AI驱动网络攻击蔓延 · 12-08</title>
+<link>https://ledto.today/e/v39f96/#d-2026-12-08</link>
+<guid isPermaLink="true">https://ledto.today/e/v39f96/#d-2026-12-08</guid>
+<pubDate>Tue, 08 Dec 2026 23:00:00 +0800</pubDate>
+<description>Anthropic宣布限制旗下模型被用于入侵网络；确认支付系统SHIFTS遭入侵，已打补丁并启用替代方案</description>
+</item>
+<item data-src="report">
+<title>中国商业航天与太空外交 · 12-08</title>
+<link>https://ledto.today/e/rc22u7/#d-2026-12-08</link>
+<guid isPermaLink="true">https://ledto.today/e/rc22u7/#d-2026-12-08</guid>
+<pubDate>Tue, 08 Dec 2026 23:00:00 +0800</pubDate>
+<description>外媒报道中国首送外国航天员入轨，太空外交下一站或为月球；中科天塔联合机构推进太空智驾技术试验星研制与在轨试验</description>
+</item>
+<item data-src="report">
+<title>沈海高速隧道火灾彻查 · 12-08</title>
+<link>https://ledto.today/e/ctpx6m/#d-2026-12-08</link>
+<guid isPermaLink="true">https://ledto.today/e/ctpx6m/#d-2026-12-08</guid>
+<pubDate>Tue, 08 Dec 2026 23:00:00 +0800</pubDate>
+<description>对宁德吉坑隧道重大火灾事故案予以挂牌督办；律师称司机分离车头驶离不构成紧急避险</description>
+</item>
+<item data-src="report">
+<title>MH370搜寻重启 · 12-08</title>
+<link>https://ledto.today/e/wg4m6q/#d-2026-12-08</link>
+<guid isPermaLink="true">https://ledto.today/e/wg4m6q/#d-2026-12-08</guid>
+<pubDate>Tue, 08 Dec 2026 23:00:00 +0800</pubDate>
+<description>称获大马政府支持，月内继续搜寻；美媒再播搜寻重启与239人失踪背景</description>
+</item>
+<item data-src="report">
+<title>英伟达内控与10-Q危机 · 12-08</title>
+<link>https://ledto.today/e/ntrrsj/#d-2026-12-08</link>
+<guid isPermaLink="true">https://ledto.today/e/ntrrsj/#d-2026-12-08</guid>
+<pubDate>Tue, 08 Dec 2026 23:00:00 +0800</pubDate>
+<description>司法部解封起诉书直指涉案方经新加坡将25亿美元芯片服务器转运中国</description>
+</item>
+<item data-src="report">
+<title>AI攻破加密与后量子迁移 · 12-08</title>
+<link>https://ledto.today/e/suxr8e/#d-2026-12-08</link>
+<guid isPermaLink="true">https://ledto.today/e/suxr8e/#d-2026-12-08</guid>
+<pubDate>Tue, 08 Dec 2026 23:00:00 +0800</pubDate>
+<description>微软总裁史密斯撰文呼吁对能够破解加密的私有AI设定法律限制</description>
+</item>
+<item data-src="report">
+<title>特斯拉与SpaceX合并告吹 · 12-08</title>
+<link>https://ledto.today/e/vk333c/#d-2026-12-08</link>
+<guid isPermaLink="true">https://ledto.today/e/vk333c/#d-2026-12-08</guid>
+<pubDate>Tue, 08 Dec 2026 23:00:00 +0800</pubDate>
+<description>在社交平台调侃回应合并终止，未提是否重启谈判</description>
+</item>
+<item data-src="report">
+<title>霍尔木兹油轮遇袭与海峡封锁 · 12-08</title>
+<link>https://ledto.today/e/mwkd4a/#d-2026-12-08</link>
+<guid isPermaLink="true">https://ledto.today/e/mwkd4a/#d-2026-12-08</guid>
+<pubDate>Tue, 08 Dec 2026 23:00:00 +0800</pubDate>
+<description>其一艘LNG运输船在海峡遇袭起火，随后批评伊朗</description>
+</item>
+<item data-src="report">
+<title>英伟达对华芯片走私案 · 12-08</title>
+<link>https://ledto.today/e/hejqsg/</link>
+<guid isPermaLink="false">https://ledto.today/e/hejqsg/#d-2026-12-08</guid>
+<pubDate>Tue, 08 Dec 2026 23:00:00 +0800</pubDate>
+<description>解封起诉书，指控邵书伟等涉Megaspeed走私25亿美元芯片</description>
+</item>
+<item data-src="report">
+<title>以色列艾森科特组阁 · 12-08</title>
+<link>https://ledto.today/e/qtexch/#d-2026-12-08</link>
+<guid isPermaLink="true">https://ledto.today/e/qtexch/#d-2026-12-08</guid>
+<pubDate>Tue, 08 Dec 2026 23:00:00 +0800</pubDate>
+<description>精神领袖指示推进组阁谈判，艾森科特向兵役妥协</description>
+</item>
+<item data-src="report">
+<title>巴菲特逝世与投资传承 · 12-08</title>
+<link>https://ledto.today/e/qhkmez/#d-2026-12-08</link>
+<guid isPermaLink="true">https://ledto.today/e/qhkmez/#d-2026-12-08</guid>
+<pubDate>Tue, 08 Dec 2026 23:00:00 +0800</pubDate>
+<description>生前累计捐赠逾610亿美元，加速转移1490亿</description>
+</item>
+<item data-src="report">
+<title>全国寒潮暴雪四警齐发 · 12-08</title>
+<link>https://ledto.today/e/fm4tka/#d-2026-12-08</link>
+<guid isPermaLink="true">https://ledto.today/e/fm4tka/#d-2026-12-08</guid>
+<pubDate>Tue, 08 Dec 2026 23:00:00 +0800</pubDate>
+<description>寒潮南下推进江南入冬，18时解除寒潮蓝警</description>
+</item>
+<item data-src="report">
+<title>减肥药头对头竞赛 · 12-08</title>
+<link>https://ledto.today/e/jc3hqw/#d-2026-12-08</link>
+<guid isPermaLink="true">https://ledto.today/e/jc3hqw/#d-2026-12-08</guid>
+<pubDate>Tue, 08 Dec 2026 23:00:00 +0800</pubDate>
+<description>公布月度减肥药brenipatide早期数据，20周减重13.7%</description>
+</item>
+<item data-src="report">
+<title>全国寒潮暴雪四警齐发 · 12-07</title>
+<link>https://ledto.today/e/fm4tka/#d-2026-12-07</link>
+<guid isPermaLink="true">https://ledto.today/e/fm4tka/#d-2026-12-07</guid>
+<pubDate>Mon, 07 Dec 2026 23:00:00 +0800</pubDate>
+<description>升级发布寒潮黄色预警，北方多地暴雪四警齐发；10省市国省干线150路段因雪结冰主动封闭；京津冀多地强降雪，各系统除雪打冰保畅通；沈阳发布暴雪红色预警，多地停课；1时30分本轮暴雪结束，全市平均降雪12毫米</description>
+</item>
+<item data-src="report">
+<title>微短剧强监管落地 · 12-07</title>
+<link>https://ledto.today/e/bg4zj2/#d-2026-12-07</link>
+<guid isPermaLink="true">https://ledto.today/e/bg4zj2/#d-2026-12-07</guid>
+<pubDate>Mon, 07 Dec 2026 23:00:00 +0800</pubDate>
+<description>出台分档提示，将剧划为四档且仅A、B两档可进推荐池；上线合集备案，单集10分钟内且超3集剧情须先备案才可发；关联公司工商变更：莫少君卸任法定代表人，总编辑乐力接任；下架重生穿越等30余个标签，仅留常规分类</description>
+</item>
+<item data-src="report">
+<title>特斯拉与SpaceX合并告吹 · 12-07</title>
+<link>https://ledto.today/e/vk333c/#d-2026-12-07</link>
+<guid isPermaLink="true">https://ledto.today/e/vk333c/#d-2026-12-07</guid>
+<pubDate>Mon, 07 Dec 2026 23:00:00 +0800</pubDate>
+<description>终止合并后首个交易日收跌10.36%至368.12美元；向SEC提交8-K文件确认终止合并谈判，特别委员会解散并解聘顾问；终止合并消息公布后股价盘前暴跌超10%，早盘跌逾12%</description>
+</item>
+<item data-src="report">
+<title>中国商业航天与太空外交 · 12-07</title>
+<link>https://ledto.today/e/rc22u7/#d-2026-12-07</link>
+<guid isPermaLink="true">https://ledto.today/e/rc22u7/#d-2026-12-07</guid>
+<pubDate>Mon, 07 Dec 2026 23:00:00 +0800</pubDate>
+<description>第十六届中国航展在珠海启幕，商业航天装备集中亮相；第十六届航展开幕并首展商业航天与海上装备；首日签署250架飞机订单，商用飞机产业馆亮相</description>
+</item>
+<item data-src="report">
+<title>沈海高速隧道火灾彻查 · 12-07</title>
+<link>https://ledto.today/e/ctpx6m/#d-2026-12-07</link>
+<guid isPermaLink="true">https://ledto.today/e/ctpx6m/#d-2026-12-07</guid>
+<pubDate>Mon, 07 Dec 2026 23:00:00 +0800</pubDate>
+<description>曝17.5米大板车超期服役、彻夜跑专线；核实遇难26人全为大巴乘客，表示将严格追责；在受损隧道安装监测设备并编制方案，推进全面恢复通行</description>
+</item>
+<item data-src="report">
+<title>AOC宣布竞选参议员 · 12-07</title>
+<link>https://ledto.today/e/gnvgbp/#d-2026-12-07</link>
+<guid isPermaLink="true">https://ledto.today/e/gnvgbp/#d-2026-12-07</guid>
+<pubDate>Mon, 07 Dec 2026 23:00:00 +0800</pubDate>
+<description>宣布前夜致电纽约州长霍楚尔通报意向并商谈背书；与范霍伦公开支持AOC角逐舒默席位；纽约出现罕见的开放席位初选，多人被列为可能人选</description>
+</item>
+<item data-src="report">
+<title>MH370搜寻重启 · 12-07</title>
+<link>https://ledto.today/e/wg4m6q/#d-2026-12-07</link>
+<guid isPermaLink="true">https://ledto.today/e/wg4m6q/#d-2026-12-07</guid>
+<pubDate>Mon, 07 Dec 2026 23:00:00 +0800</pubDate>
+<description>宣布重启搜寻，将累计开展60天作业给家属交代；公开表示搜寻工作已重新启动，对此仍抱有希望；深海船只再次出海执行搜寻任务</description>
+</item>
+<item data-src="report">
+<title>OpenAI营收失速拖累AI股 · 12-07</title>
+<link>https://ledto.today/e/kuf8kb/#d-2026-12-07</link>
+<guid isPermaLink="true">https://ledto.today/e/kuf8kb/#d-2026-12-07</guid>
+<pubDate>Mon, 07 Dec 2026 23:00:00 +0800</pubDate>
+<description>软银五年期CDS升至约585个基点，为2009年8月以来最高；官方澄清截至9月底年化约500亿，年底目标700亿；据报已接管OpenAI过半业务，推进全面管理迎IPO</description>
+</item>
+<item data-src="report">
+<title>减肥药头对头竞赛 · 12-07</title>
+<link>https://ledto.today/e/jc3hqw/#d-2026-12-07</link>
+<guid isPermaLink="true">https://ledto.today/e/jc3hqw/#d-2026-12-07</guid>
+<pubDate>Mon, 07 Dec 2026 23:00:00 +0800</pubDate>
+<description>公布头对头试验，Retatrutide以25.7%减重率击败Zepbound；宣布将在圣诞节前在丹麦本土开售Wegovy口服片剂；CEO称在减重市场距离见顶还很远</description>
+</item>
+<item data-src="report">
+<title>美联储加息与白宫施压 · 12-07</title>
+<link>https://ledto.today/e/cva8ud/#d-2026-12-07</link>
+<guid isPermaLink="true">https://ledto.today/e/cva8ud/#d-2026-12-07</guid>
+<pubDate>Mon, 07 Dec 2026 23:00:00 +0800</pubDate>
+<description>要求迅速大幅降息，称无真实通胀反现通缩；定价加息25基点概率约95%，并预期明年再加两次</description>
+</item>
+<item data-src="report">
+<title>AI攻破加密与后量子迁移 · 12-07</title>
+<link>https://ledto.today/e/suxr8e/#d-2026-12-07</link>
+<guid isPermaLink="true">https://ledto.today/e/suxr8e/#d-2026-12-07</guid>
+<pubDate>Mon, 07 Dec 2026 23:00:00 +0800</pubDate>
+<description>被曝考虑对AI密码学研究设安全许可，谷歌等已暂停；九家机构组成的比特币安全联盟表态支持抗量子签名</description>
+</item>
+<item data-src="report">
+<title>霍尔木兹油轮遇袭与海峡封锁 · 12-07</title>
+<link>https://ledto.today/e/mwkd4a/#d-2026-12-07</link>
+<guid isPermaLink="true">https://ledto.today/e/mwkd4a/#d-2026-12-07</guid>
+<pubDate>Mon, 07 Dec 2026 23:00:00 +0800</pubDate>
+<description>特朗普称美国无需再同伊朗打交道，称伊朗已到尽头；外长表示若美国满足伊方要求海峡将立即开放</description>
+</item>
+<item data-src="report">
+<title>AI驱动网络攻击蔓延 · 12-07</title>
+<link>https://ledto.today/e/v39f96/#d-2026-12-07</link>
+<guid isPermaLink="true">https://ledto.today/e/v39f96/#d-2026-12-07</guid>
+<pubDate>Mon, 07 Dec 2026 23:00:00 +0800</pubDate>
+<description>因网络攻击致五国工厂停工，并向韩国互联网振兴院上报；检测到网络攻击后预防性暂停全球所有电池生产设施</description>
+</item>
+<item data-src="report">
+<title>以色列艾森科特组阁 · 12-07</title>
+<link>https://ledto.today/e/qtexch/#d-2026-12-07</link>
+<guid isPermaLink="true">https://ledto.today/e/qtexch/#d-2026-12-07</guid>
+<pubDate>Mon, 07 Dec 2026 23:00:00 +0800</pubDate>
+<description>面临艾森科特提交议会信任投票带来的下台危机；方面表态支持以美联合对伊朗动武</description>
+</item>
+<item data-src="report">
+<title>英伟达内控与10-Q危机 · 12-07</title>
+<link>https://ledto.today/e/ntrrsj/#d-2026-12-07</link>
+<guid isPermaLink="true">https://ledto.today/e/ntrrsj/#d-2026-12-07</guid>
+<pubDate>Mon, 07 Dec 2026 23:00:00 +0800</pubDate>
+<description>启动聘请首位首席合规官，两日股价累跌13%创近期新低</description>
+</item>
+<item data-src="report">
+<title>美国政府停摆倒计时 · 12-07</title>
+<link>https://ledto.today/e/ncbvw8/#d-2026-12-07</link>
+<guid isPermaLink="true">https://ledto.today/e/ncbvw8/#d-2026-12-07</guid>
+<pubDate>Mon, 07 Dec 2026 23:00:00 +0800</pubDate>
+<description>威胁若停摆将撤回全球驻军并切断对乌克兰全部援助</description>
+</item>
+<item data-src="report">
+<title>英伟达对华芯片走私案 · 12-07</title>
+<link>https://ledto.today/e/hejqsg/</link>
+<guid isPermaLink="false">https://ledto.today/e/hejqsg/#d-2026-12-07</guid>
+<pubDate>Mon, 07 Dec 2026 23:00:00 +0800</pubDate>
+<description>法务长特特183页证词公布，多处反驳黄仁勋此前说法</description>
+</item>
+<item data-src="report">
+<title>Anthropic上市与纳指纳入 · 12-07</title>
+<link>https://ledto.today/e/nd78vj/</link>
+<guid isPermaLink="false">https://ledto.today/e/nd78vj/#d-2026-12-07</guid>
+<pubDate>Mon, 07 Dec 2026 23:00:00 +0800</pubDate>
+<description>致函纳斯达克和富时罗素，要求推迟纳入并审查快速纳指规则</description>
+</item>
+</channel>
+</rss>
