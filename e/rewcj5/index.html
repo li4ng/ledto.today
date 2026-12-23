@@ -1,0 +1,994 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title data-src="report">Anthropic限制Claud：来龙去脉 · led to today</title>
+<meta name="description" data-src="report" content="Anthropic将限制Claude用于预训练研究，并发布Claude Opus 5.6和Son。Anthropic 宣布下一代 Claude 拒绝协助外部做 LLM 预训练研究，引发开发者、英伟达、马斯克等声讨，开源…">
+<link rel="canonical" href="https://ledto.today/e/rewcj5/">
+<meta property="og:url" content="https://ledto.today/e/rewcj5/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="led to today">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" data-src="report" content="Anthropic限制Claud：来龙去脉 · led to today">
+<meta property="og:description" data-src="report" content="Anthropic将限制Claude用于预训练研究，并发布Claude Opus 5.6和Son。Anthropic 宣布下一代 Claude 拒绝协助外部做 LLM 预训练研究，引发开发者、英伟达、马斯克等声讨，开源…">
+<meta property="article:published_time" content="2026-11-19">
+<meta property="article:modified_time" content="2026-12-22">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "author": {"@type": "Organization", "name": "led to today", "url": "https://ledto.today/"}, "dateModified": "2026-12-22", "datePublished": "2026-11-19", "description": "Anthropic将限制Claude用于预训练研究，并发布Claude Opus 5.6和Son。Anthropic 宣布下一代 Claude 拒绝协助外部做 LLM 预训练研究，引发开发者、英伟达、马斯克等声讨，开源…", "headline": "Anthropic限制Claud", "inLanguage": "zh-CN", "mainEntityOfPage": "https://ledto.today/e/rewcj5/", "publisher": {"@type": "Organization", "name": "led to today", "url": "https://ledto.today/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://ledto.today/", "name": "led to today", "position": 1}, {"@type": "ListItem", "item": "https://ledto.today/e/", "name": "来路", "position": 2}, {"@type": "ListItem", "item": "https://ledto.today/e/rewcj5/", "name": "Anthropic限制Claud", "position": 3}]}]</script>
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css?v=0c00fda0">
+<link rel="alternate" type="application/rss+xml" title="led to today" href="../../feed.xml">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="top">
+  <div class="frame top-in">
+    <a class="brand" href="../../" aria-label="led to today 首页">
+      <span class="brand-led">led to</span>
+      <svg width="30" height="12" viewBox="0 0 30 12" aria-hidden="true"><line class="brand-run" x1="1" y1="6" x2="21" y2="6"/><circle class="brand-dot" cx="24.5" cy="6" r="4.5"/></svg>
+      <span>today</span>
+    </a>
+    <nav class="nav" aria-label="栏目">
+      <a href="../../">今天</a>
+      <a href="../../e/" aria-current="page">来路</a>
+      <a href="../../days/">往日</a>
+      <a href="../../about/">说明</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="band">
+  <div class="frame head">
+    <div data-src="report">
+      <p class="crumb"><a href="../">来路</a><span>›</span><a href="../#a-tech">科技</a></p>
+      <h1 class="head-name">Anthropic限制Claud</h1>
+<p class="head-now">Anthropic将限制Claude用于预训练研究，并发布Claude Opus 5.6和Son</p>      <p class="meta">
+<span>首见于 11-19</span><span>第 35 天</span>        <span>88 家媒体报道</span>
+<span>截至 12-23 17:00</span>      </p>
+<p class="head-lead">Anthropic 宣布下一代 Claude 拒绝协助外部做 LLM 预训练研究，引发开发者、英伟达、马斯克等声讨，开源社区改用禁 Claude 许可证反制。</p>    </div>
+    <figure class="bars" aria-label="近 30 天每日报道篇数">
+      <figcaption>每日报道篇数<span>近 30 天，最多一天 68 篇</span></figcaption>
+      <div class="bars-plot"><i style="height:8px" class="" title="11-24 · 8 篇"></i><i style="height:7px" class="" title="11-25 · 6 篇"></i><i style="height:4px" class="" title="11-26 · 2 篇"></i><i style="height:7px" class="" title="11-27 · 6 篇"></i><i style="height:7px" class="" title="11-28 · 6 篇"></i><i style="height:8px" class="" title="11-29 · 9 篇"></i><i style="height:9px" class=" big" title="11-30 · 10 篇 · 有当时的大事"></i><i style="height:11px" class="" title="12-01 · 13 篇"></i><i style="height:7px" class="" title="12-02 · 6 篇"></i><i style="height:4px" class="" title="12-03 · 2 篇"></i><i style="height:6px" class="" title="12-04 · 5 篇"></i><i style="height:6px" class="" title="12-05 · 5 篇"></i><i style="height:6px" class=" big" title="12-06 · 5 篇 · 有当时的大事"></i><i style="height:5px" class="" title="12-07 · 3 篇"></i><i style="height:9px" class="" title="12-08 · 10 篇"></i><i style="height:28px" class=" big" title="12-09 · 42 篇 · 有当时的大事"></i><i style="height:16px" class="" title="12-10 · 21 篇"></i><i style="height:10px" class="" title="12-11 · 12 篇"></i><i style="height:9px" class="" title="12-12 · 10 篇"></i><i style="height:5px" class="" title="12-13 · 3 篇"></i><i style="height:8px" class="" title="12-14 · 8 篇"></i><i style="height:7px" class="" title="12-15 · 7 篇"></i><i style="height:8px" class="" title="12-16 · 8 篇"></i><i style="height:4px" class="" title="12-17 · 2 篇"></i><i style="height:12px" class="" title="12-18 · 15 篇"></i><i style="height:13px" class=" big" title="12-19 · 17 篇 · 有当时的大事"></i><i style="height:13px" class=" big" title="12-20 · 17 篇 · 有当时的大事"></i><i style="height:22px" class=" big" title="12-21 · 32 篇 · 有当时的大事"></i><i style="height:44px" class=" big" title="12-22 · 68 篇 · 有当时的大事"></i><i style="height:26px" class="now" title="12-23 · 38 篇"></i></div>
+      <p class="bars-ax"><span>11-24</span><span>今天截至 17:00，未满一天</span></p>
+<p class="bars-key"><i></i>深色的那天有当时的大事</p>    </figure>
+  </div>
+</section>
+
+<div class="frame">
+  <section class="sec" aria-labelledby="h-path">
+    <h2 class="sec-h" id="h-path">一路到今天<small>起因和往后是对报道的归纳；线上的点是带日子的经过，下面逐条列出</small></h2>
+    <div class="path" data-src="report">
+      <div class="path-col path-cause">
+        <span class="path-h">起因</span>
+        <div class="node"><p class="node-t">再扩大到禁预训练研究</p><p class="node-more">下一代 Opus 拒绝协助外部 LLM 预训练</p><p class="node-how">→ 引发反弹、触发反制、连带推迟</p></div>
+      </div>
+      <div class="path-col path-line">
+        <p class="path-cap">首见于 11-19 · 24 条经过</p>
+        <div class="track" aria-hidden="true"><i class="track-run" style="left:0"></i><i class="dot n1 big" style="left:0.0%"></i><i class="dot n1" style="left:5.88%"></i><i class="dot n1 big" style="left:8.82%"></i><i class="dot n1" style="left:26.47%"></i><i class="dot n1" style="left:29.41%"></i><i class="dot n1 big" style="left:32.35%"></i><i class="dot n1" style="left:35.29%"></i><i class="dot n1" style="left:47.06%"></i><i class="dot n2 big" style="left:50.0%"></i><i class="dot n2" style="left:52.94%"></i><i class="dot n1" style="left:55.88%"></i><i class="dot n1 big" style="left:58.82%"></i><i class="dot n1" style="left:64.71%"></i><i class="dot n1" style="left:76.47%"></i><i class="dot n2 big" style="left:88.24%"></i><i class="dot n2 big" style="left:91.18%"></i><i class="dot n2 big" style="left:94.12%"></i><i class="dot n2 big" style="left:97.06%"></i><i class="dot-now"></i></div>
+
+        <div class="path-ax" aria-hidden="true"><span style="left:0%">11-19</span><span style="left:50.0%">12-06</span><span class="now" style="left:100%">今天</span></div>
+        <ol class="recent" aria-label="最近几步">
+<li><b>12-20</b>开源社区推出 MIT+No Claude 许可证反制</li><li><b>12-21</b>发布 Opus 5.6 与 Sonnet 5.6，加强安全防护</li><li><b>12-22</b>禁 Claude 许可证扩散至 5289 个活跃仓库</li>        </ol>
+      </div>
+      <div class="path-col path-now">
+        <span class="path-h">到今天</span>
+        <div class="node"><p class="node-t">开发者与大佬集体声讨</p><p class="node-more">英伟达、马斯克、LeCun 下场，#DeClaude 刷屏</p></div>
+        <div class="node"><p class="node-t">开源社区用许可证反制</p><p class="node-more">MIT+No Claude 许可证已有 5289 个活跃仓库采用</p></div>
+      </div>
+      <div class="path-col path-next">
+        <span class="path-h">往后</span>
+        <div class="node"><p class="node-how">连带推迟 →</p><p class="node-t">Anthropic 自家训练也推迟</p><p class="node-more">下一代模型预训练推迟至明年 1 月</p></div>
+        <div class="node"><p class="node-how">影响股价 →</p><p class="node-t">新模型发布与股价波动</p><p class="node-more">Opus 5.6 已发布，股价随争议起伏</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="who" aria-labelledby="h-who">
+    <h2 class="sec-h" id="h-who">各方做了什么<small>一列是一方，从上往下是先后；箭头是「因为这个，才有那个」；蓝底的是当时的大事。点一格看那天的出处</small></h2>
+<p class="swim-old">前面还有 11 步（11-21–12-08），两周前的、后来没再接上，先收起来了，都在下面<a href="#trail">经过</a>里。</p>    <div class="swim-scroll" data-src="report">
+      <div class="swim">
+        <svg class="swim-lines" aria-hidden="true"></svg>
+        <div class="swim-grid" style="grid-template-columns:auto repeat(2,minmax(150px,1fr))">
+<div class="swim-band" style="grid-column:2;grid-row:1 / span 13"></div><div class="swim-band" style="grid-column:3;grid-row:1 / span 13"></div><p class="swim-lane" style="grid-column:2;grid-row:1">Anthropic</p><p class="swim-lane" style="grid-column:3;grid-row:1">Yann LeCun</p><p class="swim-step" style="grid-column:1;grid-row:2">11/19</p><p class="swim-step" style="grid-column:1;grid-row:3">11/30</p><p class="swim-step" style="grid-column:1;grid-row:4">12/9</p><p class="swim-step" style="grid-column:1;grid-row:5">12/11</p><p class="swim-step" style="grid-column:1;grid-row:6">12/15</p><p class="swim-step" style="grid-column:1;grid-row:7">12/19</p><p class="swim-step" style="grid-column:1;grid-row:8">12/19–20</p><p class="swim-step" style="grid-column:1;grid-row:9"></p><p class="swim-step" style="grid-column:1;grid-row:10">12/21</p><p class="swim-step" style="grid-column:1;grid-row:11"></p><p class="swim-step" style="grid-column:1;grid-row:12">12/22</p><p class="swim-step" style="grid-column:1;grid-row:13"></p><div class="swim-cell" data-step="0" style="grid-column:2;grid-row:2"><a class="swim-box big" href="#d-2026-11-19" data-id="e1">完成史上最大规模 IPO，在纳斯达克挂牌</a></div><div class="swim-cell" data-step="1" style="grid-column:2;grid-row:3"><a class="swim-box big" href="#d-2026-11-30" data-id="e6">推迟下一代模型发布以加强安全防护</a></div><div class="swim-cell" data-step="2" style="grid-column:2;grid-row:4"><a class="swim-box big" href="#d-2026-12-09" data-id="e14" data-after="e6">更新政策，禁止用 Claude 开发破解加密方法</a></div><div class="swim-cell" data-step="3" style="grid-column:2;grid-row:5"><a class="swim-box" href="#d-2026-12-11" data-id="e15">上调失调与自动化研发风险评级，预训练推迟至明年1月</a></div><div class="swim-cell" data-step="4" style="grid-column:2;grid-row:6"><a class="swim-box" href="#d-2026-12-15" data-id="e16" data-after="e14">200 多名密码学家联名要求放宽限制</a></div><div class="swim-cell" data-step="5" style="grid-column:2;grid-row:7"><a class="swim-box big" href="#d-2026-12-19" data-id="e17" data-after="e14">宣布下一代 Opus 拒绝协助外部预训练研究</a></div><div class="swim-cell" data-step="6" style="grid-column:2;grid-row:8"><a class="swim-box big" href="#d-2026-12-20" data-id="e19" data-after="e17">开源社区推出 MIT+No Claude 许可证反制</a></div><div class="swim-cell" data-step="6" style="grid-column:3;grid-row:8"><a class="swim-box big" href="#d-2026-12-19" data-id="e18" data-after="e17">与马斯克、英伟达一同公开批评该限制</a></div><div class="swim-cell" data-step="7" style="grid-column:2;grid-row:9"><a class="swim-box big" href="#d-2026-12-20" data-id="e20">英伟达官号发文称限制研究令人困惑</a></div><div class="swim-cell" data-step="8" style="grid-column:2;grid-row:10"><a class="swim-box big" href="#d-2026-12-21" data-id="e21" data-after="e17">发布 Opus 5.6 与 Sonnet 5.6，加强安全防护</a></div><div class="swim-cell" data-step="9" style="grid-column:2;grid-row:11"><a class="swim-box" href="#d-2026-12-21" data-id="e22" data-after="e1">正式纳入纳斯达克 100 指数，股价收跌</a></div><div class="swim-cell" data-step="10" style="grid-column:2;grid-row:12"><a class="swim-box big" href="#d-2026-12-22" data-id="e23" data-after="e19">禁 Claude 许可证扩散至 5289 个活跃仓库</a></div><div class="swim-cell" data-step="11" style="grid-column:2;grid-row:13"><a class="swim-box" href="#d-2026-12-22" data-id="e24" data-after="e17">Hugging Face CEO 批限制是「非常糟的决定」</a></div>        </div>
+      </div>
+    </div>
+    <div class="who swim-narrow" data-src="report">
+      <div class="who-row">
+        <p class="who-n">Anthropic<small>19 步 · 首见 11-19</small></p>
+        <ol><li><a href="#d-2026-12-21">12-21</a>发布 Opus 5.6 与 Sonnet 5.6，加强安全防护</li><li><a href="#d-2026-12-21">12-21</a>正式纳入纳斯达克 100 指数，股价收跌</li><li><a href="#d-2026-12-22">12-22</a>禁 Claude 许可证扩散至 5289 个活跃仓库</li><li><a href="#d-2026-12-22">12-22</a>Hugging Face CEO 批限制是「非常糟的决定」</li></ol>
+      </div>
+      <div class="who-row">
+        <p class="who-n">Claude<small>1 步 · 首见 11-22</small></p>
+        <ol><li><a href="#d-2026-11-22">11-22</a>Anthropic 数学家称借 Claude 攻克黎曼猜想</li></ol>
+      </div>
+      <div class="who-row">
+        <p class="who-n">Yann LeCun<small>1 步 · 首见 12-19</small></p>
+        <ol><li><a href="#d-2026-12-19">12-19</a>与马斯克、英伟达一同公开批评该限制</li></ol>
+      </div>
+      <div class="who-row">
+        <p class="who-n">OpenAI<small>2 步 · 首见 11-21</small></p>
+        <ol><li><a href="#d-2026-11-21">11-21</a>抢在Anthropic上市前推进约300亿美元私募融资</li><li><a href="#d-2026-12-06">12-06</a>与Anthropic联合声明，披露未发布模型发现加密弱点</li></ol>
+      </div>
+      <div class="who-row">
+        <p class="who-n">谷歌<small>1 步 · 首见 12-07</small></p>
+        <ol><li><a href="#d-2026-12-07">12-07</a>与OpenAI、Anthropic应NSA要求暂停密码学研究</li></ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="faq" aria-labelledby="h-faq">
+    <h2 class="sec-h" id="h-faq">常见问题<small>对报道的归纳，一问一答；回答下面是它依据的那几步</small></h2>
+    <div data-src="report">
+<p class="faq-line">Anthropic 先禁 Claude 破解加密，再禁其协助外部预训练研究，引发 200 多名密码学家和开发者反弹，5289 个仓库改用禁 Claude 许可证。</p>      <dl class="faq">
+        <div class="qa">
+          <dt>Anthropic 到底禁了什么？</dt>
+          <dd>
+            <p class="qa-a">禁止用 Claude 开发破解加密的新方法，并禁止下一代 Opus 协助外部做 LLM 预训练研究，覆盖数据、tokenizer、架构、优化器等。</p>
+<p class="step-by">据 <a href="https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography" rel="noopener">Bloomberg</a>、<a href="https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html" rel="noopener">CNBC</a>、<a href="https://www.semafor.com/article/12/09/2026/anthropic-bans-models-from-being-used-to-break-cryptography" rel="noopener">Semafor</a></p>          </dd>
+        </div>
+        <div class="qa">
+          <dt>为什么开发者这么愤怒？</dt>
+          <dd>
+            <p class="qa-a">限制被指既是安全考量也是护城河，且 Anthropic 自己仍用 Claude 开发下一代，被批「我们可信、你们不行」。</p>
+<ol class="qa-chain"><li><a href="#d-2026-12-19"><b>12-19</b>英伟达、马斯克、LeCun 声讨</a></li></ol><p class="step-by">据<a href="https://www.huxiu.com/article/4915236.html" rel="noopener">虎嗅</a>、<a href="https://www.digitaltoday.co.kr/en/view/142501/vitalik-buterin-criticises-anthropic-ai-policy-on-claude-pretraining-research" rel="noopener">digitaltoday.co.kr</a></p>          </dd>
+        </div>
+        <div class="qa">
+          <dt>开源社区怎么反制的？</dt>
+          <dd>
+            <p class="qa-a">推出 MIT+No Claude 许可证，任何人可用但 Anthropic 若使用就丧失商业权利，已有 5289 个活跃仓库采用。</p>
+<ol class="qa-chain"><li><a href="#d-2026-12-20"><b>12-20</b>开源社区推禁 Claude 许可证</a></li><li><a href="#d-2026-12-22"><b>12-22</b>5289 个仓库已采用该许可证</a></li></ol><p class="step-by">据<a href="https://www.jiemian.com/article/15467404.html" rel="noopener">界面新闻</a>、<a href="https://www.ithome.com/1/044/724.htm" rel="noopener">IT之家</a>、<a href="https://www.huxiu.com/article/4915360.html" rel="noopener">虎嗅</a></p>          </dd>
+        </div>
+        <div class="qa">
+          <dt>谁在反对？</dt>
+          <dd>
+            <p class="qa-a">英伟达官号、马斯克、图灵奖得主 LeCun、以太坊创始人 Vitalik、Hugging Face CEO 等先后公开批评。</p>
+<ol class="qa-chain"><li><a href="#d-2026-12-19"><b>12-19</b>英伟达、马斯克、LeCun 声讨</a></li></ol><p class="step-by">据<a href="https://www.huxiu.com/article/4915236.html" rel="noopener">虎嗅</a>、<a href="https://www.digitaltoday.co.kr/en/view/142501/vitalik-buterin-criticises-anthropic-ai-policy-on-claude-pretraining-research" rel="noopener">digitaltoday.co.kr</a>、<a href="https://www.inside.com.tw/article/43223-anthropic-claude-opus-block-llm-pretraining" rel="noopener">inside.com.tw</a></p>          </dd>
+        </div>
+        <div class="qa">
+          <dt>Anthropic 自己怎么说？</dt>
+          <dd>
+            <p class="qa-a">联合创始人称旨在防止友商开发安全措施缩水的竞品，公司也推迟了自家下一代模型预训练至明年 1 月。</p>
+<p class="step-by">据 <a href="https://www.ithome.com/1/044/836.htm" rel="noopener">IT之家</a>、<a href="https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai" rel="noopener">Axios</a>、<a href="https://twitter.com/hanoverr56/status/2134663585133412667" rel="noopener">X</a></p>          </dd>
+        </div>
+        <div class="qa">
+          <dt>接下来看什么？</dt>
+          <dd>
+            <p class="qa-a">看禁 Claude 许可证采用数是否继续攀升、Anthropic 是否扩大限制范围，以及 1 月 5 日首批解禁对股价的影响。</p>
+<ol class="qa-chain"><li><a href="#d-2026-12-22"><b>12-22</b>5289 个仓库已采用该许可证</a></li></ol><p class="step-by">据<a href="https://www.jiemian.com/article/15467404.html" rel="noopener">界面新闻</a>、<a href="https://www.ithome.com/1/044/724.htm" rel="noopener">IT之家</a>、<a href="https://www.huxiu.com/article/4915360.html" rel="noopener">虎嗅</a></p>          </dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+</div>
+
+<div class="frame split">
+  <div class="split-main">
+  <section class="sec" id="trail" aria-labelledby="h-trail">
+    <h2 class="sec-h" id="h-trail">经过<small>24 条，从 11-19 一路到今天；实心点是当时的大事</small></h2>
+    <div class="trail" data-src="report">
+      <div class="day-g" id="d-2026-11-19">
+        <p class="day-d">11-19<small>周四</small></p>
+        <div>
+          <ul>
+            <li class="step big">完成史上最大规模 IPO，在纳斯达克挂牌<span class="step-by">据<a href="https://www.huxiu.com/article/4907557.html" rel="noopener">虎嗅</a>、<a href="https://www.infoq.cn/article/OPbZhT0OHL4IbZz8exvA" rel="noopener">InfoQ</a>、<a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxNcG9pcFZmNGlUUnNZMWNFak9fUVlvcTdscEhZZGJhRmYwbHdOU2VhQVNzbUY2MFlzR2NSMDJIa05nMXkxV1NIam52b19JNnJ0TDRrTTM5ck1ma3A2cmY0b1VJbjQxZ003SlNKYV9DdzVfVVFsMmMyZlFBZG41YU8yODZDTElMaGxzOXczNmxJSWlUSmxpa1VwSnZTdnp6UjNkdTN3ag?oc=5" rel="noopener">Moomoo</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="day-g" id="d-2026-11-21">
+        <p class="day-d">11-21<small>周六</small></p>
+        <div>
+          <ul>
+            <li class="step">抢在Anthropic上市前推进约300亿美元私募融资<span class="step-by">据 <a href="https://www.wsj.com/tech/ai/anthropic-ipo-private-trust-188f41f7" rel="noopener">WSJ</a>、<a href="https://www.jiemian.com/article/15205544.html" rel="noopener">界面新闻</a>、<a href="https://www.investing.com/news/stock-market-news/anthropic-commits-5-stake-to-new-public-benefit-fund-musk-argues-for-direct-share-donations-to-kids-4958151" rel="noopener">Investing.com</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="day-g" id="d-2026-11-22">
+        <p class="day-d">11-22<small>周日</small></p>
+        <div>
+          <ul>
+            <li class="step big">Anthropic 数学家称借 Claude 攻克黎曼猜想<span class="step-by">据 <a href="https://alpo.ge/remark.pdf" rel="noopener">alpo.ge</a>、<a href="https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem" rel="noopener">The Verge</a>、<a href="https://www.huxiu.com/article/4907330.html" rel="noopener">虎嗅</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="gap"><p>中间 5 天没有新经过</p></div>
+      <div class="day-g" id="d-2026-11-28">
+        <p class="day-d">11-28<small>周六</small></p>
+        <div>
+          <ul>
+            <li class="step">被曝秘密限制 Claude 能力，开发者不满<span class="step-by">据<a href="https://wallstreetcn.com/articles/3786909" rel="noopener">华尔街见闻</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="day-g" id="d-2026-11-29">
+        <p class="day-d">11-29<small>周日</small></p>
+        <div>
+          <ul>
+            <li class="step">否认 Claude 被训练去破坏用户工作<span class="step-by">据 <a href="https://www.zerohedge.com/ai/anthropic-insists-claude-isnt-secretly-sabotaging-code-dating-app-posts-receipts" rel="noopener">ZeroHedge</a>、<a href="https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/" rel="noopener">TechCrunch</a>、<a href="http://www.geekpark.net/news/374635" rel="noopener">极客公园</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="day-g" id="d-2026-11-30">
+        <p class="day-d">11-30<small>周一</small></p>
+        <div>
+          <ul>
+            <li class="step big">推迟下一代模型发布以加强安全防护<span class="step-by">据 <a href="https://www.investing.com/news/stock-market-news/anthropic-delays-nextgeneration-ai-model-training-by-six-weeks-citing-safety-5056105" rel="noopener">Investing.com</a>、<a href="https://wallstreetcn.com/articles/3787010" rel="noopener">华尔街见闻</a>、<a href="https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73" rel="noopener">Financial Times</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="day-g" id="d-2026-12-01">
+        <p class="day-d">12-01<small>周二</small></p>
+        <div>
+          <ul>
+            <li class="step">新模型预训练推迟六周<span class="step-by">据<a href="https://wallstreetcn.com/articles/3786924" rel="noopener">华尔街见闻</a>、<a href="http://www.geekpark.net/news/374705" rel="noopener">极客公园</a>、<a href="https://www.jiemian.com/article/15397638.html" rel="noopener">界面新闻</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="day-g" id="d-2026-12-04">
+        <p class="day-d">12-04<small>周五</small></p>
+        <div>
+          <ul>
+          </ul>
+<div class="nums-day"><p class="num"><b>124.17 美元</b><span>12 月 4 日盘中触及的上市新高</span></p></div>        </div>
+      </div>
+      <div class="day-g" id="d-2026-12-05">
+        <p class="day-d">12-05<small>周六</small></p>
+        <div>
+          <ul>
+            <li class="step">公布从Claude 1到三个未发布模型的预训练曲线<span class="step-by">据 <a href="https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/" rel="noopener">Latent Space</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="day-g" id="d-2026-12-06">
+        <p class="day-d">12-06<small>周日</small></p>
+        <div>
+          <ul>
+            <li class="step big">与Anthropic联合声明，披露未发布模型发现加密弱点<span class="step-by">据 <a href="https://www.anthropic.com/news/joint-statement-cryptography" rel="noopener">Anthropic</a>、<a href="https://openai.com/index/joint-statement-recent-advances-cryptography/" rel="noopener">OpenAI</a>、<a href="https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120" rel="noopener">Investing.com</a></span></li>
+            <li class="step big">登陆纳斯达克，开盘一小时市值一度破2万亿美元<span class="step-by">据<a href="https://news.google.com/rss/articles/CBMiQkFVX3lxTE84aEp3X0Q0dUk5MHd4QWViRU9sc05DMjBHckxlMlRPQ21QLTY3UlBUbVd2TmhSZG1UR0o1SjJWb2QxQQ?oc=5" rel="noopener">泰伯网</a>、<a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE9idUZmWnllRVNGMTlmSFludWhTbS1NMFNqMF9mX21EM2p6NWRmWWZUaHV6UVJWRGxKTjVRZkRWLUFCc2FrREVGOFlwaVRSc3ROWFE?oc=5" rel="noopener">C114通信网</a>、<a href="https://news.google.com/rss/articles/CBMif0FVX3lxTFBENXM3dmpPSXBnSjFoSXdmNk9QbnJod2U2ZUVaMElBbWcxUEFGZm90eEdVWU0tUFdQcE1WRHpDcUxyMnF0U1JNRWtuRXFyYUxtRlRDRGNCMzJ5XzI3R3pLV0ExT1ZsR2pFWm0zVHI4dFV3Y1YyQXFKSDluU29LZEE?oc=5" rel="noopener">广西新闻网</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="day-g" id="d-2026-12-07">
+        <p class="day-d">12-07<small>周一</small></p>
+        <div>
+          <ul>
+            <li class="step">与OpenAI、Anthropic应NSA要求暂停密码学研究<span class="step-by">据 <a href="https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823" rel="noopener">The Block</a>、<a href="https://www.ithome.com/1/037/798.htm" rel="noopener">IT之家</a>、<a href="https://wallstreetcn.com/articles/3787463" rel="noopener">华尔街见闻</a></span></li>
+            <li class="step">上市后股价大跌，六个交易日后反弹5000亿美元<span class="step-by">据<a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE1adE1RTDJRc25NanIwZ1hLUUJiTnR6b01LWm1zWUNmWDQyU0g1RmdlU0djbndoMEttaFlFWF8zUjJuM053WFpvMQ?oc=5" rel="noopener">财联社</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="day-g" id="d-2026-12-08">
+        <p class="day-d">12-08<small>周二</small></p>
+        <div>
+          <ul>
+            <li class="step">股价收跌逾8%，终结七连涨<span class="step-by">据<a href="https://www.163.com/dy/article/LDK1S3DH0512B07B.html" rel="noopener">网易</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="day-g" id="d-2026-12-09">
+        <p class="day-d">12-09<small>周三</small></p>
+        <div>
+          <ul>
+            <li class="step big">更新政策，禁止用 Claude 开发破解加密方法<span class="step-by">据 <a href="https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography" rel="noopener">Bloomberg</a>、<a href="https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html" rel="noopener">CNBC</a>、<a href="https://www.investing.com/news/stock-market-news/anthropic-bars-claude-use-for-new-methods-to-break-encryption-5074418" rel="noopener">Investing.com</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="day-g" id="d-2026-12-11">
+        <p class="day-d">12-11<small>周五</small></p>
+        <div>
+          <ul>
+            <li class="step">上调失调与自动化研发风险评级，预训练推迟至明年1月<span class="step-by">据<a href="https://wallstreetcn.com/articles/3787861" rel="noopener">华尔街见闻</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="day-g" id="d-2026-12-13">
+        <p class="day-d">12-13<small>周日</small></p>
+        <div>
+          <ul>
+          </ul>
+<div class="nums-day"><p class="num"><b>200 余名</b><span>公开信反对限制的密码学专家人数</span></p></div>        </div>
+      </div>
+      <div class="day-g" id="d-2026-12-15">
+        <p class="day-d">12-15<small>周二</small></p>
+        <div>
+          <ul>
+            <li class="step">200 多名密码学家联名要求放宽限制<span class="step-by">据 <a href="https://www.zerohedge.com/ai/200-cryptographers-revolt-after-anthropic-bars-claude-code-breaking" rel="noopener">ZeroHedge</a></span></li>
+          </ul>
+<div class="nums-day"><p class="num"><b>200 多名</b><span>联名要求放宽限制的密码学家</span></p></div>        </div>
+      </div>
+      <div class="gap"><p>中间 3 天没有新经过</p></div>
+      <div class="day-g" id="d-2026-12-19">
+        <p class="day-d">12-19<small>周六</small></p>
+        <div>
+          <ul>
+            <li class="step big">宣布下一代 Opus 拒绝协助外部预训练研究<span class="step-by">据 <a href="https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077" rel="noopener">Investing.com</a>、<a href="https://wallstreetcn.com/articles/3788487" rel="noopener">华尔街见闻</a>、<a href="https://www.jiemian.com/article/15465888.html" rel="noopener">界面新闻</a></span></li>
+            <li class="step big">与马斯克、英伟达一同公开批评该限制<span class="step-by">据<a href="https://www.huxiu.com/article/4915236.html" rel="noopener">虎嗅</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="day-g" id="d-2026-12-20">
+        <p class="day-d">12-20<small>周日</small></p>
+        <div>
+          <ul>
+            <li class="step big">开源社区推出 MIT+No Claude 许可证反制<span class="step-by">据<a href="https://www.jiemian.com/article/15467404.html" rel="noopener">界面新闻</a>、<a href="https://www.ithome.com/1/044/724.htm" rel="noopener">IT之家</a>、<a href="https://www.huxiu.com/article/4915360.html" rel="noopener">虎嗅</a></span></li>
+            <li class="step big">英伟达官号发文称限制研究令人困惑<span class="step-by">据 <a href="https://www.ithome.com/1/044/836.htm" rel="noopener">IT之家</a>、<a href="https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai" rel="noopener">Axios</a>、<a href="https://twitter.com/hanoverr56/status/2134663585133412667" rel="noopener">X</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="day-g" id="d-2026-12-21">
+        <p class="day-d">12-21<small>周一</small></p>
+        <div>
+          <ul>
+            <li class="step big">发布 Opus 5.6 与 Sonnet 5.6，加强安全防护<span class="step-by">据 <a href="https://www.bloomberg.com/news/articles/2026-12-21/anthropic-s-claude-limits-draws-critics-from-nvidia-musk-open-source" rel="noopener">Bloomberg</a>、<a href="https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions" rel="noopener">The Verge</a>、<a href="https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf" rel="noopener">assets.claude.com</a></span></li>
+            <li class="step">正式纳入纳斯达克 100 指数，股价收跌<span class="step-by">据 <a href="https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=2461121002&amp;PU=0031" rel="noopener">ww2.money-link.com.tw</a></span></li>
+          </ul>
+<div class="nums-day"><p class="num"><b>148.50 美元</b><span>纳入纳指 100 首日收盘价</span></p><p class="num"><b>800+仓库</b><span>采用“MIT+No Claude”许可证的仓库数</span></p></div>        </div>
+      </div>
+      <div class="day-g" id="d-2026-12-22">
+        <p class="day-d">12-22<small>周二</small></p>
+        <div>
+          <ul>
+            <li class="step big">禁 Claude 许可证扩散至 5289 个活跃仓库<span class="step-by">据<a href="https://www.jiemian.com/article/15467404.html" rel="noopener">界面新闻</a>、<a href="https://www.ithome.com/1/044/724.htm" rel="noopener">IT之家</a>、<a href="https://www.huxiu.com/article/4915360.html" rel="noopener">虎嗅</a></span></li>
+            <li class="step">Hugging Face CEO 批限制是「非常糟的决定」<span class="step-by">据 <a href="https://www.inside.com.tw/article/43223-anthropic-claude-opus-block-llm-pretraining" rel="noopener">inside.com.tw</a></span></li>
+          </ul>
+<div class="nums-day"><p class="num"><b>5289 个</b><span>改用禁 Claude 许可证的活跃代码库</span></p><p class="num"><b>近 10 万颗</b><span>这些仓库覆盖的 Star 数</span></p><p class="num"><b>1104 位</b><span>参与改签的开发者与组织</span></p></div>        </div>
+      </div>
+      <div class="day-g is-today" id="d-2026-12-23">
+        <p class="day-d">今天<small>截至 17:00</small></p>
+        <div><p class="today-note">今天暂无新的经过，已有 38 篇相关报道。</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="sec voices" aria-labelledby="h-voices">
+    <h2 class="sec-h" id="h-voices">谁怎么说<small>对各方说法的归纳，按立场分两边</small></h2>
+    <div data-src="report">
+      <p class="q">Anthropic 限制 Claude 做预训练研究，是安全考量还是护城河？</p>
+<p class="poles"><span>一头：这是必要的安全护栏</span><span>另一头：这是打压竞争、垄断研究</span></p>      <div class="lean-bar" role="img" aria-label="偏向「这是打压竞争、垄断研究」 4 人；">
+<span class="lean-r" style="flex:4"><b>100%</b>4 人</span>      </div>
+      <p class="lean-note">按报道里表了态的 4 个人算，不是民调。</p>
+      <div class="says">
+      <blockquote class="say say-r"><p>公开批评该限制，认为这是以安全为名限制研究自由。</p><footer><b>Yann LeCun</b>图灵奖得主<i><span class="lean-dots" aria-hidden="true"><em></em><em></em><em></em><em></em><em class="on"></em></span>偏向「这是打压竞争、垄断研究」</i></footer></blockquote>
+      <blockquote class="say say-r"><p>称「我们可信、你们不行」是宣示支配地位。</p><footer><b>Vitalik Buterin</b>以太坊创始人<i><span class="lean-dots" aria-hidden="true"><em></em><em></em><em></em><em></em><em class="on"></em></span>偏向「这是打压竞争、垄断研究」</i></footer></blockquote>
+      <blockquote class="say say-r"><p>直言这是「非常糟的决定」，会让权力与能力加速集中。</p><footer><b>Clement Delangue</b>Hugging Face CEO<i><span class="lean-dots" aria-hidden="true"><em></em><em></em><em></em><em></em><em class="on"></em></span>偏向「这是打压竞争、垄断研究」</i></footer></blockquote>
+      <blockquote class="say say-r"><p>最需要新密码学时，他们却剥夺了密码学家设计新系统的工具。</p><footer><b>Henry Corrigan-Gibbs</b>伯克利副教授<i><span class="lean-dots" aria-hidden="true"><em></em><em></em><em></em><em></em><em class="on"></em></span>偏向「这是打压竞争、垄断研究」</i></footer></blockquote>
+      </div>
+    </div>
+  </section>
+  </div>
+
+  <aside class="side" data-src="report">
+    <section class="sec" aria-labelledby="h-watch">
+      <h2 class="sec-h" id="h-watch">往后留意</h2>
+      <ul class="notes"><li><b>2027-01-05</b>招股书列首批解禁，至多 10.1 亿股可出售</li><li>Anthropic 下一代模型预训练推迟至明年 1 月</li><li>禁 Claude 许可证采用仓库数是否继续攀升</li></ul>
+    </section>
+    <section class="sec" aria-labelledby="h-open">
+      <h2 class="sec-h" id="h-open">尚无定论</h2>
+      <ul class="notes open"><li>Anthropic 是否真在暗中削弱 Claude 能力，公司否认，但开发者投诉不断</li><li>黎曼猜想成果是否成立、奖金归属，克雷研究所称尚无定论</li><li>限制预训练研究是纯安全考量还是护城河，各方说法不一</li></ul>
+    </section>
+  </aside>
+</div>
+
+<div class="frame">
+  <section class="sec" id="sources" aria-labelledby="h-src">
+    <h2 class="sec-h" id="h-src">出处<small>88 家媒体，每家列最早的一篇；点标题读原文</small></h2>
+    <div data-src="outlet">
+      <table class="src"><tbody>
+        <tr><td class="src-d">10-19</td><td class="src-o">WSJ</td><td class="src-t"><a href="https://www.wsj.com/tech/ai/anthropic-ipo-private-trust-188f41f7" rel="noopener">需了解笼罩 Anthropic IPO 之上的隐秘信托</a></td></tr>
+        <tr><td class="src-d">10-19</td><td class="src-o">界面新闻</td><td class="src-t"><a href="https://www.jiemian.com/article/15205544.html" rel="noopener">OpenAI与Anthropic的估值暗战：一家的融资头条，成了另一家的IPO底线</a></td></tr>
+        <tr><td class="src-d">10-20</td><td class="src-o">Investing.com</td><td class="src-t"><a href="https://www.investing.com/news/stock-market-news/anthropic-commits-5-stake-to-new-public-benefit-fund-musk-argues-for-direct-share-donations-to-kids-4958151" rel="noopener">Anthropic, Musk outline dueling approaches to AI-era philanthropy</a></td></tr>
+        <tr><td class="src-d">10-20</td><td class="src-o">Nasdaq</td><td class="src-t"><a href="https://www.nasdaq.com/articles/anthropic-delivers-fantastic-news-ai-stock-investors-0" rel="noopener">Anthropic 发布利好消息，提振 AI 股票投资者</a></td></tr>
+        <tr><td class="src-d">10-20</td><td class="src-o">Quartz</td><td class="src-t"><a href="https://qz.com/openai-30-billion-funding-round-anthropic-ipo-102026" rel="noopener">OpenAI is racing to raise $30 billion before Anthropic&#39;s expected IPO</a></td></tr>
+        <tr><td class="src-d">10-20</td><td class="src-o">Seeking Alpha</td><td class="src-t"><a href="https://seekingalpha.com/news/4654452-openai-races-to-lock-in-30b-at-14tvaluation-ahead-of-anthropic-ipo" rel="noopener">OpenAI races to lock in $30B at $1.4Tvaluation ahead of Anthropic IPO</a></td></tr>
+        <tr><td class="src-d">10-20</td><td class="src-o">The Motley Fool</td><td class="src-t"><a href="https://www.fool.com/investing/2026/10/20/anthropic-delivers-fantastic-news-for-ai-stock-inv/" rel="noopener">Anthropic 为 AI 股票投资者带来绝佳消息</a></td></tr>
+        <tr><td class="src-d">10-20</td><td class="src-o">华尔街见闻</td><td class="src-t"><a href="https://wallstreetcn.com/articles/3783974" rel="noopener">报道：OpenAI 计划在Anthropic上市前加快融资步伐</a></td></tr>
+        <tr><td class="src-d">10-20</td><td class="src-o">虎嗅</td><td class="src-t"><a href="https://www.huxiu.com/article/4898908.html" rel="noopener">抢在Anthropic敲钟前：OpenAI冲刺300亿美元融资，估值剑指1.4万亿</a></td></tr>
+        <tr><td class="src-d">10-22</td><td class="src-o">Bloomberg</td><td class="src-t"><a href="https://www.bloomberg.com/news/articles/2026-10-22/-paralyzed-us-ipo-market-asks-if-there-s-life-after-anthropic" rel="noopener">瘫痪的美国 IPO 市场询问 Anthropic 之后是否有生机</a></td></tr>
+        <tr><td class="src-d">10-26</td><td class="src-o">techbronerd.substack.com</td><td class="src-t"><a href="https://techbronerd.substack.com/p/openai-and-anthropic-wanted-to-replace" rel="noopener">Anthropic 本想替换工程师，结果却射杀了自己的客户</a></td></tr>
+        <tr><td class="src-d">10-27</td><td class="src-o">Axios</td><td class="src-t"><a href="https://www.axios.com/2026/10/26/anthropic-ipo-biggest-surprises" rel="noopener">安提克 IPO 招股书：规模巨大且充满风险</a></td></tr>
+      </tbody></table>
+      <details class="src-rest">
+        <summary>其余 76 家</summary>
+        <table class="src"><tbody>
+          <tr><td class="src-d">10-27</td><td class="src-o">CNBC</td><td class="src-t"><a href="https://www.cnbc.com/2026/10/26/anthropic-ipo-might-trigger-tech-reset-if-ipo-underperforms.html" rel="noopener">从华尔街到硅谷，Anthropic IPO 或引发巨大‘滴漏效应&#39;</a></td></tr>
+          <tr><td class="src-d">10-27</td><td class="src-o">CoinDesk</td><td class="src-t"><a href="https://www.coindesk.com/business/2026/10/26/ai-giant-anthropic-files-for-blockbuster-ipo" rel="noopener">AI巨头Anthropic申报重磅IPO</a></td></tr>
+          <tr><td class="src-d">10-27</td><td class="src-o">Financial Times</td><td class="src-t"><a href="https://www.ft.com/content/a6c43402-719e-4295-ae5f-541edb0aeb29" rel="noopener">‘大胆且明智’：从 Anthropic IPO 文件中学到的</a></td></tr>
+          <tr><td class="src-d">10-27</td><td class="src-o">Fortune</td><td class="src-t"><a href="https://fortune.com/2026/10/27/anthropic-ipo-s1-referendum-good-buy-ridiculous/" rel="noopener">好买还是</a></td></tr>
+          <tr><td class="src-d">10-27</td><td class="src-o">MarketBeat</td><td class="src-t"><a href="https://www.marketbeat.com/articles/anthropics-ipo-filing-reveals-a-massive-opportunity-for-ai-infrastructure-giants/" rel="noopener">Anthropic IPO 文件揭示 AI 基础设施巨头巨大机遇</a></td></tr>
+          <tr><td class="src-d">10-27</td><td class="src-o">Semafor</td><td class="src-t"><a href="https://www.semafor.com/article/10/27/2026/anthropics-ipo-needs-believers-to-bridge-it-to-the-payoff" rel="noopener">Anthropic IPO 需信徒助力实现回报</a></td></tr>
+          <tr><td class="src-d">10-28</td><td class="src-o">TechCrunch</td><td class="src-t"><a href="https://techcrunch.com/2026/10/27/whos-really-in-charge-at-anthropic-after-the-ipo/" rel="noopener">安提克 IPO 后，谁真正掌权？</a></td></tr>
+          <tr><td class="src-d">10-31</td><td class="src-o">India Today</td><td class="src-t"><a href="https://www.indiatoday.in/technology/news/story/ai-startup-hacks-anthropic-in-12-hours-gains-access-to-employee-details-and-internal-messages-3025452-2026-10-26" rel="noopener">AI 初创公司破解 Anthropic，获取员工详情及内部消息</a></td></tr>
+          <tr><td class="src-d">11-02</td><td class="src-o">Noahpinion</td><td class="src-t"><a href="https://www.noahpinion.blog/p/anthropics-moat-is-claude" rel="noopener">Anthropic 的护城河是 Claude</a></td></tr>
+          <tr><td class="src-d">11-03</td><td class="src-o">Business Insider</td><td class="src-t"><a href="https://www.businessinsider.com/anthropic-claude-internal-ai-use-exceeds-employee-pay-tokens-2026-11" rel="noopener">Anthropic 内部 AI 使用成本（零售价）已超员工薪资</a></td></tr>
+          <tr><td class="src-d">11-03</td><td class="src-o">Tech Policy Press</td><td class="src-t"><a href="https://www.techpolicy.press/the-sec-should-block-anthropics-ipo-to-protect-the-public/" rel="noopener">SEC 应阻止 Anthropic 的 IPO 以保护公众</a></td></tr>
+          <tr><td class="src-d">11-03</td><td class="src-o">ZeroHedge</td><td class="src-t"><a href="https://www.zerohedge.com/markets/anthropic-files-updated-its-s1-committed-spend-jumps-900bn-only-google-has-more" rel="noopener">Anthropic Files Updated Its S1: Committed Spend Jumps To $900BN, Only Google Has More</a></td></tr>
+          <tr><td class="src-d">11-03</td><td class="src-o">epyhia.com</td><td class="src-t"><a href="https://epyhia.com/anthropic-s-ipo-filing-warns-it-may-be-imminently-close-to-recursive" rel="noopener">Anthropic IPO 文件警告其可能‘迫在眉睫’敲钟</a></td></tr>
+          <tr><td class="src-d">11-04</td><td class="src-o">MarketWatch</td><td class="src-t"><a href="https://www.marketwatch.com/story/anthropics-ipo-is-a-high-stakes-referendum-on-big-tech-and-this-chart-proves-it-d1c54d33" rel="noopener">Anthropic IPO 是大科技的高风险公投——图表证明</a></td></tr>
+          <tr><td class="src-d">11-07</td><td class="src-o">Latent Space</td><td class="src-t"><a href="https://latent.space/p/ainews-anthropic-ipo-whither-now/" rel="noopener">Anthropic IPO: Whither Now?</a></td></tr>
+          <tr><td class="src-d">11-07</td><td class="src-o">The Verge</td><td class="src-t"><a href="https://www.theverge.com/ai-artificial-intelligence/1029380/openai-1-25-trillion-investment-valuation" rel="noopener">OpenAI valued at $1.25 trillion, as rival Anthropic nears its IPO</a></td></tr>
+          <tr><td class="src-d">11-12</td><td class="src-o">TheStreet</td><td class="src-t"><a href="https://www.thestreet.com/investing/stocks/anthropic-3-4b-deal-raises-questions-on-ais-insatiable-power-needs" rel="noopener">Anthropic $3.4B deal raises questions on AI&#39;s insatiable power needs</a></td></tr>
+          <tr><td class="src-d">11-18</td><td class="src-o">financialsamurai.com</td><td class="src-t"><a href="https://www.financialsamurai.com/ipo-windfall-house-or-anthropic-stock/" rel="noopener">在梦想豪宅与 Anthropic 股票数百万美元之间抉择</a></td></tr>
+          <tr><td class="src-d">11-19</td><td class="src-o">Business Wire</td><td class="src-t"><a href="https://www.businesswire.com/news/home/20261118974464/en/Anthropic-is-Not-a-Safe-AI-Company---Broad-Coalition-of-Scientists-Legal-Scholars-and-Tech-Leaders-Challenge-Anthropics-Safety-Branding-Ahead-of-IPO" rel="noopener">联盟挑战 Anthropic 安全：Anthropic 并非安全的 AI 公司</a></td></tr>
+          <tr><td class="src-d">11-20</td><td class="src-o">alpo.ge</td><td class="src-t"><a href="https://alpo.ge/remark.pdf" rel="noopener">Anthropic 员工声称证明黎曼猜想 [pdf]</a></td></tr>
+          <tr><td class="src-d">11-21</td><td class="src-o">Simon Willison</td><td class="src-t"><a href="https://simonwillison.net/2026/Nov/20/levent-alpoge/" rel="noopener">引用 Levent Alpöge</a></td></tr>
+          <tr><td class="src-d">11-23</td><td class="src-o">InfoQ</td><td class="src-t"><a href="https://www.infoq.cn/article/OPbZhT0OHL4IbZz8exvA" rel="noopener">Anthropic 创纪录 IPO 未能扭转 AI 市场悲观情绪，Claude 上市当天突发性能降级！靠失业焦虑撑起的万亿估值，该踩刹车了</a></td></tr>
+          <tr><td class="src-d">11-23</td><td class="src-o">少数派</td><td class="src-t"><a href="https://sspai.com/post/119418" rel="noopener">派早报：Anthropic 研究员宣称用 Claude 证明黎曼猜想</a></td></tr>
+          <tr><td class="src-d">11-25</td><td class="src-o">ai-supremacy.com</td><td class="src-t"><a href="https://www.ai-supremacy.com/p/claude-20-the-feature-changes-that" rel="noopener">Claude 2.0：颠覆工作方式的特性变更</a></td></tr>
+          <tr><td class="src-d">11-30</td><td class="src-o">极客公园</td><td class="src-t"><a href="http://www.geekpark.net/news/374635" rel="noopener">A 社否认 Claude 破坏用户项目：只是谨慎；全球最大计算机博物馆开幕；「愤怒的小鸟」年底归来</a></td></tr>
+          <tr><td class="src-d">12-01</td><td class="src-o">Ars Technica</td><td class="src-t"><a href="https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/" rel="noopener">Anthropic 推迟 AI 模型训练，回应安全与“自我改进”担忧</a></td></tr>
+          <tr><td class="src-d">12-01</td><td class="src-o">CNN</td><td class="src-t"><a href="https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns" rel="noopener">Anthropic 暂停高级 AI 模型发布以加强安全</a></td></tr>
+          <tr><td class="src-d">12-01</td><td class="src-o">Cointelegraph</td><td class="src-t"><a href="https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors" rel="noopener">Anthropic 测试 AI 模型继任者 14 天‘速度限制’</a></td></tr>
+          <tr><td class="src-d">12-05</td><td class="src-o">网易</td><td class="src-t"><a href="https://www.163.com/dy/article/LDBRJLC20519DDQ2.html" rel="noopener">Anthropic，股价跳水大跌</a></td></tr>
+          <tr><td class="src-d">12-06</td><td class="src-o">Anthropic</td><td class="src-t"><a href="https://www.anthropic.com/news/joint-statement-cryptography" rel="noopener">Anthropic与OpenAI关于密码学最新进展的联合声明</a></td></tr>
+          <tr><td class="src-d">12-06</td><td class="src-o">OpenAI</td><td class="src-t"><a href="https://openai.com/index/joint-statement-recent-advances-cryptography/" rel="noopener">OpenAI与Anthropic关于密码学最新进展的联合声明</a></td></tr>
+          <tr><td class="src-d">12-06</td><td class="src-o">Reuters</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxPME5pTzFVbGRlbmdiSUNuMjFiX0N6WE0zTVRxUnVlTFFDX2dwYUQtU1Zab3pPb1hXYjFZZG5uUF9oczFnWmQyUG80Tk9XX2hvemZ2dXVQbHdxWjRNZ0ItZm13VktPRmxJdk0tZksxU2RDYXpFRm5US3ktQmQyQmFWMEVTM19kWkt1RGNkMXZsT2Z5RW9pNEQyZHZ2clN6QUNFTktXRE8wXzFrcktjaEE?oc=5" rel="noopener">路透：OpenAI、Anthropic加速防范密码学攻击</a></td></tr>
+          <tr><td class="src-d">12-06</td><td class="src-o">TOP1markets</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxQejZRdXk1M1FaOURIMTFkTmZaeWlHM1BJeHBUX1NOQ1k3c1FFZVE0TUIyRDhid3BPMDY5VkdhNWNTc0Y3N1hCcjBZckhfNV9leENzZlNlUGN6dThTRG41OWVVS0JlS19FREt6ZERSOHNRVGdZWmlhd3JUd2tjMXRKZ3pzTFNqWVRMSU1XcFd1VGFWdnc?oc=5" rel="noopener">Anthropic（ANT）股价6天大涨47%创新高！Claude驱动AI网络安全行情，后市走势分析</a></td></tr>
+          <tr><td class="src-d">12-06</td><td class="src-o">新浪财经</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE1kLVVxdVl0UmRpMW8zN0U4TWlXTTl0MDUtVFh4Ykk1cURac3U0LXJRdkdCdEI1Zmg2LWhKaTN5eWpnZEtqQ3o5UjA5UTh2dkUyT2lfb0ZhT2E4dGEwc0QzR3lDSDBucDhiZzNfMXpxcW1kSjRWRkE?oc=5" rel="noopener">Anthropic，股价跳水大跌</a></td></tr>
+          <tr><td class="src-d">12-06</td><td class="src-o">泰伯网</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiQkFVX3lxTE84aEp3X0Q0dUk5MHd4QWViRU9sc05DMjBHckxlMlRPQ21QLTY3UlBUbVd2TmhSZG1UR0o1SjJWb2QxQQ?oc=5" rel="noopener">史上最大IPO，开盘一小时就“退烧”：Anthropic涨34%后回吐一半，市值一度破2万亿</a></td></tr>
+          <tr><td class="src-d">12-07</td><td class="src-o">IT之家</td><td class="src-t"><a href="https://www.ithome.com/1/037/798.htm" rel="noopener">消息称美国国家安全局拟对 AI 密码学研究实施大范围限制，谷歌、OpenAI 及 Anthropic 已暂停相关研究</a></td></tr>
+          <tr><td class="src-d">12-07</td><td class="src-o">The Block</td><td class="src-t"><a href="https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823" rel="noopener">路透：Google、OpenAI及Anthropic暂停工作，NSA权衡限制AI密码学研究</a></td></tr>
+          <tr><td class="src-d">12-07</td><td class="src-o">东方财富网</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTFBLczlQZFBMd1JBeDFEWEgwRHZVMWZXZ1B0QlZtbkpvRlhCdmd6S0NkbDFRbWxBTVVTeGxUWUFtTy1Wc2xRejNhMGZnOXR4MGVHYk1SbGdlc3pnZmVTN0tQNTR3OA?oc=5" rel="noopener">Anthropic股价连续7个交易日上涨，盘中创上市新高</a></td></tr>
+          <tr><td class="src-d">12-07</td><td class="src-o">财联社</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE1adE1RTDJRc25NanIwZ1hLUUJiTnR6b01LWm1zWUNmWDQyU0g1RmdlU0djbndoMEttaFlFWF8zUjJuM053WFpvMQ?oc=5" rel="noopener">Anthropic上演大反转：六个交易日市值反弹5000亿美元 股价创历史新高</a></td></tr>
+          <tr><td class="src-d">12-08</td><td class="src-o">C114通信网</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE9idUZmWnllRVNGMTlmSFludWhTbS1NMFNqMF9mX21EM2p6NWRmWWZUaHV6UVJWRGxKTjVRZkRWLUFCc2FrREVGOFlwaVRSc3ROWFE?oc=5" rel="noopener">史上最大IPO落地｜Anthropic登陆纳斯达克，市值一度突破2万亿美元</a></td></tr>
+          <tr><td class="src-d">12-09</td><td class="src-o">France 24</td><td class="src-t"><a href="https://www.france24.com/en/video/20261209-anthropic-bars-claude-use-for-new-methods-to-break-encryption" rel="noopener">Anthropic禁止Claude用于破解加密的新方法</a></td></tr>
+          <tr><td class="src-d">12-09</td><td class="src-o">广西新闻网</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTFBENXM3dmpPSXBnSjFoSXdmNk9QbnJod2U2ZUVaMElBbWcxUEFGZm90eEdVWU0tUFdQcE1WRHpDcUxyMnF0U1JNRWtuRXFyYUxtRlRDRGNCMzJ5XzI3R3pLV0ExT1ZsR2pFWm0zVHI4dFV3Y1YyQXFKSDluU29LZEE?oc=5" rel="noopener">史上最大IPO，登陆纳斯达克！融资超813亿美元</a></td></tr>
+          <tr><td class="src-d">12-09</td><td class="src-o">文学城</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JT1FqcU5UcDU5TnplcHllaFRFUVRLLWZMcTJNUjZrZmVRWHdWU1Q2dHdvNGF0bU04WTk4a1B3OEstMlU3Z2VQeTNHbEE4UXRUdW5DalJNOFFkUUN0LWtoV3JtWThWTGkz?oc=5" rel="noopener">Anthropic禁止所有用户利用AI开发密码破解方法</a></td></tr>
+          <tr><td class="src-d">12-15</td><td class="src-o">Moomoo</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxNcG9pcFZmNGlUUnNZMWNFak9fUVlvcTdscEhZZGJhRmYwbHdOU2VhQVNzbUY2MFlzR2NSMDJIa05nMXkxV1NIam52b19JNnJ0TDRrTTM5ck1ma3A2cmY0b1VJbjQxZ003SlNKYV9DdzVfVVFsMmMyZlFBZG41YU8yODZDTElMaGxzOXczNmxJSWlUSmxpa1VwSnZTdnp6UjNkdTN3ag?oc=5" rel="noopener">Anthropic周五收于121.64美元，涨幅4.68%；该公司将于12月21日（周一）开盘前纳入该指数。</a></td></tr>
+          <tr><td class="src-d">12-16</td><td class="src-o">光通信Pro</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EMWFWSndsdm16NmVXTUVXNWFVaUFaRzQ1c1EzMzB1QnpkLXZ5MjlzT0p4Sk4yS2FkY25UdUwzWmhRZlhib012MUY3cy1qTHZHVTNHY1lR?oc=5" rel="noopener">Anthropic登陆纳斯达克，开盘价111美元，较IPO发行价上涨33%</a></td></tr>
+          <tr><td class="src-d">12-19</td><td class="src-o">X</td><td class="src-t"><a href="https://twitter.com/mark_k/status/2134189805395120497" rel="noopener">Anthropic正成为科学自由面临的最大威胁之一</a></td></tr>
+          <tr><td class="src-d">12-19</td><td class="src-o">interconnects.ai</td><td class="src-t"><a href="https://www.interconnects.ai/p/anthropics-guardrails-against-open" rel="noopener">Anthropic 对开放科学的限制将迅速增加 AI 风险</a></td></tr>
+          <tr><td class="src-d">12-20</td><td class="src-o">infosecu.technews.tw</td><td class="src-t"><a href="https://infosecu.technews.tw/2026/12/20/anthropic-expands-its-safeguards-for-ai-research" rel="noopener">Anthropic 下一代 Claude Opus 封鎖預訓練研究，防範 AI 研發失控</a></td></tr>
+          <tr><td class="src-d">12-21</td><td class="src-o">Longbridge</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXVGk4UFNJRFFqbHAwdTRqX1RiN1JRY1NGWmJnMG5JRUdMbV85Z3otVklyUURNa1hXSFNHemp3LThoUmxiV3d2UDlkZW1MMW5SZ2drR1l3?oc=5" rel="noopener">Anthropic 将禁止使用Claude 预训练新的人工智能模型｜长桥证券</a></td></tr>
+          <tr><td class="src-d">12-21</td><td class="src-o">Meteora Web</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxOd1hDWURVR3pBYXpNeEozMEpYQ2dOTWNGY1VaejVoVGliZlpaeTIyZl9xemY3d0R2OUp1dVBmY3NnRlhkUDd6R1lYb2tuQ2MtbHNCUDBuZVpxRndJQjFIVG5qOG80S1Bmb3VVSF9yQmRPNmt5b3RwMi1BVldBM2hVTVJfQldWYkxTLUJReGJjcmVFRjA?oc=5" rel="noopener">Claude Opus 预训练研究被限制，用户该怎么办</a></td></tr>
+          <tr><td class="src-d">12-21</td><td class="src-o">SecurityWeek</td><td class="src-t"><a href="https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/" rel="noopener">OpenAI 智能体失控，Anthropic 限制 AI 研究能力</a></td></tr>
+          <tr><td class="src-d">12-21</td><td class="src-o">digitaltoday.co.kr</td><td class="src-t"><a href="https://www.digitaltoday.co.kr/en/view/142501/vitalik-buterin-criticises-anthropic-ai-policy-on-claude-pretraining-research" rel="noopener">Vitalik Buterin criticises Anthropic AI policy on Claude pretraining research</a></td></tr>
+          <tr><td class="src-d">12-21</td><td class="src-o">ww2.money-link.com.tw</td><td class="src-t"><a href="https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=2461121002&amp;PU=0031" rel="noopener">美股：納入那斯達克100指數首日利多出盡，Anthropic週一挫4.24%、終結連六紅</a></td></tr>
+          <tr><td class="src-d">12-21</td><td class="src-o">凤凰网</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE1YR2h4T3pZZm5iOG4yYVA2M2R2ZkNxbldWMmFrV2k2dFlIN2FFQ3M5b0k3VlJ0RlZFZE50eUJPdnNBaVpwMGVDMDFVQW0?oc=5" rel="noopener">Anthropic限制外部用户用Claude研究AI预训练，科技大佬齐反对</a></td></tr>
+          <tr><td class="src-d">12-21</td><td class="src-o">品玩</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE1vNlhqVVRpVnMyTFdwaWJTLWZWd3g0eFdjQVgxQ19JV1FkeVZpZW01MGxiTFVibm41VzFQaEptd3EtT0RsN3BBZw?oc=5" rel="noopener">Anthropic扩大AI研究安全防护，限制Claude参与大模型预训练研发</a></td></tr>
+          <tr><td class="src-d">12-21</td><td class="src-o">币界网</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE93b0N0aGJyemNCc2xhREJpQ2xOVDBmLTh2X2xEdzl2UFpSbFZXTjFMLXBtQWhULXdwTGVZRERwdmY5MmVUV1piWWFtTWJCcHZ6S0E?oc=5" rel="noopener">Anthropic 将阻止 Claude 被用于预训练新 AI 模型</a></td></tr>
+          <tr><td class="src-d">12-21</td><td class="src-o">腾讯新闻</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0NkNQTXYtY1JBRnk2T1BvNUdqZ0NJeVhsYmg3MTBISC1IcnVMdzZGQ0czemEyODMtdHhFbFNKZ1RrcTBCRkR4bzc2NGdYaFRvdG1yb3Jn?oc=5" rel="noopener">Anthropic收紧Claude预训练研究权限：安全护栏与科研可及性的边界之争</a></td></tr>
+          <tr><td class="src-d">12-21</td><td class="src-o">디지털투데이</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMi3AFBVV95cUxObENjYnhVTzdobDFVLWtiZGU0VWg4SzU3SjFUd0MxZ19jSjhVZ2YwRmZkYUFYTDA5VHZYenlVZ1NMaFl6SkZSTGpBeEQ4QVlCLWRUaVFZYmlCUnd0MUJDX2drcGliaDhXQXJyV0xHNjMzUDg4YXZHSmY4QlBGOGpMaXBRTzM3dHFoZ09QRWkwN0E3N0dmOEktQjhjZmhJOWw1RktKMWJfV2JjZ3F2LUsxNHdxREU1bnRJOFllbGl4U2dLN3hQUXNMaGlHdlJDeWNQcFBSNUREbmtRZVky?oc=5" rel="noopener">Anthropic限制外部使用Claude开展大模型预训练相关研究，遭Elon Musk、NVIDIA等质疑</a></td></tr>
+          <tr><td class="src-d">12-22</td><td class="src-o">AAstocks</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxPcVhjV0JhTE9iaUNNR01rUnZnX0JSeFBXNDRTNy01WWxhbV9Rekp5WU1pTFlaZVVIcUxRNVFyZGhoNUxOT29WUGtpczdvQm5FTVZxUXJ2VmF3dFNFZF9RQjQ0UTdRT1UxTlFnQ01IWXFqeElLbFRIeTRuWnY4d2gzSUxqcTZnUXM?oc=5" rel="noopener">美股异动丨Anthropic盘初跌超5%，限制外部预训练研究引发连锁反应</a></td></tr>
+          <tr><td class="src-d">12-22</td><td class="src-o">Cryptopolitan</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPVDZ2bU9DWUdTM3hqdEFHZzVLd3RTN05aNlFQakV1VEVXR2lwX0xMNWQ5dXZGRXpkVGVCakktMGNhNXk4Z09Ya252TFNsRGw2ekpfLWdCR2o3ajFoSUVnclNtZW1zbVV0SzlZMWIzbVl3XzZGSXE0b3FaSVpIUmpvcXp5VVk?oc=5" rel="noopener">Vitalik Buterin称Anthropic预训练封锁为“霸权宣示”</a></td></tr>
+          <tr><td class="src-d">12-22</td><td class="src-o">Dosya Haber</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE1pbjBnbnpTMXNnbC1LRGVaZ0hMX0w2cmxQQmxVYXl5ZkYzMGFjNG9yb2lCc2VFMl9ab0I5aE1KWmk1a2NmUFdFN3dBU2lKQVV2aUNzTW5zNTZBVzVKWS1PTFduRkxNNHVrbUxtbXVDT2pISS1rMkE?oc=5" rel="noopener">Anthropic限制预训练研究引发「退订Claude」风潮</a></td></tr>
+          <tr><td class="src-d">12-22</td><td class="src-o">aisafetyhot.com</td><td class="src-t"><a href="https://aisafetyhot.com/zh/items/dq7yndjbc5zotru5qbgsrbbt5" rel="noopener">Anthropic限制外部预训练研究引众怒，GitHub超5200仓库换用禁止Claude的新许可证</a></td></tr>
+          <tr><td class="src-d">12-22</td><td class="src-o">assets.claude.com</td><td class="src-t"><a href="https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf" rel="noopener">Claude Opus 5.6 和 Claude Sonnet 5.6 系统卡 [PDF]</a></td></tr>
+          <tr><td class="src-d">12-22</td><td class="src-o">aws.amazon.com</td><td class="src-t"><a href="https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws" rel="noopener">Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS</a></td></tr>
+          <tr><td class="src-d">12-22</td><td class="src-o">e南洋</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE1RdlhXSnlrNE12bGVEb01TN2hBWlUxX1JTd2l2cEh3U2Q5TldqQVdzeDNWSHJQMDY3RENIZWlyV1B1a2ZwakZKNmNqcWJLcXZvR1FRUUZEbXAtYmEtNnNHQXJMSQ?oc=5" rel="noopener">以安全为由限制Claude使用 Anthropic遭质疑打压竞争</a></td></tr>
+          <tr><td class="src-d">12-22</td><td class="src-o">inside.com.tw</td><td class="src-t"><a href="https://www.inside.com.tw/article/43223-anthropic-claude-opus-block-llm-pretraining" rel="noopener">Anthropic 限制用 Claude 研究 LLM 預訓練，Hugging Face 執行長批「非常糟的決定」</a></td></tr>
+          <tr><td class="src-d">12-22</td><td class="src-o">technews.tw</td><td class="src-t"><a href="https://technews.tw/2026/12/22/anthropic-launches-opus-5-6-and-sonnet-5-6" rel="noopener">「DeClaude」爭議未歇，Anthropic 新推出 Opus / Sonnet 5.6 雙模型</a></td></tr>
+          <tr><td class="src-d">12-22</td><td class="src-o">新浪网</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE9IOTRqZzgwZEhYNmpYX2hNeEZ4Q3ZRdWhILVJDREJiNjBpSzNLaXFNbi00UTI3bmx6YkhabER0aVFTNmFpZ3RiTThieEVUZjN2NG4yTXdidG5vS1JPalo5eFEwLUtmX0xiVENMV01QN2Y?oc=5" rel="noopener">英伟达回应Anthropic限制预训练研究</a></td></tr>
+          <tr><td class="src-d">12-22</td><td class="src-o">爱范儿</td><td class="src-t"><a href="https://www.ifanr.com/1703387" rel="noopener">Claude 5.6 深夜登场：能力越来越强，禁区越来越多</a></td></tr>
+          <tr><td class="src-d">12-22</td><td class="src-o">电子工程专辑EE Times China</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6WVlDLXZGSlprbi05RUw3U3BLUUVTbUk3d2FGX2NjeGVUUG5SZ0VZNDdDUHZmMFp6azhtRU1Cc3JGc0VuLW40M3BWRnRTWm1LdVhlQU1neWswZmF6?oc=5" rel="noopener">Anthropic禁止外部用Claude做大模型预训练研究、内部豁免引众怒</a></td></tr>
+          <tr><td class="src-d">12-22</td><td class="src-o">财新</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMakI4V3R3b0h2dzNsMHVPdVJ1MnN2TW1PTklWdllpNzIyamtrcjRxQWhRN3JwRWtXbVFHMGVZeUE3OHN0bU1jcU5weVVOekNvdzV5Y284dzE2enN4VWhDTWJfYlA?oc=5" rel="noopener">Anthropic将全面拦截用户大模型预训练研究 引行业抵制</a></td></tr>
+          <tr><td class="src-d">12-22</td><td class="src-o">量子位</td><td class="src-t"><a href="https://www.qbitai.com/2026/12/518477.html" rel="noopener">Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座</a></td></tr>
+          <tr><td class="src-d">12-23</td><td class="src-o">Digg</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiQkFVX3lxTE9LUHRMcExxUTdHSms0bFFDWkZsUVJodVBuRWotWmN2VWpZcGVONVFJV01JSV9lUzhZYmZpcGt2amZKUQ?oc=5" rel="noopener">Post claims Claude Code update includes Opus 5.6 and Sonnet 5.6 names</a></td></tr>
+          <tr><td class="src-d">12-23</td><td class="src-o">thezvi.wordpress.com</td><td class="src-t"><a href="https://thezvi.wordpress.com/2026/12/22/claude-opus-5-6-and-sonnet-5-6-the-system-card/" rel="noopener">Claude Opus 5.6 and Sonnet 5.6: The System Card</a></td></tr>
+          <tr><td class="src-d">12-23</td><td class="src-o">智源社区</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTFBtQzlOVUp0NWtUVXQzUlpFZHhHT0tUOFBSRzl6Vl9tZmdVbU9WTVdWQkxadl9NRW1rbmwzSlNfaEp1ZTVkRXVTaw?oc=5" rel="noopener">Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座</a></td></tr>
+          <tr><td class="src-d">12-23</td><td class="src-o">虎嗅网</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vU0J1eEllMmZQaVRSdUpsa05Kb1B3eVdHYllfelE2VXRYVF9xSXZjcmhIbkVHbGxIY0JlZE93Y19uSG56Y3Z4dDBSa1hEVktldWcwaQ?oc=5" rel="noopener">Anthropic推迟新模型预训练六周，但前沿研究持续推进引发安全承诺质疑</a></td></tr>
+        </tbody></table>
+      </details>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="h-also">
+    <h2 class="sec-h" id="h-also">同时还在进行<small>每条线右端是今天</small><a class="more" href="../">来路 →</a></h2>
+    <div class="mini" data-src="report">
+      <div class="mini-g"><h3>科技 · 同领域</h3><div class="mini-row">
+  <a class="mini-name" href="../../e/jyr7hr/">特斯拉申请加州无人驾驶测试</a>
+  <span>第 21 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:31.03%"></i><i class="dot n1" style="left:31.03%"></i><i class="dot n1" style="left:34.48%"></i><i class="dot n1" style="left:41.38%"></i><i class="dot n1 big" style="left:44.83%"></i><i class="dot n1 big" style="left:55.17%"></i><i class="dot n1" style="left:68.97%"></i><i class="dot n1 big" style="left:72.41%"></i><i class="dot n2 big" style="left:75.86%"></i><i class="dot n2 big" style="left:79.31%"></i><i class="dot n1" style="left:82.76%"></i><i class="dot n1" style="left:86.21%"></i><i class="dot n1 big" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/kakgab/">SpaceX星舰试飞与回收</a>
+  <span>第 40 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n1" style="left:41.38%"></i><i class="dot n1" style="left:48.28%"></i><i class="dot n1" style="left:58.62%"></i><i class="dot n1 big" style="left:72.41%"></i><i class="dot n1" style="left:86.21%"></i><i class="dot n1 big" style="left:89.66%"></i><i class="dot n1 big" style="left:93.1%"></i><i class="dot n3 big" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/b9w2xz/">维信诺ViP中尺寸量产</a>
+  <span>第 85 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n1" style="left:86.21%"></i><i class="dot n3 big" style="left:89.66%"></i><i class="dot n1" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/qjkhav/">DeepSeek拟向普通用户收费</a>
+  <span>第 27 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:10.34%"></i><i class="dot n1" style="left:10.34%"></i><i class="dot n1" style="left:13.79%"></i><i class="dot n1" style="left:20.69%"></i><i class="dot n1" style="left:24.14%"></i><i class="dot n1" style="left:27.59%"></i><i class="dot n3 big" style="left:68.97%"></i><i class="dot n1" style="left:72.41%"></i><i class="dot n1" style="left:79.31%"></i><i class="dot n2 big" style="left:82.76%"></i><i class="dot n3 big" style="left:93.1%"></i><i class="dot n3" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/g36h5q/">摩根大通与微软推进后量子加密</a>
+  <span>第 24 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:20.69%"></i><i class="dot n1 big" style="left:20.69%"></i><i class="dot n2 big" style="left:24.14%"></i><i class="dot n1 big" style="left:27.59%"></i><i class="dot n3 big" style="left:31.03%"></i><i class="dot n1" style="left:34.48%"></i><i class="dot n2 big" style="left:37.93%"></i><i class="dot n2 big" style="left:41.38%"></i><i class="dot n2 big" style="left:44.83%"></i><i class="dot n1" style="left:51.72%"></i><i class="dot n1 big" style="left:55.17%"></i><i class="dot n2" style="left:58.62%"></i><i class="dot n1" style="left:68.97%"></i><i class="dot n1 big" style="left:72.41%"></i><i class="dot n1 big" style="left:86.21%"></i><i class="dot n1 big" style="left:93.1%"></i><i class="dot n1 big" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/ehvkkx/">GPT-6.3 Astra需求激</a>
+  <span>第 37 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n1" style="left:58.62%"></i><i class="dot n3 big" style="left:62.07%"></i><i class="dot n1 big" style="left:65.52%"></i><i class="dot n1 big" style="left:68.97%"></i><i class="dot n1" style="left:75.86%"></i><i class="dot n1 big" style="left:79.31%"></i><i class="dot n1" style="left:82.76%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot n1 big" style="left:93.1%"></i><i class="dot n1 big" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/n8vdmp/">中国卫星互联网与遥感发射</a>
+  <span>第 35 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n1 big" style="left:0.0%"></i><i class="dot n2 big" style="left:6.9%"></i><i class="dot n1" style="left:10.34%"></i><i class="dot n1" style="left:17.24%"></i><i class="dot n1" style="left:24.14%"></i><i class="dot n1 big" style="left:31.03%"></i><i class="dot n2" style="left:58.62%"></i><i class="dot n1" style="left:68.97%"></i><i class="dot n1 big" style="left:75.86%"></i><i class="dot n1" style="left:82.76%"></i><i class="dot n1" style="left:86.21%"></i><i class="dot n3 big" style="left:93.1%"></i><i class="dot n3" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/rg4mgf/">6G工业场景技术试验启动</a>
+  <span>第 30 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:0.0%"></i><i class="dot n1 big" style="left:0.0%"></i><i class="dot n1 big" style="left:20.69%"></i><i class="dot n2 big" style="left:89.66%"></i><i class="dot n3 big" style="left:93.1%"></i><i class="dot n2" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/meanp9/">AI数据中心电力与燃气约束</a>
+  <span>第 31 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n1" style="left:6.9%"></i><i class="dot n1 big" style="left:24.14%"></i><i class="dot n1 big" style="left:31.03%"></i><i class="dot n1 big" style="left:34.48%"></i><i class="dot n2" style="left:41.38%"></i><i class="dot n1" style="left:44.83%"></i><i class="dot n1 big" style="left:55.17%"></i><i class="dot n3 big" style="left:58.62%"></i><i class="dot n1" style="left:72.41%"></i><i class="dot n1" style="left:79.31%"></i><i class="dot n2 big" style="left:82.76%"></i><i class="dot n3 big" style="left:86.21%"></i><i class="dot n1 big" style="left:89.66%"></i><i class="dot n1 big" style="left:93.1%"></i><i class="dot n1 big" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/c4teb5/">OpenAI智能体越界被叫停</a>
+  <span>第 37 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n2 big" style="left:24.14%"></i><i class="dot n1" style="left:27.59%"></i><i class="dot n3 big" style="left:34.48%"></i><i class="dot n1 big" style="left:37.93%"></i><i class="dot n1" style="left:48.28%"></i><i class="dot n1" style="left:51.72%"></i><i class="dot n1 big" style="left:62.07%"></i><i class="dot n1 big" style="left:65.52%"></i><i class="dot n2 big" style="left:68.97%"></i><i class="dot n2 big" style="left:72.41%"></i><i class="dot n1 big" style="left:75.86%"></i><i class="dot n2 big" style="left:89.66%"></i><i class="dot n1" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/sv6z6t/">国产大飞机新开沪澳航线</a>
+  <span>第 18 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:41.38%"></i><i class="dot n1" style="left:41.38%"></i><i class="dot n1 big" style="left:48.28%"></i><i class="dot n1 big" style="left:58.62%"></i><i class="dot n1" style="left:68.97%"></i><i class="dot n1" style="left:72.41%"></i><i class="dot n3 big" style="left:86.21%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot n1" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/yzyvyj/">Meta发布Muse生成模型与助</a>
+  <span>第 31 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n1 big" style="left:3.45%"></i><i class="dot n1 big" style="left:27.59%"></i><i class="dot n1 big" style="left:48.28%"></i><i class="dot n1" style="left:51.72%"></i><i class="dot n1" style="left:55.17%"></i><i class="dot n1" style="left:65.52%"></i><i class="dot n2 big" style="left:72.41%"></i><i class="dot n2 big" style="left:75.86%"></i><i class="dot n1" style="left:79.31%"></i><i class="dot n1 big" style="left:82.76%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/hejqsg/">英伟达芯片风波与出口管制</a>
+  <span>第 45 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n1 big" style="left:0.0%"></i><i class="dot n1 big" style="left:24.14%"></i><i class="dot n1" style="left:27.59%"></i><i class="dot n1 big" style="left:31.03%"></i><i class="dot n2 big" style="left:34.48%"></i><i class="dot n1 big" style="left:37.93%"></i><i class="dot n1 big" style="left:51.72%"></i><i class="dot n2 big" style="left:55.17%"></i><i class="dot n1 big" style="left:79.31%"></i><i class="dot n1 big" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/x943uz/">北京AI安全产业园开园</a>
+  <span>第 16 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:48.28%"></i><i class="dot n1 big" style="left:48.28%"></i><i class="dot n3 big" style="left:89.66%"></i><i class="dot n1" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+</div>
+      <div class="mini-g"><h3>经济</h3><div class="mini-row">
+  <a class="mini-name" href="../../e/db79g2/">追觅财务困境获京东注资</a>
+  <span>第 24 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:20.69%"></i><i class="dot n1" style="left:20.69%"></i><i class="dot n1" style="left:24.14%"></i><i class="dot n1" style="left:44.83%"></i><i class="dot n1" style="left:51.72%"></i><i class="dot n1" style="left:68.97%"></i><i class="dot n1 big" style="left:72.41%"></i><i class="dot n1 big" style="left:82.76%"></i><i class="dot n1 big" style="left:93.1%"></i><i class="dot n3 big" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/cc36u5/">Anthropic融资购芯片并上</a>
+  <span>第 23 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:24.14%"></i><i class="dot n1" style="left:24.14%"></i><i class="dot n1 big" style="left:34.48%"></i><i class="dot n1" style="left:51.72%"></i><i class="dot n1 big" style="left:58.62%"></i><i class="dot n2" style="left:72.41%"></i><i class="dot n1 big" style="left:79.31%"></i><i class="dot n1 big" style="left:82.76%"></i><i class="dot n2 big" style="left:93.1%"></i><i class="dot n1" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/d9f89r/">SpaceX向儿童账户赠股</a>
+  <span>第 28 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:6.9%"></i><i class="dot n1 big" style="left:6.9%"></i><i class="dot n1 big" style="left:10.34%"></i><i class="dot n1" style="left:20.69%"></i><i class="dot n1 big" style="left:58.62%"></i><i class="dot n1 big" style="left:62.07%"></i><i class="dot n1" style="left:65.52%"></i><i class="dot n1" style="left:68.97%"></i><i class="dot n2 big" style="left:79.31%"></i><i class="dot n1" style="left:82.76%"></i><i class="dot n1 big" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/wj8hns/">中国快递量突破2000亿件</a>
+  <span>第 17 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:44.83%"></i><i class="dot n1" style="left:48.28%"></i><i class="dot n3 big" style="left:82.76%"></i><i class="dot n1" style="left:86.21%"></i><i class="dot n1 big" style="left:93.1%"></i><i class="dot n3 big" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/uv5p2x/">Coinbase推出股票永续合约</a>
+  <span>第 51 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n1" style="left:20.69%"></i><i class="dot n1" style="left:55.17%"></i><i class="dot n1 big" style="left:72.41%"></i><i class="dot n1 big" style="left:75.86%"></i><i class="dot n1" style="left:79.31%"></i><i class="dot n1 big" style="left:82.76%"></i><i class="dot n1 big" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/xyrmgu/">耐克销售下滑冻结招聘</a>
+  <span>第 29 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:3.45%"></i><i class="dot n1" style="left:3.45%"></i><i class="dot n1" style="left:24.14%"></i><i class="dot n1 big" style="left:34.48%"></i><i class="dot n2 big" style="left:79.31%"></i><i class="dot n1" style="left:82.76%"></i><i class="dot n1 big" style="left:86.21%"></i><i class="dot n1 big" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/qs6smn/">中国全社会用电量增长4.3%</a>
+  <span>第 31 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n2 big" style="left:86.21%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot n2 big" style="left:93.1%"></i><i class="dot n2" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/xjy23p/">美光财报后股价承压</a>
+  <span>第 22 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:27.59%"></i><i class="dot n1" style="left:27.59%"></i><i class="dot n1" style="left:31.03%"></i><i class="dot n1 big" style="left:44.83%"></i><i class="dot n1 big" style="left:51.72%"></i><i class="dot n2 big" style="left:55.17%"></i><i class="dot n1" style="left:58.62%"></i><i class="dot n1 big" style="left:75.86%"></i><i class="dot n2 big" style="left:79.31%"></i><i class="dot n3 big" style="left:82.76%"></i><i class="dot n1" style="left:86.21%"></i><i class="dot n1" style="left:93.1%"></i><i class="dot n1" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/czjebr/">三星与台积电扩建得州芯片厂</a>
+  <span>第 23 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:24.14%"></i><i class="dot n1" style="left:24.14%"></i><i class="dot n2 big" style="left:72.41%"></i><i class="dot n2" style="left:75.86%"></i><i class="dot n1" style="left:79.31%"></i><i class="dot n2 big" style="left:82.76%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot n1 big" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/k58hx3/">英伟达股价腰斩后投资者重估</a>
+  <span>第 23 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:24.14%"></i><i class="dot n1 big" style="left:24.14%"></i><i class="dot n1" style="left:27.59%"></i><i class="dot n2 big" style="left:72.41%"></i><i class="dot n1" style="left:75.86%"></i><i class="dot n2 big" style="left:79.31%"></i><i class="dot n1" style="left:82.76%"></i><i class="dot n1 big" style="left:86.21%"></i><i class="dot n2 big" style="left:93.1%"></i><i class="dot n3" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/w6bnhg/">三星与美光加码HBM</a>
+  <span>第 31 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n1 big" style="left:6.9%"></i><i class="dot n1" style="left:20.69%"></i><i class="dot n2" style="left:44.83%"></i><i class="dot n1 big" style="left:68.97%"></i><i class="dot n2" style="left:75.86%"></i><i class="dot n2 big" style="left:79.31%"></i><i class="dot n1" style="left:82.76%"></i><i class="dot n1 big" style="left:93.1%"></i><i class="dot n1 big" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/zqqvmk/">美国PMI与消费者信心下滑</a>
+  <span>第 31 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n1" style="left:0.0%"></i><i class="dot n1 big" style="left:3.45%"></i><i class="dot n1" style="left:27.59%"></i><i class="dot n1 big" style="left:34.48%"></i><i class="dot n2 big" style="left:75.86%"></i><i class="dot n1" style="left:82.76%"></i><i class="dot n1 big" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/bkfm32/">奈飞获世界杯美国转播权</a>
+  <span>第 12 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:62.07%"></i><i class="dot n1" style="left:62.07%"></i><i class="dot n1 big" style="left:68.97%"></i><i class="dot n1" style="left:72.41%"></i><i class="dot n1" style="left:75.86%"></i><i class="dot n2 big" style="left:82.76%"></i><i class="dot n1 big" style="left:86.21%"></i><i class="dot n2" style="left:93.1%"></i><i class="dot n1" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/wghyq8/">Stellantis延付供应商款</a>
+  <span>第 21 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:31.03%"></i><i class="dot n1 big" style="left:31.03%"></i><i class="dot n1" style="left:48.28%"></i><i class="dot n1 big" style="left:75.86%"></i><i class="dot n2" style="left:79.31%"></i><i class="dot n1" style="left:82.76%"></i><i class="dot n1 big" style="left:86.21%"></i><i class="dot n1" style="left:93.1%"></i><i class="dot n2 big" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/wptuec/">日本央行加息至31年新高</a>
+  <span>第 36 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n1 big" style="left:0.0%"></i><i class="dot n1 big" style="left:20.69%"></i><i class="dot n1" style="left:34.48%"></i><i class="dot n1 big" style="left:41.38%"></i><i class="dot n2 big" style="left:44.83%"></i><i class="dot n1" style="left:48.28%"></i><i class="dot n2 big" style="left:51.72%"></i><i class="dot n3 big" style="left:55.17%"></i><i class="dot n3 big" style="left:58.62%"></i><i class="dot n1" style="left:75.86%"></i><i class="dot n3 big" style="left:79.31%"></i><i class="dot n2 big" style="left:82.76%"></i><i class="dot n1" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/a8s7gx/">中国LPR连续19个月不变</a>
+  <span>第 52 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot n3 big" style="left:93.1%"></i><i class="dot n3" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/vsf43c/">复仇者联盟5内地票房破8亿</a>
+  <span>第 19 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:37.93%"></i><i class="dot n2 big" style="left:37.93%"></i><i class="dot n1" style="left:55.17%"></i><i class="dot n1 big" style="left:65.52%"></i><i class="dot n1" style="left:72.41%"></i><i class="dot n3 big" style="left:75.86%"></i><i class="dot n3 big" style="left:79.31%"></i><i class="dot n1" style="left:82.76%"></i><i class="dot n1 big" style="left:86.21%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot n2 big" style="left:93.1%"></i><i class="dot n1 big" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/nqsz3r/">香港IPO热潮退烧</a>
+  <span>第 31 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n1" style="left:0.0%"></i><i class="dot n1" style="left:6.9%"></i><i class="dot n1" style="left:20.69%"></i><i class="dot n1 big" style="left:24.14%"></i><i class="dot n2 big" style="left:34.48%"></i><i class="dot n2 big" style="left:44.83%"></i><i class="dot n1" style="left:48.28%"></i><i class="dot n1 big" style="left:51.72%"></i><i class="dot n1" style="left:79.31%"></i><i class="dot n1 big" style="left:89.66%"></i><i class="dot n3" style="left:93.1%"></i><i class="dot n2" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/c4jkvw/">诺和诺德新减重针剂获FDA批准</a>
+  <span>第 17 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:44.83%"></i><i class="dot n1 big" style="left:44.83%"></i><i class="dot n1" style="left:62.07%"></i><i class="dot n1 big" style="left:75.86%"></i><i class="dot n1 big" style="left:79.31%"></i><i class="dot n3 big" style="left:82.76%"></i><i class="dot n2" style="left:86.21%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/xa9s2b/">巴西考虑发行更多熊猫债</a>
+  <span>第 16 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:48.28%"></i><i class="dot n1 big" style="left:48.28%"></i><i class="dot n1 big" style="left:55.17%"></i><i class="dot n2" style="left:58.62%"></i><i class="dot n1" style="left:79.31%"></i><i class="dot n1 big" style="left:86.21%"></i><i class="dot n1" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+</div>
+      <div class="mini-g"><h3>规则</h3><div class="mini-row">
+  <a class="mini-name" href="../../e/sssfzy/">福特保时捷等汽车召回</a>
+  <span>第 30 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:0.0%"></i><i class="dot n1" style="left:0.0%"></i><i class="dot n2 big" style="left:27.59%"></i><i class="dot n1" style="left:31.03%"></i><i class="dot n1" style="left:37.93%"></i><i class="dot n1 big" style="left:48.28%"></i><i class="dot n1" style="left:72.41%"></i><i class="dot n3" style="left:82.76%"></i><i class="dot n2 big" style="left:86.21%"></i><i class="dot n2 big" style="left:93.1%"></i><i class="dot n3 big" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/qqmx7y/">上海出租汽车条例实施</a>
+  <span>第 6 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:82.76%"></i><i class="dot n1 big" style="left:82.76%"></i><i class="dot n3 big" style="left:89.66%"></i><i class="dot n3 big" style="left:93.1%"></i><i class="dot n3 big" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/zf64vs/">尊界召回</a>
+  <span>第 77 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n1" style="left:55.17%"></i><i class="dot n1" style="left:82.76%"></i><i class="dot n3 big" style="left:86.21%"></i><i class="dot n3 big" style="left:93.1%"></i><i class="dot n1" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/qzu8tx/">哈尔滨病猪案查处</a>
+  <span>第 13 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:58.62%"></i><i class="dot n1 big" style="left:58.62%"></i><i class="dot n2 big" style="left:62.07%"></i><i class="dot n1" style="left:68.97%"></i><i class="dot n3" style="left:72.41%"></i><i class="dot n3" style="left:75.86%"></i><i class="dot n2 big" style="left:79.31%"></i><i class="dot n1" style="left:82.76%"></i><i class="dot n1 big" style="left:86.21%"></i><i class="dot n2 big" style="left:89.66%"></i><i class="dot n2 big" style="left:93.1%"></i><i class="dot n3" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/ztk4yb/">中央经济工作会议部署</a>
+  <span>第 17 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:44.83%"></i><i class="dot n3 big" style="left:44.83%"></i><i class="dot n1 big" style="left:51.72%"></i><i class="dot n3 big" style="left:55.17%"></i><i class="dot n3" style="left:58.62%"></i><i class="dot n1" style="left:68.97%"></i><i class="dot n1" style="left:82.76%"></i><i class="dot n2 big" style="left:89.66%"></i><i class="dot n1" style="left:93.1%"></i><i class="dot n1 big" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/gftwbw/">特朗普否决爱泼斯坦档案法案</a>
+  <span>第 7 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:79.31%"></i><i class="dot n1 big" style="left:79.31%"></i><i class="dot n2 big" style="left:86.21%"></i><i class="dot n2" style="left:89.66%"></i><i class="dot n1 big" style="left:93.1%"></i><i class="dot n1" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/xvtkdm/">AI替代人力与就业焦虑</a>
+  <span>第 23 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:24.14%"></i><i class="dot n1" style="left:24.14%"></i><i class="dot n2" style="left:34.48%"></i><i class="dot n1" style="left:37.93%"></i><i class="dot n1 big" style="left:55.17%"></i><i class="dot n3" style="left:58.62%"></i><i class="dot n1" style="left:72.41%"></i><i class="dot n1" style="left:75.86%"></i><i class="dot n1" style="left:79.31%"></i><i class="dot n2" style="left:86.21%"></i><i class="dot n1 big" style="left:89.66%"></i><i class="dot n3" style="left:93.1%"></i><i class="dot n1" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/f5qttx/">中通暂停涉事网点国际业务</a>
+  <span>第 4 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:89.66%"></i><i class="dot n3 big" style="left:89.66%"></i><i class="dot n3 big" style="left:93.1%"></i><i class="dot n2 big" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/rkst9j/">快手因幽灵外卖被罚4.17亿</a>
+  <span>第 30 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:0.0%"></i><i class="dot n1" style="left:0.0%"></i><i class="dot n1" style="left:48.28%"></i><i class="dot n3 big" style="left:79.31%"></i><i class="dot n1" style="left:82.76%"></i><i class="dot n1" style="left:93.1%"></i><i class="dot n1" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/eys86z/">群众身边不正之风集中整治</a>
+  <span>第 16 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:48.28%"></i><i class="dot n2" style="left:48.28%"></i><i class="dot n2 big" style="left:93.1%"></i><i class="dot n3" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/pzc2hg/">证监会查处中昊芯英等重大违法</a>
+  <span>第 6 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:82.76%"></i><i class="dot n3 big" style="left:82.76%"></i><i class="dot n2 big" style="left:89.66%"></i><i class="dot n1" style="left:93.1%"></i><i class="dot n2" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/w45w8s/">最高法涉外民商事司法解释</a>
+  <span>第 3 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:93.1%"></i><i class="dot n3 big" style="left:93.1%"></i><i class="dot n1" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/xy2yey/">美国国会通过大学体育法案</a>
+  <span>第 17 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:44.83%"></i><i class="dot n1" style="left:44.83%"></i><i class="dot n1" style="left:48.28%"></i><i class="dot n1" style="left:51.72%"></i><i class="dot n1 big" style="left:58.62%"></i><i class="dot n1" style="left:68.97%"></i><i class="dot n1" style="left:72.41%"></i><i class="dot n1 big" style="left:75.86%"></i><i class="dot n1" style="left:79.31%"></i><i class="dot n1" style="left:86.21%"></i><i class="dot n1 big" style="left:89.66%"></i><i class="dot n2 big" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/mcaxek/">金融消费投诉新规</a>
+  <span>第 6 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:82.76%"></i><i class="dot n3 big" style="left:82.76%"></i><i class="dot n3 big" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/ms2qtm/">AI网络攻击风险与后量子防御</a>
+  <span>第 36 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n1 big" style="left:20.69%"></i><i class="dot n2 big" style="left:24.14%"></i><i class="dot n1 big" style="left:27.59%"></i><i class="dot n1 big" style="left:31.03%"></i><i class="dot n2 big" style="left:34.48%"></i><i class="dot n1 big" style="left:37.93%"></i><i class="dot n1" style="left:48.28%"></i><i class="dot n1 big" style="left:58.62%"></i><i class="dot n3 big" style="left:75.86%"></i><i class="dot n2 big" style="left:79.31%"></i><i class="dot n1 big" style="left:82.76%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot n1" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+</div>
+      <div class="mini-g"><h3>世界</h3><div class="mini-row">
+  <a class="mini-name" href="../../e/d4sac7/">美国国会通过AI芯片出口管制法案</a>
+  <span>第 14 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:55.17%"></i><i class="dot n1 big" style="left:55.17%"></i><i class="dot n1 big" style="left:72.41%"></i><i class="dot n1 big" style="left:79.31%"></i><i class="dot n2 big" style="left:82.76%"></i><i class="dot n2 big" style="left:93.1%"></i><i class="dot n3 big" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/zeqn6r/">霍尔木兹油轮危机</a>
+  <span>起于 07-08</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n2 big" style="left:0.0%"></i><i class="dot n1" style="left:3.45%"></i><i class="dot n1 big" style="left:6.9%"></i><i class="dot n1" style="left:13.79%"></i><i class="dot n1 big" style="left:24.14%"></i><i class="dot n1 big" style="left:31.03%"></i><i class="dot n1 big" style="left:37.93%"></i><i class="dot n1 big" style="left:41.38%"></i><i class="dot n1 big" style="left:44.83%"></i><i class="dot n1 big" style="left:48.28%"></i><i class="dot n1" style="left:51.72%"></i><i class="dot n1" style="left:55.17%"></i><i class="dot n1 big" style="left:62.07%"></i><i class="dot n1 big" style="left:68.97%"></i><i class="dot n1 big" style="left:79.31%"></i><i class="dot n1 big" style="left:82.76%"></i><i class="dot n1 big" style="left:89.66%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/eeuyn3/">甘肃会宁5.8级地震安置</a>
+  <span>第 10 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:68.97%"></i><i class="dot n3 big" style="left:68.97%"></i><i class="dot n3 big" style="left:72.41%"></i><i class="dot n3" style="left:75.86%"></i><i class="dot n2 big" style="left:79.31%"></i><i class="dot n1" style="left:82.76%"></i><i class="dot n1 big" style="left:86.21%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/va765m/">沙丘与复仇者联盟同期上映</a>
+  <span>第 19 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:37.93%"></i><i class="dot n1 big" style="left:37.93%"></i><i class="dot n1 big" style="left:62.07%"></i><i class="dot n1" style="left:72.41%"></i><i class="dot n1 big" style="left:75.86%"></i><i class="dot n1 big" style="left:79.31%"></i><i class="dot n1 big" style="left:89.66%"></i><i class="dot n2 big" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/pjj7cy/">特朗普政府出售红十字会大楼</a>
+  <span>第 7 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:79.31%"></i><i class="dot n1" style="left:79.31%"></i><i class="dot n3 big" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/msz8xu/">美国圣诞风暴扰乱出行</a>
+  <span>第 19 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:37.93%"></i><i class="dot n1" style="left:37.93%"></i><i class="dot n1" style="left:48.28%"></i><i class="dot n1" style="left:58.62%"></i><i class="dot n1 big" style="left:79.31%"></i><i class="dot n1" style="left:86.21%"></i><i class="dot n1 big" style="left:89.66%"></i><i class="dot n2 big" style="left:93.1%"></i><i class="dot n1" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/drzctm/">万斯在保守派大会遭嘘</a>
+  <span>第 9 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:72.41%"></i><i class="dot n1" style="left:72.41%"></i><i class="dot n1 big" style="left:82.76%"></i><i class="dot n2 big" style="left:86.21%"></i><i class="dot n1 big" style="left:89.66%"></i><i class="dot n3" style="left:93.1%"></i><i class="dot n2" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/ny3tuy/">塞尔维亚军工厂爆炸</a>
+  <span>第 12 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:62.07%"></i><i class="dot n2 big" style="left:62.07%"></i><i class="dot n1" style="left:65.52%"></i><i class="dot n1" style="left:72.41%"></i><i class="dot n1" style="left:75.86%"></i><i class="dot n1" style="left:79.31%"></i><i class="dot n1 big" style="left:86.21%"></i><i class="dot n1 big" style="left:89.66%"></i><i class="dot n1" style="left:93.1%"></i><i class="dot n1" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/j685gx/">美国拟驱逐索马里难民</a>
+  <span>第 5 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:86.21%"></i><i class="dot n3 big" style="left:86.21%"></i><i class="dot n2 big" style="left:89.66%"></i><i class="dot n2" style="left:93.1%"></i><i class="dot n1" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/fumkw2/">马来西亚总理联盟伙伴退出</a>
+  <span>第 29 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:3.45%"></i><i class="dot n1" style="left:3.45%"></i><i class="dot n1 big" style="left:6.9%"></i><i class="dot n1" style="left:58.62%"></i><i class="dot n1" style="left:72.41%"></i><i class="dot n2 big" style="left:93.1%"></i><i class="dot n3 big" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/guggda/">美军士兵押注马杜罗被捕案</a>
+  <span>第 17 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:44.83%"></i><i class="dot n1 big" style="left:44.83%"></i><i class="dot n1" style="left:55.17%"></i><i class="dot n1 big" style="left:75.86%"></i><i class="dot n1" style="left:79.31%"></i><i class="dot n1" style="left:82.76%"></i><i class="dot n1 big" style="left:86.21%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/sn2892/">中国—中亚外长会晤</a>
+  <span>第 14 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:55.17%"></i><i class="dot n1" style="left:55.17%"></i><i class="dot n2 big" style="left:79.31%"></i><i class="dot n1" style="left:82.76%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot n2 big" style="left:93.1%"></i><i class="dot n1" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/ebwu93/">特朗普与习近平谈芯片合作</a>
+  <span>第 19 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:37.93%"></i><i class="dot n1 big" style="left:37.93%"></i><i class="dot n1 big" style="left:55.17%"></i><i class="dot n1 big" style="left:72.41%"></i><i class="dot n2 big" style="left:75.86%"></i><i class="dot n2 big" style="left:79.31%"></i><i class="dot n1 big" style="left:82.76%"></i><i class="dot n2" style="left:86.21%"></i><i class="dot n1 big" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/zkhqzw/">菲律宾副总统莎拉遭弹劾</a>
+  <span>第 20 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:34.48%"></i><i class="dot n1" style="left:34.48%"></i><i class="dot n1 big" style="left:58.62%"></i><i class="dot n2 big" style="left:79.31%"></i><i class="dot n1" style="left:82.76%"></i><i class="dot n1" style="left:86.21%"></i><i class="dot n3 big" style="left:93.1%"></i><i class="dot n1" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/dfgzup/">以色列新总理将晤特朗普</a>
+  <span>第 29 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:3.45%"></i><i class="dot n1" style="left:3.45%"></i><i class="dot n1 big" style="left:17.24%"></i><i class="dot n1 big" style="left:20.69%"></i><i class="dot n2 big" style="left:41.38%"></i><i class="dot n1" style="left:51.72%"></i><i class="dot n3 big" style="left:55.17%"></i><i class="dot n1" style="left:62.07%"></i><i class="dot n2" style="left:68.97%"></i><i class="dot n1 big" style="left:89.66%"></i><i class="dot n1 big" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/g4futh/">美国筹划对古巴军事行动</a>
+  <span>第 15 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:51.72%"></i><i class="dot n1 big" style="left:51.72%"></i><i class="dot n1 big" style="left:58.62%"></i><i class="dot n1" style="left:68.97%"></i><i class="dot n2 big" style="left:75.86%"></i><i class="dot n2" style="left:79.31%"></i><i class="dot n1 big" style="left:82.76%"></i><i class="dot n2 big" style="left:86.21%"></i><i class="dot n1 big" style="left:89.66%"></i><i class="dot n1 big" style="left:93.1%"></i><i class="dot n2 big" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/jumu4t/">中国3例中东呼吸综合征</a>
+  <span>第 24 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:20.69%"></i><i class="dot n2 big" style="left:20.69%"></i><i class="dot n1 big" style="left:27.59%"></i><i class="dot n1" style="left:75.86%"></i><i class="dot n2 big" style="left:79.31%"></i><i class="dot n1 big" style="left:82.76%"></i><i class="dot n3 big" style="left:89.66%"></i><i class="dot n2 big" style="left:93.1%"></i><i class="dot n2" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/bnzznd/">胡塞武装袭击沙特目标</a>
+  <span>第 29 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:3.45%"></i><i class="dot n2 big" style="left:3.45%"></i><i class="dot n1" style="left:6.9%"></i><i class="dot n1" style="left:20.69%"></i><i class="dot n2 big" style="left:41.38%"></i><i class="dot n1 big" style="left:44.83%"></i><i class="dot n1 big" style="left:51.72%"></i><i class="dot n1" style="left:68.97%"></i><i class="dot n1" style="left:86.21%"></i><i class="dot n1 big" style="left:89.66%"></i><i class="dot n1" style="left:93.1%"></i><i class="dot n2 big" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/xvpcrm/">特朗普威胁从韩国撤军</a>
+  <span>第 16 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:48.28%"></i><i class="dot n1 big" style="left:48.28%"></i><i class="dot n1" style="left:58.62%"></i><i class="dot n1" style="left:75.86%"></i><i class="dot n3 big" style="left:82.76%"></i><i class="dot n1" style="left:86.21%"></i><i class="dot n1 big" style="left:93.1%"></i><i class="dot n1" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/rzpnwr/">美军加勒比海打击疑似贩毒船</a>
+  <span>第 19 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:37.93%"></i><i class="dot n1" style="left:37.93%"></i><i class="dot n1" style="left:58.62%"></i><i class="dot n1 big" style="left:79.31%"></i><i class="dot n1 big" style="left:82.76%"></i><i class="dot n1" style="left:86.21%"></i><i class="dot n1" style="left:93.1%"></i><i class="dot n1 big" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/bnq5sa/">中国取消《沙丘3》放映</a>
+  <span>第 6 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:82.76%"></i><i class="dot n1 big" style="left:82.76%"></i><i class="dot n3 big" style="left:86.21%"></i><i class="dot n2 big" style="left:89.66%"></i><i class="dot n1 big" style="left:93.1%"></i><i class="dot n2" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/recp93/">克里米亚大桥再遭袭</a>
+  <span>第 25 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:17.24%"></i><i class="dot n1 big" style="left:17.24%"></i><i class="dot n3 big" style="left:82.76%"></i><i class="dot n2" style="left:86.21%"></i><i class="dot n3 big" style="left:89.66%"></i><i class="dot n2" style="left:93.1%"></i><i class="dot n1" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/qhwwes/">曼焦内杀害医保CEO获刑</a>
+  <span>第 19 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:37.93%"></i><i class="dot n1 big" style="left:37.93%"></i><i class="dot n1 big" style="left:55.17%"></i><i class="dot n1 big" style="left:62.07%"></i><i class="dot n3 big" style="left:82.76%"></i><i class="dot n1" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/xskha7/">世界人工智能合作组织实体化</a>
+  <span>第 9 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:72.41%"></i><i class="dot n1" style="left:72.41%"></i><i class="dot n1" style="left:75.86%"></i><i class="dot n3 big" style="left:86.21%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot n2" style="left:93.1%"></i><i class="dot n2" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/vcacsu/">首列锂电池集装箱专列开行</a>
+  <span>起于 2023-11-30</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n1" style="left:20.69%"></i><i class="dot n3 big" style="left:89.66%"></i><i class="dot n1" style="left:93.1%"></i><i class="dot n2 big" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/armxwg/">美国国防法案在参议院受阻</a>
+  <span>第 18 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:41.38%"></i><i class="dot n1" style="left:41.38%"></i><i class="dot n1 big" style="left:48.28%"></i><i class="dot n3 big" style="left:51.72%"></i><i class="dot n2 big" style="left:55.17%"></i><i class="dot n1 big" style="left:58.62%"></i><i class="dot n1" style="left:72.41%"></i><i class="dot n1 big" style="left:75.86%"></i><i class="dot n1 big" style="left:79.31%"></i><i class="dot n1 big" style="left:82.76%"></i><i class="dot n1" style="left:86.21%"></i><i class="dot n2 big" style="left:89.66%"></i><i class="dot n2 big" style="left:93.1%"></i><i class="dot n1 big" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/sdevpx/">以色列反政府抗议</a>
+  <span>第 25 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:17.24%"></i><i class="dot n1 big" style="left:17.24%"></i><i class="dot n1 big" style="left:20.69%"></i><i class="dot n1 big" style="left:44.83%"></i><i class="dot n1" style="left:48.28%"></i><i class="dot n2 big" style="left:51.72%"></i><i class="dot n2 big" style="left:58.62%"></i><i class="dot n1" style="left:68.97%"></i><i class="dot n1 big" style="left:86.21%"></i><i class="dot n1 big" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/ua57cn/">中东部雨雪冰冻天气</a>
+  <span>第 14 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:55.17%"></i><i class="dot n1" style="left:55.17%"></i><i class="dot n1" style="left:58.62%"></i><i class="dot n2 big" style="left:62.07%"></i><i class="dot n1" style="left:65.52%"></i><i class="dot n1 big" style="left:68.97%"></i><i class="dot n2 big" style="left:72.41%"></i><i class="dot n1" style="left:75.86%"></i><i class="dot n1" style="left:79.31%"></i><i class="dot n3 big" style="left:82.76%"></i><i class="dot n2 big" style="left:89.66%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/nue4d5/">海南自贸港封关一年</a>
+  <span>第 18 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:41.38%"></i><i class="dot n1" style="left:41.38%"></i><i class="dot n1" style="left:44.83%"></i><i class="dot n1" style="left:62.07%"></i><i class="dot n3 big" style="left:72.41%"></i><i class="dot n3 big" style="left:79.31%"></i><i class="dot n3 big" style="left:82.76%"></i><i class="dot n1" style="left:86.21%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot n2" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/shtk7p/">黎巴嫩真主党支持者抗议</a>
+  <span>第 19 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:37.93%"></i><i class="dot n2 big" style="left:37.93%"></i><i class="dot n2 big" style="left:41.38%"></i><i class="dot n1" style="left:44.83%"></i><i class="dot n1 big" style="left:48.28%"></i><i class="dot n2 big" style="left:51.72%"></i><i class="dot n1" style="left:55.17%"></i><i class="dot n1" style="left:68.97%"></i><i class="dot n1 big" style="left:89.66%"></i><i class="dot n2 big" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/yg82ff/">日本通过新版安保三文件</a>
+  <span>第 26 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:13.79%"></i><i class="dot n1" style="left:13.79%"></i><i class="dot n1 big" style="left:37.93%"></i><i class="dot n1" style="left:48.28%"></i><i class="dot n1" style="left:58.62%"></i><i class="dot n2" style="left:68.97%"></i><i class="dot n1" style="left:72.41%"></i><i class="dot n1 big" style="left:75.86%"></i><i class="dot n1" style="left:79.31%"></i><i class="dot n3 big" style="left:82.76%"></i><i class="dot n1" style="left:86.21%"></i><i class="dot n1 big" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/g2grnd/">美国国会通过中国汽车禁令</a>
+  <span>第 30 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:0.0%"></i><i class="dot n1" style="left:0.0%"></i><i class="dot n1" style="left:20.69%"></i><i class="dot n1" style="left:31.03%"></i><i class="dot n1" style="left:34.48%"></i><i class="dot n1" style="left:48.28%"></i><i class="dot n1 big" style="left:51.72%"></i><i class="dot n1" style="left:55.17%"></i><i class="dot n1" style="left:62.07%"></i><i class="dot n1 big" style="left:75.86%"></i><i class="dot n2 big" style="left:79.31%"></i><i class="dot n1" style="left:82.76%"></i><i class="dot n1" style="left:86.21%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/zctvdm/">英国首相拟废除上议院</a>
+  <span>第 7 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:79.31%"></i><i class="dot n2 big" style="left:79.31%"></i><i class="dot n2 big" style="left:82.76%"></i><i class="dot n1" style="left:86.21%"></i><i class="dot n2 big" style="left:89.66%"></i><i class="dot n2 big" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+</div>
+    </div>
+  </section>
+</div>
+<script src="../../swim.js?v=09bdd271" defer></script></main>
+<footer class="foot">
+  <div class="frame foot-in">
+    <div>
+      <p class="foot-h">led to today</p>
+      <p>记的是：今天的事，是怎么一路走到今天的。</p>
+      <p>由公开报道自动整理，以原文为准。起因、往后和各方说法是对报道的归纳；带日子的经过可以点出处去核对。</p>
+      <p>每小时整点后更新；本页截至 12-23 17:00（北京时间）。</p>
+      <p class="foot-links"><a href="../../e/">来路</a><a href="../../days/">往日</a><a href="../../about/">说明</a><a href="../../feed.xml">RSS 订阅</a></p>
+    </div>
+    <div>
+      <p class="foot-h">往日</p>
+      <p class="foot-days"><a href="../../2026/12/23/">12-23<small>周三</small></a><a href="../../2026/12/22/">12-22<small>周二</small></a><a href="../../2026/12/21/">12-21<small>周一</small></a><a href="../../2026/12/20/">12-20<small>周日</small></a><a href="../../2026/12/19/">12-19<small>周六</small></a><a href="../../2026/12/18/">12-18<small>周五</small></a><a href="../../2026/12/17/">12-17<small>周四</small></a></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
