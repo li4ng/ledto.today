@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title data-src="report">字节AI智能体RCE漏洞被利用：来龙去脉 · led to today</title>
+<meta name="description" data-src="report" content="黑客利用字节跳动AI智能体关键RCE漏洞，并竞相开发iPhone漏洞。Blackboard确认遭安全入侵后把全球学习管理系统下线，美洲、欧洲、中东、非洲、亚太及美国政府云用户受影响；同时字节开源AI智能体UI-TARS…">
+<link rel="canonical" href="https://ledto.today/e/vkctbx/">
+<meta property="og:url" content="https://ledto.today/e/vkctbx/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="led to today">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" data-src="report" content="字节AI智能体RCE漏洞被利用：来龙去脉 · led to today">
+<meta property="og:description" data-src="report" content="黑客利用字节跳动AI智能体关键RCE漏洞，并竞相开发iPhone漏洞。Blackboard确认遭安全入侵后把全球学习管理系统下线，美洲、欧洲、中东、非洲、亚太及美国政府云用户受影响；同时字节开源AI智能体UI-TARS…">
+<meta property="article:published_time" content="2026-12-02">
+<meta property="article:modified_time" content="2026-12-30">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "author": {"@type": "Organization", "name": "led to today", "url": "https://ledto.today/"}, "dateModified": "2026-12-30", "datePublished": "2026-12-02", "description": "黑客利用字节跳动AI智能体关键RCE漏洞，并竞相开发iPhone漏洞。Blackboard确认遭安全入侵后把全球学习管理系统下线，美洲、欧洲、中东、非洲、亚太及美国政府云用户受影响；同时字节开源AI智能体UI-TARS…", "headline": "字节AI智能体RCE漏洞被利用", "inLanguage": "zh-CN", "mainEntityOfPage": "https://ledto.today/e/vkctbx/", "publisher": {"@type": "Organization", "name": "led to today", "url": "https://ledto.today/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://ledto.today/", "name": "led to today", "position": 1}, {"@type": "ListItem", "item": "https://ledto.today/e/", "name": "来路", "position": 2}, {"@type": "ListItem", "item": "https://ledto.today/e/vkctbx/", "name": "字节AI智能体RCE漏洞被利用", "position": 3}]}]</script>
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css?v=2d89ca8e">
+<link rel="alternate" type="application/rss+xml" title="led to today" href="../../feed.xml">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="top">
+  <div class="frame top-in">
+    <a class="brand" href="../../" aria-label="led to today 首页">
+      <span class="brand-led">led to</span>
+      <svg width="30" height="12" viewBox="0 0 30 12" aria-hidden="true"><line class="brand-run" x1="1" y1="6" x2="21" y2="6"/><circle class="brand-dot" cx="24.5" cy="6" r="4.5"/></svg>
+      <span>today</span>
+    </a>
+    <nav class="nav" aria-label="栏目">
+      <a href="../../">今天</a>
+      <a href="../../e/" aria-current="page">来路</a>
+      <a href="../../days/">往日</a>
+      <a href="../../about/">说明</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="band">
+  <div class="frame head">
+    <div data-src="report">
+      <p class="crumb"><a href="../">来路</a><span>›</span><a href="../#a-tech">科技</a></p>
+      <h1 class="head-name">字节AI智能体RCE漏洞被利用</h1>
+<p class="head-now">黑客利用字节跳动AI智能体关键RCE漏洞，并竞相开发iPhone漏洞。</p>      <p class="meta">
+<span>首见于 2026-12-02</span><span>第 33 天</span>        <span>19 家媒体报道</span>
+<span>截至 01-03 05:00</span>      </p>
+<p class="head-lead">Blackboard确认遭安全入侵后把全球学习管理系统下线，美洲、欧洲、中东、非洲、亚太及美国政府云用户受影响；同时字节开源AI智能体UI-TARS一个CVSS 10.0的远程执行漏洞正被利用，源码已修但npm包未更新。</p>    </div>
+    <figure class="bars" aria-label="近 30 天每日报道篇数">
+      <figcaption>每日报道篇数<span>近 30 天，最多一天 5 篇</span></figcaption>
+      <div class="bars-plot"><i style="height:1px" class="" title="2026-12-05 · 0 篇"></i><i style="height:1px" class="" title="2026-12-06 · 0 篇"></i><i style="height:36px" class="" title="2026-12-07 · 4 篇"></i><i style="height:19px" class="" title="2026-12-08 · 2 篇"></i><i style="height:44px" class=" big" title="2026-12-09 · 5 篇 · 有当时的大事"></i><i style="height:36px" class="" title="2026-12-10 · 4 篇"></i><i style="height:28px" class=" big" title="2026-12-11 · 3 篇 · 有当时的大事"></i><i style="height:1px" class="" title="2026-12-12 · 0 篇"></i><i style="height:1px" class="" title="2026-12-13 · 0 篇"></i><i style="height:1px" class="" title="2026-12-14 · 0 篇"></i><i style="height:11px" class=" big" title="2026-12-15 · 1 篇 · 有当时的大事"></i><i style="height:44px" class="" title="2026-12-16 · 5 篇"></i><i style="height:11px" class="" title="2026-12-17 · 1 篇"></i><i style="height:11px" class="" title="2026-12-18 · 1 篇"></i><i style="height:11px" class="" title="2026-12-19 · 1 篇"></i><i style="height:1px" class="" title="2026-12-20 · 0 篇"></i><i style="height:1px" class="" title="2026-12-21 · 0 篇"></i><i style="height:28px" class="" title="2026-12-22 · 3 篇"></i><i style="height:11px" class="" title="2026-12-23 · 1 篇"></i><i style="height:1px" class="" title="2026-12-24 · 0 篇"></i><i style="height:11px" class="" title="2026-12-25 · 1 篇"></i><i style="height:11px" class="" title="2026-12-26 · 1 篇"></i><i style="height:1px" class=" big" title="2026-12-27 · 0 篇 · 有当时的大事"></i><i style="height:28px" class="" title="2026-12-28 · 3 篇"></i><i style="height:19px" class=" big" title="2026-12-29 · 2 篇 · 有当时的大事"></i><i style="height:44px" class=" big" title="2026-12-30 · 5 篇 · 有当时的大事"></i><i style="height:19px" class="" title="2026-12-31 · 2 篇"></i><i style="height:44px" class="" title="01-01 · 5 篇"></i><i style="height:1px" class="" title="01-02 · 0 篇"></i><i style="height:11px" class="now" title="01-03 · 1 篇"></i></div>
+      <p class="bars-ax"><span>2026-12-05</span><span>今天截至 05:00，未满一天</span></p>
+<p class="bars-key"><i></i>深色的那天有当时的大事</p>    </figure>
+  </div>
+</section>
+
+<div class="frame">
+  <section class="sec" aria-labelledby="h-path">
+    <h2 class="sec-h" id="h-path">一路到今天<small>起因和往后是对报道的归纳；线上的点是带日子的经过，下面逐条列出</small></h2>
+    <div class="path" data-src="report">
+      <div class="path-col path-cause">
+        <span class="path-h">起因</span>
+        <div class="node"><p class="node-t">美国收紧AI芯片出口限制</p><p class="node-more">腾讯、阿里、字节把2027年英伟达预算转向国产芯片</p><p class="node-how">→ 预算转向</p></div>
+        <div class="node"><p class="node-t">字节AI研发提速、领导层大调整</p><p class="node-more">梁汝波接管Seed实验室，追赶Anthropic与OpenAI</p><p class="node-how">→ 开源智能体</p></div>
+        <div class="node"><p class="node-t">微软IIS/ASP.NET漏洞被蠕虫利用</p><p class="node-more">NemesIIS披露数小时内即遭利用，微软发紧急补丁</p><p class="node-how">→ 同类漏洞潮</p></div>
+      </div>
+      <div class="path-col path-line">
+        <p class="path-cap">首见于 2026-12-02 · 11 条经过</p>
+        <div class="track" aria-hidden="true"><i class="track-run" style="left:0"></i><i class="dot n1 big" style="left:0.0%"></i><i class="dot n1" style="left:3.12%"></i><i class="dot n2 big" style="left:21.88%"></i><i class="dot n1 big" style="left:28.12%"></i><i class="dot n1 big" style="left:40.62%"></i><i class="dot n1" style="left:43.75%"></i><i class="dot n1 big" style="left:78.12%"></i><i class="dot n2 big" style="left:84.38%"></i><i class="dot n1 big" style="left:87.5%"></i><i class="dot-now"></i></div>
+
+        <div class="path-ax" aria-hidden="true"><span style="left:0%">2026-12-02</span><span style="left:50.0%">2026-12-18</span><span class="now" style="left:100%">今天</span></div>
+        <ol class="recent" aria-label="最近几步">
+<li><b>2026-12-27</b>因安全事件把全球LMS服务下线</li><li><b>2026-12-29</b>确认入侵影响部分客户环境</li><li><b>2026-12-30</b>黑客利用UI-TARS关键RCE漏洞</li>        </ol>
+      </div>
+      <div class="path-col path-now">
+        <span class="path-h">到今天</span>
+        <div class="node"><p class="node-t">Blackboard全球LMS仍下线</p><p class="node-more">确认入侵，影响美洲、欧洲、中东、非洲、亚太及政府云</p></div>
+        <div class="node"><p class="node-t">UI-TARS漏洞正被利用</p><p class="node-more">CVSS 10.0，源码已修但3个npm包未更新</p></div>
+      </div>
+      <div class="path-col path-next">
+        <span class="path-h">往后</span>
+        <div class="node"><p class="node-how">等待恢复 →</p><p class="node-t">Blackboard客户等待恢复与通知</p><p class="node-more">学校需评估数据是否泄露</p></div>
+        <div class="node"><p class="node-how">需推补丁 →</p><p class="node-t">npm包补丁推送</p><p class="node-more">未更新前开源部署仍暴露</p></div>
+        <div class="node"><p class="node-how">预算转向 →</p><p class="node-t">英特尔中国AI芯片承诺落地</p></div>
+        <span class="path-h alt-h">也可能</span>
+        <div class="node node-alt"><p class="node-how">及时修复 →</p><p class="node-t">补丁及时推送，暴露面收窄</p></div>
+        <div class="node node-alt"><p class="node-how">继续滞后 →</p><p class="node-t">补丁继续滞后，攻击扩大</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="who" aria-labelledby="h-who">
+    <h2 class="sec-h" id="h-who">各方做了什么<small>一列是一方，从上往下是先后；箭头是「因为这个，才有那个」；蓝底的是当时的大事。点一格看那天的出处</small></h2>
+<p class="swim-old">前面还有 6 步（2026-12-02–2026-12-16），两周前的、后来没再接上，先收起来了，都在下面<a href="#trail">经过</a>里。</p>    <div class="swim-scroll" data-src="report">
+      <div class="swim">
+        <svg class="swim-lines" aria-hidden="true"></svg>
+        <div class="swim-grid" style="grid-template-columns:auto repeat(2,minmax(150px,1fr))">
+<div class="swim-band" style="grid-column:2;grid-row:1 / span 5"></div><div class="swim-band" style="grid-column:3;grid-row:1 / span 5"></div><p class="swim-lane" style="grid-column:2;grid-row:1">Blackboard</p><p class="swim-lane" style="grid-column:3;grid-row:1">字节跳动</p><p class="swim-step" style="grid-column:1;grid-row:2">12/9</p><p class="swim-step" style="grid-column:1;grid-row:3">12/27</p><p class="swim-step" style="grid-column:1;grid-row:4">12/29</p><p class="swim-step" style="grid-column:1;grid-row:5">12/30</p><div class="swim-cell" data-step="0" style="grid-column:3;grid-row:2"><a class="swim-box big" href="#d-2026-12-09" data-id="e3">梁汝波接管全部AI研发，Seed实验室归其领导</a></div><div class="swim-cell" data-step="1" style="grid-column:2;grid-row:3"><a class="swim-box big" href="#d-2026-12-27" data-id="e8">因安全事件把全球LMS服务下线</a></div><div class="swim-cell" data-step="2" style="grid-column:2;grid-row:4"><a class="swim-box big" href="#d-2026-12-29" data-id="e9" data-after="e8">确认入侵影响部分客户环境</a></div><div class="swim-cell" data-step="2" style="grid-column:3;grid-row:4"><a class="swim-box big" href="#d-2026-12-29" data-id="e10" data-after="e3">UI-TARS服务器漏洞源码已修但npm未推补丁</a></div><div class="swim-cell" data-step="3" style="grid-column:3;grid-row:5"><a class="swim-box big" href="#d-2026-12-30" data-id="e11" data-after="e10">黑客利用UI-TARS关键RCE漏洞</a></div>        </div>
+      </div>
+    </div>
+    <div class="who swim-narrow" data-src="report">
+      <div class="who-row">
+        <p class="who-n">Blackboard<small>2 步 · 首见 2026-12-27</small></p>
+        <ol><li><a href="#d-2026-12-27">2026-12-27</a>因安全事件把全球LMS服务下线</li><li><a href="#d-2026-12-29">2026-12-29</a>确认入侵影响部分客户环境</li></ol>
+      </div>
+      <div class="who-row">
+        <p class="who-n">字节跳动<small>5 步 · 首见 2026-12-03</small></p>
+        <ol><li><a href="#d-2026-12-09">2026-12-09</a>梁汝波接管全部AI研发，Seed实验室归其领导</li><li><a href="#d-2026-12-16">2026-12-16</a>美国议员质疑TikTok与字节的独立性</li><li><a href="#d-2026-12-29">2026-12-29</a>UI-TARS服务器漏洞源码已修但npm未推补丁</li><li><a href="#d-2026-12-30">2026-12-30</a>黑客利用UI-TARS关键RCE漏洞</li></ol>
+      </div>
+      <div class="who-row">
+        <p class="who-n">微软<small>3 步 · 首见 2026-12-09</small></p>
+        <ol><li><a href="#d-2026-12-09">2026-12-09</a>月度更新修复ASP.NET未认证RCE漏洞</li><li><a href="#d-2026-12-11">2026-12-11</a>罕见发布计划外紧急补丁修IIS零日</li><li><a href="#d-2026-12-15">2026-12-15</a>NemesIIS漏洞被自传播蠕虫利用</li></ol>
+      </div>
+      <div class="who-row">
+        <p class="who-n">腾讯、阿里<small>1 步 · 首见 2026-12-02</small></p>
+        <ol><li><a href="#d-2026-12-02">2026-12-02</a>把2027年英伟达预算转向国产芯片</li></ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="faq" aria-labelledby="h-faq">
+    <h2 class="sec-h" id="h-faq">常见问题<small>对报道的归纳，一问一答；回答下面是它依据的那几步</small></h2>
+    <div data-src="report">
+<p class="faq-line">美国收紧AI芯片出口，腾讯、阿里、字节把2027年英伟达预算转向国产芯片，英特尔拿到超200万颗承诺；同时字节开源AI智能体UI-TARS一个CVSS 10.0漏洞正被利用，源码已修但npm包没更新。</p>      <dl class="faq">
+        <div class="qa">
+          <dt>Blackboard这次到底有多严重？</dt>
+          <dd>
+            <p class="qa-a">已确认是安全入侵，公司把全球LMS下线，影响美洲、欧洲、中东、非洲、亚太及美国政府云；具体泄露了什么还没公布。</p>
+<ol class="qa-chain"><li><a href="#d-2026-12-27"><b>2026-12-27</b>Blackboard因入侵下线全球LMS</a></li></ol><p class="step-by">据 <a href="https://status.blackboard.com/incidents/c35ypdd8l8zq" rel="noopener">status.blackboard.com</a>、<a href="https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/" rel="noopener">SecurityWeek</a>、<a href="https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/" rel="noopener">BleepingComputer</a></p>          </dd>
+        </div>
+        <div class="qa">
+          <dt>UI-TARS漏洞为什么还在被利用？</dt>
+          <dd>
+            <p class="qa-a">源码已经修了，但补丁没推到npm，3个包仍未修补，所以用npm安装的部署还暴露着，CVSS 10.0。</p>
+<ol class="qa-chain"><li><a href="#d-2026-12-09"><b>2026-12-09</b>字节梁汝波接管全部AI研发</a></li><li><a href="#d-2026-12-29"><b>2026-12-29</b>UI-TARS漏洞CVSS 10.0，源码已修</a></li><li><a href="#d-2026-12-30"><b>2026-12-30</b>npm包未更新，漏洞正被利用</a></li></ol><p class="step-by">据 <a href="https://www.bloomberg.com/news/articles/2026-12-09/bytedance-reshuffles-leadership-to-quicken-ai-development" rel="noopener">Bloomberg</a>、<a href="https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html" rel="noopener">The Hacker News</a>、<a href="https://thedefiant.io/frontier/ai/bytedance-s-ui-tars-server-flaw-still-has-no-npm-patch" rel="noopener">The Defiant</a></p>          </dd>
+        </div>
+        <div class="qa">
+          <dt>英特尔真能接住这笔生意吗？</dt>
+          <dd>
+            <p class="qa-a">还只是采购承诺，报道明确说没有确定订单；播客嘉宾也提醒这是purchase agreement，不是确认的营收。</p>
+<ol class="qa-chain"><li><a href="#d-2026-12-02"><b>2026-12-02</b>三大厂把2027年英伟达预算转向国产</a></li></ol><p class="step-by">据 <a href="https://www.investing.com/news/stock-market-news/exclusivetencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs-sources-say-5060309" rel="noopener">Investing.com</a>、<a href="https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources" rel="noopener">South China Morning Post</a>、<a href="https://www.zaobao.com.sg/news/china/story20261222-10190794" rel="noopener">联合早报</a></p>          </dd>
+        </div>
+        <div class="qa">
+          <dt>接下来看什么能知道结果？</dt>
+          <dd>
+            <p class="qa-a">看Blackboard何时恢复并公布泄露范围、UI-TARS的npm包是否更新、英特尔承诺是否转为确定订单。</p>
+<ol class="qa-chain"><li><a href="#d-2026-12-30"><b>2026-12-30</b>npm包未更新，漏洞正被利用</a></li><li><a href="#d-2026-12-27"><b>2026-12-27</b>Blackboard因入侵下线全球LMS</a></li></ol><p class="step-by">据 <a href="https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561" rel="noopener">Investing.com</a>、<a href="https://www.zaobao.com.sg/news/china/story20261222-10190794" rel="noopener">联合早报</a>、<a href="https://seekingalpha.com/news/4685566-intel-wins-chip-purchase-commitments-from-bytedance-alibaba-and-tencent-amid-nvidias-china-challenges---reuters" rel="noopener">Seeking Alpha</a></p>          </dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+</div>
+
+<div class="frame split">
+  <div class="split-main">
+  <section class="sec" id="trail" aria-labelledby="h-trail">
+    <h2 class="sec-h" id="h-trail">经过<small>11 条，从 2026-12-02 一路到今天；实心点是当时的大事</small></h2>
+    <div class="trail" data-src="report">
+      <div class="day-g" id="d-2026-12-02">
+        <p class="day-d">12-02<small>2026 年</small></p>
+        <div>
+          <ul>
+            <li class="step big">把2027年英伟达预算转向国产芯片<span class="step-by">据 <a href="https://www.investing.com/news/stock-market-news/exclusivetencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs-sources-say-5060309" rel="noopener">Investing.com</a>、<a href="https://seekingalpha.com/news/4678472-china-tech-giants-tencent-alibaba-bytedance-shift-2027-nvidia-budgets-to-domestic-chips---reuters" rel="noopener">Seeking Alpha</a>、<a href="https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources" rel="noopener">South China Morning Post</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="day-g" id="d-2026-12-03">
+        <p class="day-d">12-03<small>2026 年</small></p>
+        <div>
+          <ul>
+            <li class="step">巴西数据中心12亿美元贷款被银行重估<span class="step-by">据 <a href="https://www.bloomberg.com/news/articles/2026-12-03/bytedance-s-brazil-data-center-push-hits-snag-after-us-crackdown" rel="noopener">Bloomberg</a>、<a href="https://qz.com/bytedance-brazil-data-center-loan-banks-chip-controls-120326" rel="noopener">Quartz</a></span></li>
+          </ul>
+<div class="nums-day"><p class="num"><b>$1.2 billion</b><span>字节巴西数据中心项目贷款</span></p></div>        </div>
+      </div>
+      <div class="gap"><p>中间 5 天没有新经过</p></div>
+      <div class="day-g" id="d-2026-12-09">
+        <p class="day-d">12-09<small>2026 年</small></p>
+        <div>
+          <ul>
+            <li class="step big">梁汝波接管全部AI研发，Seed实验室归其领导<span class="step-by">据 <a href="https://www.bloomberg.com/news/articles/2026-12-09/bytedance-reshuffles-leadership-to-quicken-ai-development" rel="noopener">Bloomberg</a>、<a href="https://qz.com/bytedance-ceo-ai-overhaul-seed-liang-rubo-120926" rel="noopener">Quartz</a></span></li>
+            <li class="step big">月度更新修复ASP.NET未认证RCE漏洞<span class="step-by">据 <a href="https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html" rel="noopener">The Hacker News</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="day-g" id="d-2026-12-11">
+        <p class="day-d">12-11<small>2026 年</small></p>
+        <div>
+          <ul>
+            <li class="step big">罕见发布计划外紧急补丁修IIS零日<span class="step-by">据 <a href="https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/" rel="noopener">BleepingComputer</a>、<a href="https://wallstreetcn.com/articles/3787847" rel="noopener">华尔街见闻</a>、<a href="https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html" rel="noopener">The Hacker News</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="gap"><p>中间 3 天没有新经过</p></div>
+      <div class="day-g" id="d-2026-12-15">
+        <p class="day-d">12-15<small>2026 年</small></p>
+        <div>
+          <ul>
+            <li class="step big">NemesIIS漏洞被自传播蠕虫利用<span class="step-by">据 <a href="https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/" rel="noopener">BleepingComputer</a>、<a href="https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html" rel="noopener">The Hacker News</a>、<a href="https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers" rel="noopener">Dark Reading</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="day-g" id="d-2026-12-16">
+        <p class="day-d">12-16<small>2026 年</small></p>
+        <div>
+          <ul>
+            <li class="step">美国议员质疑TikTok与字节的独立性<span class="step-by">据 <a href="https://www.bloomberg.com/news/articles/2026-12-15/lawmakers-challenge-tiktok-us-on-bytedance-relationship" rel="noopener">Bloomberg</a>、<a href="https://www.scmp.com/news/us/article/3378230/us-lawmakers-question-tiktoks-independence-chinas-bytedance" rel="noopener">South China Morning Post</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="gap"><p>中间 5 天没有新经过</p></div>
+      <div class="day-g" id="d-2026-12-22">
+        <p class="day-d">12-22<small>2026 年</small></p>
+        <div>
+          <ul>
+          </ul>
+<div class="nums-day"><p class="num"><b>2 million</b><span>英特尔Crescent Island芯片采购承诺量</span></p></div>        </div>
+      </div>
+      <div class="day-g" id="d-2026-12-23">
+        <p class="day-d">12-23<small>2026 年</small></p>
+        <div>
+          <ul>
+          </ul>
+<div class="nums-day"><p class="num"><b>$22 bln</b><span>报道中的英特尔AI芯片潜在交易额</span></p></div>        </div>
+      </div>
+      <div class="gap"><p>中间 3 天没有新经过</p></div>
+      <div class="day-g" id="d-2026-12-27">
+        <p class="day-d">12-27<small>2026 年</small></p>
+        <div>
+          <ul>
+            <li class="step big">因安全事件把全球LMS服务下线<span class="step-by">据 <a href="https://status.blackboard.com/incidents/c35ypdd8l8zq" rel="noopener">status.blackboard.com</a>、<a href="https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/" rel="noopener">SecurityWeek</a>、<a href="https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/" rel="noopener">BleepingComputer</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="day-g" id="d-2026-12-29">
+        <p class="day-d">12-29<small>2026 年</small></p>
+        <div>
+          <ul>
+            <li class="step big">确认入侵影响部分客户环境<span class="step-by">据 <a href="https://status.blackboard.com/incidents/c35ypdd8l8zq" rel="noopener">status.blackboard.com</a>、<a href="https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/" rel="noopener">SecurityWeek</a>、<a href="https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/" rel="noopener">BleepingComputer</a></span></li>
+            <li class="step big">UI-TARS服务器漏洞源码已修但npm未推补丁<span class="step-by">据 <a href="https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html" rel="noopener">The Hacker News</a>、<a href="https://thedefiant.io/frontier/ai/bytedance-s-ui-tars-server-flaw-still-has-no-npm-patch" rel="noopener">The Defiant</a>、<a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/" rel="noopener">BleepingComputer</a></span></li>
+          </ul>
+<div class="nums-day"><p class="num"><b>10.0</b><span>UI-TARS服务器漏洞CVSS评分</span></p><p class="num"><b>3 个包</b><span>UI-TARS未推送补丁的npm包数</span></p></div>        </div>
+      </div>
+      <div class="day-g" id="d-2026-12-30">
+        <p class="day-d">12-30<small>2026 年</small></p>
+        <div>
+          <ul>
+            <li class="step big">黑客利用UI-TARS关键RCE漏洞<span class="step-by">据 <a href="https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html" rel="noopener">The Hacker News</a>、<a href="https://thedefiant.io/frontier/ai/bytedance-s-ui-tars-server-flaw-still-has-no-npm-patch" rel="noopener">The Defiant</a>、<a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/" rel="noopener">BleepingComputer</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="gap"><p>中间 3 天没有新经过</p></div>
+      <div class="day-g is-today" id="d-2027-01-03">
+        <p class="day-d">今天<small>截至 05:00</small></p>
+        <div><p class="today-note">今天暂无新的经过，已有 1 篇相关报道。</p></div>
+      </div>
+    </div>
+  </section>
+  </div>
+
+  <aside class="side stick" data-src="report">
+    <section class="sec" aria-labelledby="h-watch">
+      <h2 class="sec-h" id="h-watch">往后留意</h2>
+      <ul class="notes"><li>Blackboard公布恢复时间表与数据泄露范围</li><li>UI-TARS的npm包是否推送补丁</li><li>英特尔中国AI芯片承诺是否转为确定订单</li></ul>
+    </section>
+    <section class="sec" aria-labelledby="h-open">
+      <h2 class="sec-h" id="h-open">尚无定论</h2>
+      <ul class="notes open"><li>Blackboard入侵的具体手法、泄露了哪些数据，报道只说影响部分客户环境，没有细节。</li><li>UI-TARS漏洞的利用规模有多大，报道只说正在被积极利用，没有受害数量。</li><li>英特尔超200万颗芯片只是采购承诺，报道明确说尚无确定订单，能否落地未知。</li></ul>
+    </section>
+  </aside>
+</div>
+
+<div class="frame">
+  <section class="sec" id="ties" aria-labelledby="h-ties">
+    <h2 class="sec-h" id="h-ties">和它连着的<small>一件推着另一件；对报道的归纳</small></h2>
+    <ul class="ties" data-src="report">
+      <li>
+        <p class="tie-h"><span class="tie-self">这件事</span><i>→ 助长攻击 →</i><a href="../../e/ms2qtm/">黑客借AI攻击银企直联账户</a></p>
+<p class="tie-w">黑客利用字节AI智能体RCE漏洞</p>      </li>
+    </ul>
+  </section>
+  <section class="sec" id="sources" aria-labelledby="h-src">
+    <h2 class="sec-h" id="h-src">出处<small>19 家媒体，每家列最早的一篇；点标题读原文</small></h2>
+    <div data-src="outlet">
+      <table class="src"><tbody>
+        <tr><td class="src-d">2026-12-02</td><td class="src-o">Investing.com</td><td class="src-t"><a href="https://www.investing.com/news/stock-market-news/exclusivetencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs-sources-say-5060309" rel="noopener">独家：腾讯、阿里、字节将英伟达预算转向国产芯片</a></td></tr>
+        <tr><td class="src-d">2026-12-02</td><td class="src-o">Seeking Alpha</td><td class="src-t"><a href="https://seekingalpha.com/news/4678472-china-tech-giants-tencent-alibaba-bytedance-shift-2027-nvidia-budgets-to-domestic-chips---reuters" rel="noopener">中国科技巨头腾讯、阿里巴巴和字节跳动将 2027 年 Nvidia 预算转向国产芯片 - Reuters</a></td></tr>
+        <tr><td class="src-d">2026-12-02</td><td class="src-o">South China Morning Post</td><td class="src-t"><a href="https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources" rel="noopener">腾讯、阿里、字节将英伟达预算转向国产芯片：消息人士称</a></td></tr>
+        <tr><td class="src-d">2026-12-03</td><td class="src-o">Bloomberg</td><td class="src-t"><a href="https://www.bloomberg.com/news/articles/2026-12-03/bytedance-s-brazil-data-center-push-hits-snag-after-us-crackdown" rel="noopener">ByteDance 巴西数据中心推进受阻，因美国打压</a></td></tr>
+        <tr><td class="src-d">2026-12-03</td><td class="src-o">Quartz</td><td class="src-t"><a href="https://qz.com/bytedance-brazil-data-center-loan-banks-chip-controls-120326" rel="noopener">Banks are stalling a $1.2 billion loan for ByteDance&#39;s Brazil data center</a></td></tr>
+        <tr><td class="src-d">2026-12-09</td><td class="src-o">The Hacker News</td><td class="src-t"><a href="https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html" rel="noopener">Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request</a></td></tr>
+        <tr><td class="src-d">2026-12-11</td><td class="src-o">BleepingComputer</td><td class="src-t"><a href="https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/" rel="noopener">Microsoft发布紧急补丁，修复遭攻击利用的新IIS零日漏洞</a></td></tr>
+        <tr><td class="src-d">2026-12-11</td><td class="src-o">IT之家</td><td class="src-t"><a href="https://www.ithome.com/1/040/574.htm" rel="noopener">微软 IIS 零日漏洞遭黑客利用：无需登录即可绕过访问限制，至少 2724 家组织、3004 台服务器受影响</a></td></tr>
+        <tr><td class="src-d">2026-12-11</td><td class="src-o">Nasdaq</td><td class="src-t"><a href="https://www.nasdaq.com/articles/microsoft-issues-emergency-iis-security-update-actively-exploited-critical-flaw" rel="noopener">针对遭在途利用的严重漏洞，微软紧急发布IIS安全更新</a></td></tr>
+        <tr><td class="src-d">2026-12-11</td><td class="src-o">SecurityWeek</td><td class="src-t"><a href="https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/" rel="noopener">微软针对又一个遭利用的IIS漏洞发布带外修复程序</a></td></tr>
+        <tr><td class="src-d">2026-12-11</td><td class="src-o">华尔街见闻</td><td class="src-t"><a href="https://wallstreetcn.com/articles/3787847" rel="noopener">微软罕见发布紧急补丁！高危IIS漏洞已遭黑客利用，无需登录即可绕过访问限制</a></td></tr>
+        <tr><td class="src-d">2026-12-16</td><td class="src-o">Dark Reading</td><td class="src-t"><a href="https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers" rel="noopener">自传播NemesIIS蠕虫正瞄准存在漏洞的服务器</a></td></tr>
+      </tbody></table>
+      <details class="src-rest">
+        <summary>其余 7 家</summary>
+        <table class="src"><tbody>
+          <tr><td class="src-d">2026-12-16</td><td class="src-o">The Record</td><td class="src-t"><a href="https://therecord.media/nemesiis-autohunt" rel="noopener">Microsoft确认自我传播蠕虫病毒正利用NemesIIS漏洞</a></td></tr>
+          <tr><td class="src-d">2026-12-22</td><td class="src-o">technews.tw</td><td class="src-t"><a href="https://technews.tw/2026/12/22/intel-secures-2-million-ai-chip-orders-china" rel="noopener">英特爾傳取得中國逾 200 萬顆 AI 晶片採購承諾，潛在規模上看 220 億美元</a></td></tr>
+          <tr><td class="src-d">2026-12-22</td><td class="src-o">联合早报</td><td class="src-t"><a href="https://www.zaobao.com.sg/news/china/story20261222-10190794" rel="noopener">英伟达在华受挫 英特尔据报获逾200万枚AI晶片采购承诺</a></td></tr>
+          <tr><td class="src-d">2026-12-22</td><td class="src-o">虎嗅</td><td class="src-t"><a href="https://www.huxiu.com/article/4915872.html" rel="noopener">替代英伟达？传英特尔新GPU获中国200亿美元大单</a></td></tr>
+          <tr><td class="src-d">2026-12-24</td><td class="src-o">TheStreet</td><td class="src-t"><a href="https://www.thestreet.com/technology/intel-wants-nvidia-china-spot" rel="noopener">Nvidia 在中国受挫;Intel 欲占据其位置</a></td></tr>
+          <tr><td class="src-d">2026-12-27</td><td class="src-o">status.blackboard.com</td><td class="src-t"><a href="https://status.blackboard.com/incidents/c35ypdd8l8zq" rel="noopener">Global Blackboard因安全事件服务中断</a></td></tr>
+          <tr><td class="src-d">2026-12-29</td><td class="src-o">The Defiant</td><td class="src-t"><a href="https://thedefiant.io/frontier/ai/bytedance-s-ui-tars-server-flaw-still-has-no-npm-patch" rel="noopener">字节UI-TARS服务器漏洞仍无npm补丁</a></td></tr>
+        </tbody></table>
+      </details>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="h-also">
+    <h2 class="sec-h" id="h-also">同时还在进行<small>同领域里最近有新经过的 12 件，每条线右端是今天</small><a class="more" href="../">全部在来路 →</a></h2>
+    <div class="mini" data-src="report">
+<div class="mini-row">
+  <a class="mini-name" href="../../e/k2jstz/">三星电子计划验证High-NA EUV技术</a>
+  <span>第 29 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:3.45%"></i><i class="dot n1" style="left:3.45%"></i><i class="dot n1 big" style="left:6.9%"></i><i class="dot n1" style="left:13.79%"></i><i class="dot n1" style="left:37.93%"></i><i class="dot n1" style="left:44.83%"></i><i class="dot n1" style="left:75.86%"></i><i class="dot n2 big" style="left:86.21%"></i><i class="dot n2 big" style="left:89.66%"></i><i class="dot n1" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/cnyaxw/">SpaceX与英伟达推进太空数据中心</a>
+  <span>第 32 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n1" style="left:6.9%"></i><i class="dot n1 big" style="left:17.24%"></i><i class="dot n1" style="left:34.48%"></i><i class="dot n2 big" style="left:72.41%"></i><i class="dot n1" style="left:75.86%"></i><i class="dot n1 big" style="left:82.76%"></i><i class="dot n2 big" style="left:89.66%"></i><i class="dot n1" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/nzx4sy/">阿里发布Qwen-Image-3.5</a>
+  <span>第 32 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n2 big" style="left:13.79%"></i><i class="dot n1" style="left:34.48%"></i><i class="dot n1" style="left:41.38%"></i><i class="dot n1" style="left:58.62%"></i><i class="dot n1" style="left:68.97%"></i><i class="dot n1" style="left:72.41%"></i><i class="dot n2 big" style="left:86.21%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot n1 big" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/xhnknr/">特斯拉第三代人形机器人亮相</a>
+  <span>第 29 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:3.45%"></i><i class="dot n1" style="left:3.45%"></i><i class="dot n2 big" style="left:6.9%"></i><i class="dot n1" style="left:34.48%"></i><i class="dot n1 big" style="left:37.93%"></i><i class="dot n1 big" style="left:62.07%"></i><i class="dot n1 big" style="left:82.76%"></i><i class="dot n1 big" style="left:89.66%"></i><i class="dot n2 big" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/zvs479/">NSA点名AI可破加密算法</a>
+  <span>第 33 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n1" style="left:62.07%"></i><i class="dot n1" style="left:65.52%"></i><i class="dot n1 big" style="left:75.86%"></i><i class="dot n3 big" style="left:82.76%"></i><i class="dot n1" style="left:86.21%"></i><i class="dot n3 big" style="left:89.66%"></i><i class="dot n1" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/q54rs6/">比特币开发者更新量子升级提案</a>
+  <span>第 17 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:44.83%"></i><i class="dot n1 big" style="left:44.83%"></i><i class="dot n2 big" style="left:48.28%"></i><i class="dot n1" style="left:55.17%"></i><i class="dot n1" style="left:68.97%"></i><i class="dot n2 big" style="left:89.66%"></i><i class="dot n1" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/dy675p/">AI安全事件与Anthropic拦截攻击</a>
+  <span>第 6 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:82.76%"></i><i class="dot n1 big" style="left:82.76%"></i><i class="dot n1 big" style="left:86.21%"></i><i class="dot n3 big" style="left:89.66%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/yn9zbn/">SK海力士加码AI内存与投资</a>
+  <span>第 40 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n1" style="left:3.45%"></i><i class="dot n1" style="left:6.9%"></i><i class="dot n1 big" style="left:13.79%"></i><i class="dot n1 big" style="left:20.69%"></i><i class="dot n1 big" style="left:41.38%"></i><i class="dot n2 big" style="left:44.83%"></i><i class="dot n2 big" style="left:55.17%"></i><i class="dot n1 big" style="left:62.07%"></i><i class="dot n2 big" style="left:65.52%"></i><i class="dot n1 big" style="left:68.97%"></i><i class="dot n2 big" style="left:75.86%"></i><i class="dot n3 big" style="left:79.31%"></i><i class="dot n2 big" style="left:86.21%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/k35acs/">谷歌Gemini模型代码被盗</a>
+  <span>第 35 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n1 big" style="left:0.0%"></i><i class="dot n1" style="left:3.45%"></i><i class="dot n1 big" style="left:6.9%"></i><i class="dot n1 big" style="left:41.38%"></i><i class="dot n1 big" style="left:48.28%"></i><i class="dot n3 big" style="left:55.17%"></i><i class="dot n1 big" style="left:79.31%"></i><i class="dot n1 big" style="left:82.76%"></i><i class="dot n3 big" style="left:86.21%"></i><i class="dot n3 big" style="left:89.66%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/cc36u5/">马斯克工程师被曝用Claude训练Grok</a>
+  <span>第 46 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n1 big" style="left:10.34%"></i><i class="dot n1 big" style="left:17.24%"></i><i class="dot n1" style="left:20.69%"></i><i class="dot n1 big" style="left:24.14%"></i><i class="dot n2 big" style="left:34.48%"></i><i class="dot n1 big" style="left:37.93%"></i><i class="dot n1 big" style="left:41.38%"></i><i class="dot n2 big" style="left:44.83%"></i><i class="dot n1 big" style="left:48.28%"></i><i class="dot n2 big" style="left:55.17%"></i><i class="dot n1" style="left:68.97%"></i><i class="dot n1 big" style="left:79.31%"></i><i class="dot n1 big" style="left:86.21%"></i><i class="dot n3 big" style="left:89.66%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/j6e2ff/">国产运12E飞机南极首飞</a>
+  <span>第 28 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:6.9%"></i><i class="dot n1" style="left:6.9%"></i><i class="dot n1 big" style="left:55.17%"></i><i class="dot n1" style="left:72.41%"></i><i class="dot n1 big" style="left:79.31%"></i><i class="dot n1" style="left:82.76%"></i><i class="dot n1" style="left:86.21%"></i><i class="dot n2" style="left:89.66%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/j8uz95/">智能体支付可链接性</a>
+  <span>第 14 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:55.17%"></i><i class="dot n1 big" style="left:55.17%"></i><i class="dot n1" style="left:58.62%"></i><i class="dot n1 big" style="left:79.31%"></i><i class="dot n2" style="left:82.76%"></i><i class="dot n1" style="left:86.21%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot-now"></i></div>
+
+</div>
+    </div>
+  </section>
+</div>
+<script src="../../swim.js?v=09bdd271" defer></script></main>
+<footer class="foot">
+  <div class="frame foot-in">
+    <div>
+      <p class="foot-h">led to today</p>
+      <p>记的是：今天的事，是怎么一路走到今天的。</p>
+      <p>由公开报道自动整理，以原文为准。起因、往后和各方说法是对报道的归纳；带日子的经过可以点出处去核对。</p>
+      <p>每小时整点后更新；本页截至 01-03 05:00（北京时间）。</p>
+      <p class="foot-links"><a href="../../e/">来路</a><a href="../../days/">往日</a><a href="../../about/">说明</a><a href="../../feed.xml">RSS 订阅</a></p>
+    </div>
+    <div>
+      <p class="foot-h">往日</p>
+      <p class="foot-days"><a href="../../2027/01/03/">01-03<small>周日</small></a><a href="../../2027/01/02/">01-02<small>周六</small></a><a href="../../2027/01/01/">01-01<small>周五</small></a><a href="../../2026/12/31/">2026-12-31<small>周四</small></a><a href="../../2026/12/30/">2026-12-30<small>周三</small></a><a href="../../2026/12/29/">2026-12-29<small>周二</small></a><a href="../../2026/12/28/">2026-12-28<small>周一</small></a></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

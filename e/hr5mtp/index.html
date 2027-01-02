@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title data-src="report">Red Hat调查Ansible Galaxy遭黑客：来龙去脉 · led to today</title>
+<meta name="description" data-src="report" content="Red Hat正在调查Ansible Galaxy遭黑客攻击事件。Red Hat 正在调查 Ansible Galaxy 遭黑客入侵：攻击者利用零日漏洞，在导入集合时执行代码并窃取凭证。该社区中心已下线，Red Hat…">
+<link rel="canonical" href="https://ledto.today/e/hr5mtp/">
+<meta property="og:url" content="https://ledto.today/e/hr5mtp/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="led to today">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" data-src="report" content="Red Hat调查Ansible Galaxy遭黑客：来龙去脉 · led to today">
+<meta property="og:description" data-src="report" content="Red Hat正在调查Ansible Galaxy遭黑客攻击事件。Red Hat 正在调查 Ansible Galaxy 遭黑客入侵：攻击者利用零日漏洞，在导入集合时执行代码并窃取凭证。该社区中心已下线，Red Hat…">
+<meta property="article:published_time" content="2026-12-28">
+<meta property="article:modified_time" content="2026-12-30">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "author": {"@type": "Organization", "name": "led to today", "url": "https://ledto.today/"}, "dateModified": "2026-12-30", "datePublished": "2026-12-28", "description": "Red Hat正在调查Ansible Galaxy遭黑客攻击事件。Red Hat 正在调查 Ansible Galaxy 遭黑客入侵：攻击者利用零日漏洞，在导入集合时执行代码并窃取凭证。该社区中心已下线，Red Hat…", "headline": "Red Hat调查Ansible Galaxy遭黑客", "inLanguage": "zh-CN", "mainEntityOfPage": "https://ledto.today/e/hr5mtp/", "publisher": {"@type": "Organization", "name": "led to today", "url": "https://ledto.today/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://ledto.today/", "name": "led to today", "position": 1}, {"@type": "ListItem", "item": "https://ledto.today/e/", "name": "来路", "position": 2}, {"@type": "ListItem", "item": "https://ledto.today/e/hr5mtp/", "name": "Red Hat调查Ansible Galaxy遭黑客", "position": 3}]}]</script>
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css?v=2d89ca8e">
+<link rel="alternate" type="application/rss+xml" title="led to today" href="../../feed.xml">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="top">
+  <div class="frame top-in">
+    <a class="brand" href="../../" aria-label="led to today 首页">
+      <span class="brand-led">led to</span>
+      <svg width="30" height="12" viewBox="0 0 30 12" aria-hidden="true"><line class="brand-run" x1="1" y1="6" x2="21" y2="6"/><circle class="brand-dot" cx="24.5" cy="6" r="4.5"/></svg>
+      <span>today</span>
+    </a>
+    <nav class="nav" aria-label="栏目">
+      <a href="../../">今天</a>
+      <a href="../../e/" aria-current="page">来路</a>
+      <a href="../../days/">往日</a>
+      <a href="../../about/">说明</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="band">
+  <div class="frame head">
+    <div data-src="report">
+      <p class="crumb"><a href="../">来路</a><span>›</span><a href="../#a-rules">规则</a></p>
+      <h1 class="head-name">Red Hat调查Ansible Galaxy遭黑客</h1>
+<p class="head-now">Red Hat正在调查Ansible Galaxy遭黑客攻击事件</p>      <p class="meta">
+<span>首见于 2026-12-28</span><span>第 7 天</span>        <span>8 家媒体报道</span>
+<span>截至 01-03 05:00</span>      </p>
+<p class="head-lead">Red Hat 正在调查 Ansible Galaxy 遭黑客入侵：攻击者利用零日漏洞，在导入集合时执行代码并窃取凭证。该社区中心已下线，Red Hat 正排查影响。</p>    </div>
+    <figure class="bars" aria-label="近 30 天每日报道篇数">
+      <figcaption>每日报道篇数<span>近 30 天，最多一天 6 篇</span></figcaption>
+      <div class="bars-plot"><i style="height:1px" class="" title="2026-12-05 · 0 篇"></i><i style="height:1px" class="" title="2026-12-06 · 0 篇"></i><i style="height:1px" class="" title="2026-12-07 · 0 篇"></i><i style="height:1px" class="" title="2026-12-08 · 0 篇"></i><i style="height:1px" class="" title="2026-12-09 · 0 篇"></i><i style="height:1px" class="" title="2026-12-10 · 0 篇"></i><i style="height:1px" class="" title="2026-12-11 · 0 篇"></i><i style="height:1px" class="" title="2026-12-12 · 0 篇"></i><i style="height:1px" class="" title="2026-12-13 · 0 篇"></i><i style="height:1px" class="" title="2026-12-14 · 0 篇"></i><i style="height:1px" class="" title="2026-12-15 · 0 篇"></i><i style="height:1px" class="" title="2026-12-16 · 0 篇"></i><i style="height:1px" class="" title="2026-12-17 · 0 篇"></i><i style="height:1px" class="" title="2026-12-18 · 0 篇"></i><i style="height:1px" class="" title="2026-12-19 · 0 篇"></i><i style="height:1px" class="" title="2026-12-20 · 0 篇"></i><i style="height:1px" class="" title="2026-12-21 · 0 篇"></i><i style="height:1px" class="" title="2026-12-22 · 0 篇"></i><i style="height:1px" class="" title="2026-12-23 · 0 篇"></i><i style="height:1px" class="" title="2026-12-24 · 0 篇"></i><i style="height:1px" class="" title="2026-12-25 · 0 篇"></i><i style="height:1px" class="" title="2026-12-26 · 0 篇"></i><i style="height:1px" class="" title="2026-12-27 · 0 篇"></i><i style="height:10px" class="" title="2026-12-28 · 1 篇"></i><i style="height:44px" class=" big" title="2026-12-29 · 6 篇 · 有当时的大事"></i><i style="height:30px" class="" title="2026-12-30 · 4 篇"></i><i style="height:1px" class="" title="2026-12-31 · 0 篇"></i><i style="height:1px" class="" title="01-01 · 0 篇"></i><i style="height:1px" class="" title="01-02 · 0 篇"></i><i style="height:1px" class="now" title="01-03 · 0 篇"></i></div>
+      <p class="bars-ax"><span>2026-12-05</span><span>今天截至 05:00，未满一天</span></p>
+<p class="bars-key"><i></i>深色的那天有当时的大事</p>    </figure>
+  </div>
+</section>
+
+<div class="frame">
+  <section class="sec" aria-labelledby="h-path">
+    <h2 class="sec-h" id="h-path">一路到今天<small>起因和往后是对报道的归纳；线上的点是带日子的经过，下面逐条列出</small></h2>
+    <div class="path" data-src="report">
+      <div class="path-col path-cause">
+        <span class="path-h">起因</span>
+      </div>
+      <div class="path-col path-line">
+        <p class="path-cap">首见于 2026-12-28 · 6 条经过</p>
+        <div class="track" aria-hidden="true"><i class="track-run" style="left:0"></i><i class="dot n1" style="left:0.0%"></i><i class="dot n3 big" style="left:16.67%"></i><i class="dot n2" style="left:33.33%"></i><i class="dot-now"></i></div>
+
+        <div class="path-ax" aria-hidden="true"><span style="left:0%">2026-12-28</span><span class="now" style="left:100%">今天</span></div>
+        <ol class="recent" aria-label="最近几步">
+<li><b>2026-12-28</b>社区中心处于宕机状态，社区正在处理</li><li><b>2026-12-29</b>因安全事件将 Galaxy 下线并展开调查</li><li><b>2026-12-30</b>被提醒撤销 GitHub 访问授权</li>        </ol>
+      </div>
+      <div class="path-col path-now">
+        <span class="path-h">到今天</span>
+        <div class="node"><p class="node-t">Galaxy 已下线，Red Hat 调查中</p><p class="node-more">社区中心处于宕机状态</p></div>
+      </div>
+      <div class="path-col path-next">
+        <span class="path-h">往后</span>
+        <div class="node"><p class="node-how">提醒用户 →</p><p class="node-t">用户核查并轮换凭证</p><p class="node-more">核查 12 月 7 日后下载的 collections，撤销 GitHub 授权</p></div>
+        <div class="node"><p class="node-how">展开调查 →</p><p class="node-t">Red Hat 公布调查结果</p><p class="node-more">目前尚无时间表</p></div>
+        <span class="path-h alt-h">也可能</span>
+        <div class="node node-alt"><p class="node-how">若有限 →</p><p class="node-t">若影响范围有限</p><p class="node-more">Galaxy 恢复上线，信任受损</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="who" aria-labelledby="h-who">
+    <h2 class="sec-h" id="h-who">各方做了什么<small>一列是一方，从上往下是先后；箭头是「因为这个，才有那个」；蓝底的是当时的大事。点一格看那天的出处</small></h2>
+    <div class="swim-scroll" data-src="report">
+      <div class="swim">
+        <svg class="swim-lines" aria-hidden="true"></svg>
+        <div class="swim-grid" style="grid-template-columns:auto repeat(4,minmax(150px,1fr))">
+<div class="swim-band" style="grid-column:2;grid-row:1 / span 5"></div><div class="swim-band" style="grid-column:3;grid-row:1 / span 5"></div><div class="swim-band" style="grid-column:4;grid-row:1 / span 5"></div><div class="swim-band" style="grid-column:5;grid-row:1 / span 5"></div><p class="swim-lane" style="grid-column:2;grid-row:1">Red Hat</p><p class="swim-lane" style="grid-column:3;grid-row:1">Ansible Galaxy</p><p class="swim-lane" style="grid-column:4;grid-row:1">攻击者</p><p class="swim-lane" style="grid-column:5;grid-row:1">社区用户</p><p class="swim-step" style="grid-column:1;grid-row:2">12/28</p><p class="swim-step" style="grid-column:1;grid-row:3">12/29</p><p class="swim-step" style="grid-column:1;grid-row:4"></p><p class="swim-step" style="grid-column:1;grid-row:5">12/29–30</p><div class="swim-cell" data-step="0" style="grid-column:3;grid-row:2"><a class="swim-box" href="#d-2026-12-28" data-id="e1">社区中心处于宕机状态，社区正在处理</a></div><div class="swim-cell" data-step="1" style="grid-column:2;grid-row:3"><a class="swim-box big" href="#d-2026-12-29" data-id="e2" data-after="e1">因安全事件将 Galaxy 下线并展开调查</a></div><div class="swim-cell" data-step="2" style="grid-column:4;grid-row:4"><a class="swim-box big" href="#d-2026-12-29" data-id="e3" data-after="e2">利用零日漏洞，在导入集合时执行代码并窃取凭证</a></div><div class="swim-cell" data-step="3" style="grid-column:2;grid-row:5"><a class="swim-box" href="#d-2026-12-30" data-id="e6" data-after="e2">事件引发对软件仓库信任的讨论</a></div><div class="swim-cell" data-step="3" style="grid-column:4;grid-row:5"><a class="swim-box" href="#d-2026-12-29" data-id="e4" data-after="e3">上传旨在窃取凭证的集合</a></div><div class="swim-cell" data-step="3" style="grid-column:5;grid-row:5"><a class="swim-box" href="#d-2026-12-30" data-id="e5" data-after="e3">被提醒撤销 GitHub 访问授权</a></div>        </div>
+      </div>
+    </div>
+    <div class="who swim-narrow" data-src="report">
+      <div class="who-row">
+        <p class="who-n">Red Hat<small>2 步 · 首见 2026-12-29</small></p>
+        <ol><li><a href="#d-2026-12-29">2026-12-29</a>因安全事件将 Galaxy 下线并展开调查</li><li><a href="#d-2026-12-30">2026-12-30</a>事件引发对软件仓库信任的讨论</li></ol>
+      </div>
+      <div class="who-row">
+        <p class="who-n">Ansible Galaxy<small>1 步 · 首见 2026-12-28</small></p>
+        <ol><li><a href="#d-2026-12-28">2026-12-28</a>社区中心处于宕机状态，社区正在处理</li></ol>
+      </div>
+      <div class="who-row">
+        <p class="who-n">攻击者<small>2 步 · 首见 2026-12-29</small></p>
+        <ol><li><a href="#d-2026-12-29">2026-12-29</a>利用零日漏洞，在导入集合时执行代码并窃取凭证</li><li><a href="#d-2026-12-29">2026-12-29</a>上传旨在窃取凭证的集合</li></ol>
+      </div>
+      <div class="who-row">
+        <p class="who-n">社区用户<small>1 步 · 首见 2026-12-30</small></p>
+        <ol><li><a href="#d-2026-12-30">2026-12-30</a>被提醒撤销 GitHub 访问授权</li></ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="faq" aria-labelledby="h-faq">
+    <h2 class="sec-h" id="h-faq">常见问题<small>对报道的归纳，一问一答；回答下面是它依据的那几步</small></h2>
+    <div data-src="report">
+<p class="faq-line">攻击者利用零日漏洞在 Ansible Galaxy 导入集合时执行代码并窃取凭证，Red Hat 已将该社区中心下线调查，用户被提醒核查 12 月 7 日后下载的 collections。</p>      <dl class="faq">
+        <div class="qa">
+          <dt>这次入侵是怎么发生的？</dt>
+          <dd>
+            <p class="qa-a">攻击者利用零日漏洞，在导入集合时执行代码并窃取凭证，还上传了旨在窃取凭证的集合。</p>
+<ol class="qa-chain"><li><a href="#d-2026-12-29"><b>2026-12-29</b>攻击者利用零日漏洞</a></li><li><a href="#d-2026-12-29"><b>2026-12-29</b>在导入集合时执行代码窃取凭证</a></li></ol><p class="step-by">据 <a href="https://www.techmeme.com/261228/p21" rel="noopener">techmeme.com</a>、<a href="https://siliconangle.com/2026/12/28/hackers-breach-ansible-galaxy-automation-workflow-registry/" rel="noopener">siliconangle.com</a>、<a href="https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html" rel="noopener">The Hacker News</a></p>          </dd>
+        </div>
+        <div class="qa">
+          <dt>我该做什么？</dt>
+          <dd>
+            <p class="qa-a">核查 12 月 7 日后从 Ansible Galaxy 下载的 collections，并撤销 GitHub 访问授权。</p>
+<ol class="qa-chain"><li>用户被提醒核查并轮换凭证</li></ol><p class="step-by">据 <a href="https://thedefiant.io/frontier/technology/ansible-galaxy-taken-offline-after-security-incident" rel="noopener">The Defiant</a>、<a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxOQVAzVUZRQXJtUWRBa21YWU5PZTNEZTZidEVwam9hdDdKd0VRelRDZEZfQlJSNTZNT1gzU1BXWUJlb0NiT2tiR3NIU2tvUzR4YlBJMXNVdjJXdW5EeGRpOWlJNkNhTFhHRXNvS0lmSFE2MmFRbFFSWkd1TDBENV96ZDB4X2FINUpFdHRtaVNnNjkzN2d2bEVBdUhCZUlsNEdoRHVIMmstUGlaN0pF?oc=5" rel="noopener">Meteora Web</a></p>          </dd>
+        </div>
+        <div class="qa">
+          <dt>接下来看什么能知道答案？</dt>
+          <dd>
+            <p class="qa-a">看 Red Hat 公布的调查结果和 Galaxy 恢复上线的时间，目前都没有时间表。</p>
+<ol class="qa-chain"><li><a href="#d-2026-12-29"><b>2026-12-29</b>Red Hat 将 Galaxy 下线调查</a></li></ol><p class="step-by">据 <a href="https://www.techmeme.com/261228/p21" rel="noopener">techmeme.com</a>、<a href="https://thedefiant.io/frontier/technology/ansible-galaxy-taken-offline-after-security-incident" rel="noopener">The Defiant</a>、<a href="https://siliconangle.com/2026/12/28/hackers-breach-ansible-galaxy-automation-workflow-registry/" rel="noopener">siliconangle.com</a></p>          </dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+</div>
+
+<div class="frame split">
+  <div class="split-main">
+  <section class="sec" id="trail" aria-labelledby="h-trail">
+    <h2 class="sec-h" id="h-trail">经过<small>6 条，从 2026-12-28 一路到今天；实心点是当时的大事</small></h2>
+    <div class="trail" data-src="report">
+      <div class="day-g" id="d-2026-12-28">
+        <p class="day-d">12-28<small>2026 年</small></p>
+        <div>
+          <ul>
+            <li class="step">社区中心处于宕机状态，社区正在处理<span class="step-by">据 <a href="https://thedefiant.io/frontier/technology/ansible-galaxy-taken-offline-after-security-incident" rel="noopener">The Defiant</a>、<a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxOQVAzVUZRQXJtUWRBa21YWU5PZTNEZTZidEVwam9hdDdKd0VRelRDZEZfQlJSNTZNT1gzU1BXWUJlb0NiT2tiR3NIU2tvUzR4YlBJMXNVdjJXdW5EeGRpOWlJNkNhTFhHRXNvS0lmSFE2MmFRbFFSWkd1TDBENV96ZDB4X2FINUpFdHRtaVNnNjkzN2d2bEVBdUhCZUlsNEdoRHVIMmstUGlaN0pF?oc=5" rel="noopener">Meteora Web</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="day-g" id="d-2026-12-29">
+        <p class="day-d">12-29<small>2026 年</small></p>
+        <div>
+          <ul>
+            <li class="step big">因安全事件将 Galaxy 下线并展开调查<span class="step-by">据 <a href="https://www.techmeme.com/261228/p21" rel="noopener">techmeme.com</a>、<a href="https://thedefiant.io/frontier/technology/ansible-galaxy-taken-offline-after-security-incident" rel="noopener">The Defiant</a>、<a href="https://siliconangle.com/2026/12/28/hackers-breach-ansible-galaxy-automation-workflow-registry/" rel="noopener">siliconangle.com</a></span></li>
+            <li class="step big">利用零日漏洞，在导入集合时执行代码并窃取凭证<span class="step-by">据 <a href="https://www.techmeme.com/261228/p21" rel="noopener">techmeme.com</a>、<a href="https://siliconangle.com/2026/12/28/hackers-breach-ansible-galaxy-automation-workflow-registry/" rel="noopener">siliconangle.com</a>、<a href="https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html" rel="noopener">The Hacker News</a></span></li>
+            <li class="step">上传旨在窃取凭证的集合<span class="step-by">据 <a href="https://www.techmeme.com/261228/p21" rel="noopener">techmeme.com</a>、<a href="https://siliconangle.com/2026/12/28/hackers-breach-ansible-galaxy-automation-workflow-registry/" rel="noopener">siliconangle.com</a>、<a href="https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html" rel="noopener">The Hacker News</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="day-g" id="d-2026-12-30">
+        <p class="day-d">12-30<small>2026 年</small></p>
+        <div>
+          <ul>
+            <li class="step">被提醒撤销 GitHub 访问授权<span class="step-by">据 <a href="https://thedefiant.io/frontier/technology/ansible-galaxy-taken-offline-after-security-incident" rel="noopener">The Defiant</a>、<a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxOQVAzVUZRQXJtUWRBa21YWU5PZTNEZTZidEVwam9hdDdKd0VRelRDZEZfQlJSNTZNT1gzU1BXWUJlb0NiT2tiR3NIU2tvUzR4YlBJMXNVdjJXdW5EeGRpOWlJNkNhTFhHRXNvS0lmSFE2MmFRbFFSWkd1TDBENV96ZDB4X2FINUpFdHRtaVNnNjkzN2d2bEVBdUhCZUlsNEdoRHVIMmstUGlaN0pF?oc=5" rel="noopener">Meteora Web</a></span></li>
+            <li class="step">事件引发对软件仓库信任的讨论<span class="step-by">据 <a href="https://www.techmeme.com/261228/p21" rel="noopener">techmeme.com</a>、<a href="https://siliconangle.com/2026/12/28/hackers-breach-ansible-galaxy-automation-workflow-registry/" rel="noopener">siliconangle.com</a>、<a href="https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html" rel="noopener">The Hacker News</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="gap"><p>中间 3 天没有新经过</p></div>
+      <div class="day-g is-today" id="d-2027-01-03">
+        <p class="day-d">今天<small>截至 05:00</small></p>
+        <div><p class="today-note">今天暂无新的经过。</p></div>
+      </div>
+    </div>
+  </section>
+  </div>
+
+  <aside class="side stick" data-src="report">
+    <section class="sec" aria-labelledby="h-watch">
+      <h2 class="sec-h" id="h-watch">往后留意</h2>
+      <ul class="notes"><li>Red Hat 公布调查结果与影响范围</li><li>Galaxy 恢复上线</li></ul>
+    </section>
+    <section class="sec" aria-labelledby="h-open">
+      <h2 class="sec-h" id="h-open">尚无定论</h2>
+      <ul class="notes open"><li>入侵起始时间（12 月 7 日）只是 Lava 的推断，Red Hat 尚未确认。</li><li>受影响凭证的具体范围和数量尚未公布。</li><li>Galaxy 何时恢复上线没有时间表。</li></ul>
+    </section>
+  </aside>
+</div>
+
+<div class="frame">
+  <section class="sec" id="sources" aria-labelledby="h-src">
+    <h2 class="sec-h" id="h-src">出处<small>8 家媒体，每家列最早的一篇；点标题读原文</small></h2>
+    <div data-src="outlet">
+      <table class="src"><tbody>
+        <tr><td class="src-d">2026-12-29</td><td class="src-o">BleepingComputer</td><td class="src-t"><a href="https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/" rel="noopener">Red Hat 因安全漏洞关闭 Ansible Galaxy</a></td></tr>
+        <tr><td class="src-d">2026-12-29</td><td class="src-o">SecurityWeek</td><td class="src-t"><a href="https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/" rel="noopener">Red Hat 调查 Ansible Galaxy 黑客攻击</a></td></tr>
+        <tr><td class="src-d">2026-12-29</td><td class="src-o">The Defiant</td><td class="src-t"><a href="https://thedefiant.io/frontier/technology/ansible-galaxy-taken-offline-after-security-incident" rel="noopener">Ansible Galaxy因安全事件下线</a></td></tr>
+        <tr><td class="src-d">2026-12-29</td><td class="src-o">The Hacker News</td><td class="src-t"><a href="https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html" rel="noopener">黑客入侵 Ansible Galaxy 植入针对用户 GitHub OAuth Token 的代码</a></td></tr>
+        <tr><td class="src-d">2026-12-29</td><td class="src-o">siliconangle.com</td><td class="src-t"><a href="https://siliconangle.com/2026/12/28/hackers-breach-ansible-galaxy-automation-workflow-registry/" rel="noopener">黑客入侵Ansible Galaxy自动化工作流注册表</a></td></tr>
+        <tr><td class="src-d">2026-12-29</td><td class="src-o">techmeme.com</td><td class="src-t"><a href="https://www.techmeme.com/261228/p21" rel="noopener">Ansible Galaxy 遭零日漏洞入侵，Red Hat 调查</a></td></tr>
+        <tr><td class="src-d">2026-12-30</td><td class="src-o">Meteora Web</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxOQVAzVUZRQXJtUWRBa21YWU5PZTNEZTZidEVwam9hdDdKd0VRelRDZEZfQlJSNTZNT1gzU1BXWUJlb0NiT2tiR3NIU2tvUzR4YlBJMXNVdjJXdW5EeGRpOWlJNkNhTFhHRXNvS0lmSFE2MmFRbFFSWkd1TDBENV96ZDB4X2FINUpFdHRtaVNnNjkzN2d2bEVBdUhCZUlsNEdoRHVIMmstUGlaN0pF?oc=5" rel="noopener">Ansible Galaxy 被入侵，如何撤销 GitHub 访问授权</a></td></tr>
+        <tr><td class="src-d">2026-12-30</td><td class="src-o">remio</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxPdk1SQXozWDYySVZIM3l2RzVhTGMyMVFIR3hWYnRTdFJZd3pZcmg0QTV3NWRMSWt0cHJKbHFjWWxJMmxQLXFFeUpqalNZbms5WngtakhudzVwSGxtNWZTY05MQ3ExRWRXQXJJQ0dXV1lGNTZtT3N0RkEtcWFLb3UxcFhxaHdpZjJ2NUE?oc=5" rel="noopener">Ansible Galaxy 遭入侵，软件仓库信任面临考验</a></td></tr>
+      </tbody></table>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="h-also">
+    <h2 class="sec-h" id="h-also">同时还在进行<small>同领域里最近有新经过的 12 件，每条线右端是今天</small><a class="more" href="../">全部在来路 →</a></h2>
+    <div class="mini" data-src="report">
+<div class="mini-row">
+  <a class="mini-name" href="../../e/fkuz3a/">美国会与监管机构加密立法</a>
+  <span>第 34 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n1 big" style="left:0.0%"></i><i class="dot n1" style="left:6.9%"></i><i class="dot n1" style="left:10.34%"></i><i class="dot n1" style="left:13.79%"></i><i class="dot n1" style="left:17.24%"></i><i class="dot n2 big" style="left:24.14%"></i><i class="dot n1 big" style="left:34.48%"></i><i class="dot n1" style="left:37.93%"></i><i class="dot n1" style="left:44.83%"></i><i class="dot n1 big" style="left:51.72%"></i><i class="dot n1 big" style="left:62.07%"></i><i class="dot n1" style="left:65.52%"></i><i class="dot n2" style="left:79.31%"></i><i class="dot n1 big" style="left:82.76%"></i><i class="dot n1" style="left:86.21%"></i><i class="dot n1 big" style="left:93.1%"></i><i class="dot n2 big" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/jfjc55/">三部金融领域重要法律完成制定修改</a>
+  <span>第 10 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:68.97%"></i><i class="dot n1" style="left:68.97%"></i><i class="dot n1 big" style="left:79.31%"></i><i class="dot n1" style="left:86.21%"></i><i class="dot n2 big" style="left:89.66%"></i><i class="dot n2 big" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/wgejp8/">Snap就儿童安全指控与各州和解</a>
+  <span>第 7 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:79.31%"></i><i class="dot n2 big" style="left:79.31%"></i><i class="dot n1" style="left:86.21%"></i><i class="dot n2" style="left:89.66%"></i><i class="dot n2" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/hws2gh/">美国法官叫停Kalshi与Coinbase股票</a>
+  <span>第 62 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n1" style="left:17.24%"></i><i class="dot n1" style="left:37.93%"></i><i class="dot n2" style="left:62.07%"></i><i class="dot n1" style="left:75.86%"></i><i class="dot n3 big" style="left:86.21%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot n1 big" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/wnr4nz/">Elizabeth Holmes律师试图推翻定罪</a>
+  <span>第 17 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:44.83%"></i><i class="dot n1 big" style="left:44.83%"></i><i class="dot n1 big" style="left:79.31%"></i><i class="dot n2 big" style="left:82.76%"></i><i class="dot n1" style="left:86.21%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot n1" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/u6jedx/">法国国民议会网站遭网络攻击</a>
+  <span>第 5 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:86.21%"></i><i class="dot n3 big" style="left:86.21%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot n1" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/fmd7d8/">Citrix与Apache基金会遭入侵</a>
+  <span>第 28 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:6.9%"></i><i class="dot n1" style="left:6.9%"></i><i class="dot n2" style="left:20.69%"></i><i class="dot n1" style="left:34.48%"></i><i class="dot n1" style="left:37.93%"></i><i class="dot n1 big" style="left:44.83%"></i><i class="dot n2" style="left:48.28%"></i><i class="dot n1" style="left:62.07%"></i><i class="dot n1" style="left:65.52%"></i><i class="dot n1 big" style="left:72.41%"></i><i class="dot n1 big" style="left:75.86%"></i><i class="dot n1" style="left:79.31%"></i><i class="dot n2 big" style="left:82.76%"></i><i class="dot n3 big" style="left:86.21%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot n1" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/xxkyan/">特朗普签署预测市场禁令</a>
+  <span>第 41 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n1 big" style="left:0.0%"></i><i class="dot n3" style="left:6.9%"></i><i class="dot n2" style="left:10.34%"></i><i class="dot n2" style="left:13.79%"></i><i class="dot n1 big" style="left:34.48%"></i><i class="dot n1" style="left:37.93%"></i><i class="dot n1" style="left:51.72%"></i><i class="dot n1 big" style="left:58.62%"></i><i class="dot n1 big" style="left:62.07%"></i><i class="dot n1" style="left:75.86%"></i><i class="dot n1" style="left:82.76%"></i><i class="dot n2 big" style="left:86.21%"></i><i class="dot n1 big" style="left:89.66%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/f6zh5m/">外卖补贴“十条”落地</a>
+  <span>第 26 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:13.79%"></i><i class="dot n1" style="left:13.79%"></i><i class="dot n1" style="left:31.03%"></i><i class="dot n1" style="left:44.83%"></i><i class="dot n1" style="left:82.76%"></i><i class="dot n3 big" style="left:86.21%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/sqqup9/">朝鲜黑客借AI渗透币安</a>
+  <span>第 28 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:6.9%"></i><i class="dot n1 big" style="left:6.9%"></i><i class="dot n1 big" style="left:13.79%"></i><i class="dot n1" style="left:24.14%"></i><i class="dot n1 big" style="left:27.59%"></i><i class="dot n2 big" style="left:44.83%"></i><i class="dot n1 big" style="left:72.41%"></i><i class="dot n2 big" style="left:75.86%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/bbtt92/">法官驳回科技公司阻挠加州青少年社</a>
+  <span>第 18 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:41.38%"></i><i class="dot n1 big" style="left:41.38%"></i><i class="dot n1" style="left:79.31%"></i><i class="dot n2 big" style="left:89.66%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/h28has/">日产召回美国车辆</a>
+  <span>第 6 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:82.76%"></i><i class="dot n1" style="left:82.76%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot-now"></i></div>
+
+</div>
+    </div>
+  </section>
+</div>
+<script src="../../swim.js?v=09bdd271" defer></script></main>
+<footer class="foot">
+  <div class="frame foot-in">
+    <div>
+      <p class="foot-h">led to today</p>
+      <p>记的是：今天的事，是怎么一路走到今天的。</p>
+      <p>由公开报道自动整理，以原文为准。起因、往后和各方说法是对报道的归纳；带日子的经过可以点出处去核对。</p>
+      <p>每小时整点后更新；本页截至 01-03 05:00（北京时间）。</p>
+      <p class="foot-links"><a href="../../e/">来路</a><a href="../../days/">往日</a><a href="../../about/">说明</a><a href="../../feed.xml">RSS 订阅</a></p>
+    </div>
+    <div>
+      <p class="foot-h">往日</p>
+      <p class="foot-days"><a href="../../2027/01/03/">01-03<small>周日</small></a><a href="../../2027/01/02/">01-02<small>周六</small></a><a href="../../2027/01/01/">01-01<small>周五</small></a><a href="../../2026/12/31/">2026-12-31<small>周四</small></a><a href="../../2026/12/30/">2026-12-30<small>周三</small></a><a href="../../2026/12/29/">2026-12-29<small>周二</small></a><a href="../../2026/12/28/">2026-12-28<small>周一</small></a></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

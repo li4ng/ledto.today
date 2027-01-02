@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title data-src="report">Linux glibc漏洞可获root权限：来龙去脉 · led to today</title>
+<meta name="description" data-src="report" content="26年历史的glibc漏洞可获多数发行版root权限，另有内核漏洞。安全公司Wakefield披露glibc一个存在26年的本地提权漏洞，普通用户可无需密码拿到root权限，影响多数Linux发行版；Ubuntu和De…">
+<link rel="canonical" href="https://ledto.today/e/betscm/">
+<meta property="og:url" content="https://ledto.today/e/betscm/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="led to today">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" data-src="report" content="Linux glibc漏洞可获root权限：来龙去脉 · led to today">
+<meta property="og:description" data-src="report" content="26年历史的glibc漏洞可获多数发行版root权限，另有内核漏洞。安全公司Wakefield披露glibc一个存在26年的本地提权漏洞，普通用户可无需密码拿到root权限，影响多数Linux发行版；Ubuntu和De…">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:modified_time" content="2026-12-30">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "author": {"@type": "Organization", "name": "led to today", "url": "https://ledto.today/"}, "dateModified": "2026-12-30", "datePublished": "2026-12-10", "description": "26年历史的glibc漏洞可获多数发行版root权限，另有内核漏洞。安全公司Wakefield披露glibc一个存在26年的本地提权漏洞，普通用户可无需密码拿到root权限，影响多数Linux发行版；Ubuntu和De…", "headline": "Linux glibc漏洞可获root权限", "inLanguage": "zh-CN", "mainEntityOfPage": "https://ledto.today/e/betscm/", "publisher": {"@type": "Organization", "name": "led to today", "url": "https://ledto.today/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://ledto.today/", "name": "led to today", "position": 1}, {"@type": "ListItem", "item": "https://ledto.today/e/", "name": "来路", "position": 2}, {"@type": "ListItem", "item": "https://ledto.today/e/betscm/", "name": "Linux glibc漏洞可获root权限", "position": 3}]}]</script>
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css?v=2d89ca8e">
+<link rel="alternate" type="application/rss+xml" title="led to today" href="../../feed.xml">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="top">
+  <div class="frame top-in">
+    <a class="brand" href="../../" aria-label="led to today 首页">
+      <span class="brand-led">led to</span>
+      <svg width="30" height="12" viewBox="0 0 30 12" aria-hidden="true"><line class="brand-run" x1="1" y1="6" x2="21" y2="6"/><circle class="brand-dot" cx="24.5" cy="6" r="4.5"/></svg>
+      <span>today</span>
+    </a>
+    <nav class="nav" aria-label="栏目">
+      <a href="../../">今天</a>
+      <a href="../../e/" aria-current="page">来路</a>
+      <a href="../../days/">往日</a>
+      <a href="../../about/">说明</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="band">
+  <div class="frame head">
+    <div data-src="report">
+      <p class="crumb"><a href="../">来路</a><span>›</span><a href="../#a-rules">规则</a></p>
+      <h1 class="head-name">Linux glibc漏洞可获root权限</h1>
+<p class="head-now">26年历史的glibc漏洞可获多数发行版root权限，另有内核漏洞。</p>      <p class="meta">
+<span>首见于 2026-12-10</span><span>第 25 天</span>        <span>10 家媒体报道</span>
+<span>截至 01-03 05:00</span>      </p>
+<p class="head-lead">安全公司Wakefield披露glibc一个存在26年的本地提权漏洞，普通用户可无需密码拿到root权限，影响多数Linux发行版；Ubuntu和Debian已发布修复包，用户需尽快更新。</p>    </div>
+    <figure class="bars" aria-label="近 30 天每日报道篇数">
+      <figcaption>每日报道篇数<span>近 30 天，最多一天 12 篇</span></figcaption>
+      <div class="bars-plot"><i style="height:1px" class="" title="2026-12-05 · 0 篇"></i><i style="height:13px" class="" title="2026-12-06 · 3 篇"></i><i style="height:10px" class="" title="2026-12-07 · 2 篇"></i><i style="height:24px" class="" title="2026-12-08 · 6 篇"></i><i style="height:24px" class="" title="2026-12-09 · 6 篇"></i><i style="height:27px" class="" title="2026-12-10 · 7 篇"></i><i style="height:13px" class="" title="2026-12-11 · 3 篇"></i><i style="height:10px" class="" title="2026-12-12 · 2 篇"></i><i style="height:10px" class="" title="2026-12-13 · 2 篇"></i><i style="height:17px" class="" title="2026-12-14 · 4 篇"></i><i style="height:6px" class="" title="2026-12-15 · 1 篇"></i><i style="height:13px" class="" title="2026-12-16 · 3 篇"></i><i style="height:20px" class="" title="2026-12-17 · 5 篇"></i><i style="height:17px" class="" title="2026-12-18 · 4 篇"></i><i style="height:37px" class="" title="2026-12-19 · 10 篇"></i><i style="height:20px" class="" title="2026-12-20 · 5 篇"></i><i style="height:17px" class="" title="2026-12-21 · 4 篇"></i><i style="height:30px" class="" title="2026-12-22 · 8 篇"></i><i style="height:37px" class="" title="2026-12-23 · 10 篇"></i><i style="height:6px" class="" title="2026-12-24 · 1 篇"></i><i style="height:20px" class="" title="2026-12-25 · 5 篇"></i><i style="height:27px" class="" title="2026-12-26 · 7 篇"></i><i style="height:24px" class="" title="2026-12-27 · 6 篇"></i><i style="height:17px" class="" title="2026-12-28 · 4 篇"></i><i style="height:34px" class="" title="2026-12-29 · 9 篇"></i><i style="height:37px" class=" big" title="2026-12-30 · 10 篇 · 有当时的大事"></i><i style="height:41px" class="" title="2026-12-31 · 11 篇"></i><i style="height:44px" class="" title="01-01 · 12 篇"></i><i style="height:44px" class="" title="01-02 · 12 篇"></i><i style="height:1px" class="now" title="01-03 · 0 篇"></i></div>
+      <p class="bars-ax"><span>2026-12-05</span><span>今天截至 05:00，未满一天</span></p>
+<p class="bars-key"><i></i>深色的那天有当时的大事</p>    </figure>
+  </div>
+</section>
+
+<div class="frame">
+  <section class="sec" aria-labelledby="h-path">
+    <h2 class="sec-h" id="h-path">一路到今天<small>起因和往后是对报道的归纳；线上的点是带日子的经过，下面逐条列出</small></h2>
+    <div class="path" data-src="report">
+      <div class="path-col path-cause">
+        <span class="path-h">起因</span>
+        <div class="node"><p class="node-t">glibc自2000年起存在提权漏洞</p><p class="node-more">普通用户可指定su报错字符集，存在安全隐患</p><p class="node-how">→ 影响范围</p></div>
+      </div>
+      <div class="path-col path-line">
+        <p class="path-cap">首见于 2026-12-10 · 2 条经过</p>
+        <div class="track" aria-hidden="true"><i class="track-run" style="left:0"></i><i class="dot n1" style="left:0.0%"></i><i class="dot n1 big" style="left:83.33%"></i><i class="dot-now"></i></div>
+
+        <div class="path-ax" aria-hidden="true"><span style="left:0%">2026-12-10</span><span style="left:50.0%">2026-12-22</span><span class="now" style="left:100%">今天</span></div>
+        <ol class="recent" aria-label="最近几步">
+<li><b>2026-12-10</b>发布修复该漏洞的软件包</li><li><b>2026-12-30</b>多家媒体报道漏洞可让多数发行版获root权限</li>        </ol>
+      </div>
+      <div class="path-col path-now">
+        <span class="path-h">到今天</span>
+        <div class="node"><p class="node-t">Ubuntu和Debian已发修复包</p><p class="node-more">glibc随主流发行版分发，修复包已出</p></div>
+        <div class="node"><p class="node-t">多数发行版默认安装受影响</p></div>
+      </div>
+      <div class="path-col path-next">
+        <span class="path-h">往后</span>
+        <div class="node"><p class="node-how">未覆盖 →</p><p class="node-t">未更新系统仍可被本地提权</p><p class="node-more">攻击者需本地访问权限</p></div>
+        <div class="node"><p class="node-how">推动更新 →</p><p class="node-t">用户需尽快安装修复包</p><p class="node-more">Ubuntu和Debian已提供更新</p></div>
+        <span class="path-h alt-h">也可能</span>
+        <div class="node node-alt"><p class="node-how">安装修复 →</p><p class="node-t">及时更新则风险消除</p><p class="node-more">安装修复包后漏洞被修补</p></div>
+        <div class="node node-alt"><p class="node-how">可能利用 →</p><p class="node-t">未更新则可能被利用提权</p><p class="node-more">本地攻击者可借setuid程序提权</p></div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="sec" id="faq" aria-labelledby="h-faq">
+    <h2 class="sec-h" id="h-faq">常见问题<small>对报道的归纳，一问一答；回答下面是它依据的那几步</small></h2>
+    <div data-src="report">
+<p class="faq-line">glibc一个自2000年就存在的本地提权漏洞被Wakefield披露，普通用户可无需密码拿到root权限，影响多数Linux发行版；Ubuntu和Debian已发修复包，用户需尽快更新。</p>      <dl class="faq">
+        <div class="qa">
+          <dt>普通用户现在要不要马上更新？</dt>
+          <dd>
+            <p class="qa-a">要。Ubuntu和Debian已发布修复包，安装更新即可修补；未更新的系统仍可能被本地攻击者利用提权。</p>
+<ol class="qa-chain"><li>glibc自2000年起存在提权漏洞</li><li><a href="#d-2026-12-10"><b>2026-12-10</b>Ubuntu和Debian已发修复包</a></li></ol><p class="step-by">据 <a href="https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html" rel="noopener">The Hacker News</a></p>          </dd>
+        </div>
+        <div class="qa">
+          <dt>这个漏洞到底有多严重？</dt>
+          <dd>
+            <p class="qa-a">CVSS评分7.8，属高危。攻击者需本地访问权限，但无需密码即可从普通用户提权到root，影响多数Linux发行版默认安装。</p>
+<ol class="qa-chain"><li>glibc自2000年起存在提权漏洞</li><li><a href="#d-2026-12-30"><b>2026-12-30</b>多家媒体报道影响多数发行版</a></li></ol><p class="step-by">据 <a href="https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html" rel="noopener">The Hacker News</a>、<a href="https://wakefield.co/research/glibc-local-privilege-escalation" rel="noopener">wakefield.co</a>、<a href="https://www.techmeme.com/261229/p19" rel="noopener">techmeme.com</a></p>          </dd>
+        </div>
+        <div class="qa">
+          <dt>谁最受影响？</dt>
+          <dd>
+            <p class="qa-a">多数Linux发行版默认安装都受影响，尤其是未及时安装修复包的Ubuntu和Debian用户。</p>
+<ol class="qa-chain"><li>glibc自2000年起存在提权漏洞</li><li><a href="#d-2026-12-30"><b>2026-12-30</b>多家媒体报道影响多数发行版</a></li></ol><p class="step-by">据 <a href="https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html" rel="noopener">The Hacker News</a>、<a href="https://wakefield.co/research/glibc-local-privilege-escalation" rel="noopener">wakefield.co</a>、<a href="https://www.techmeme.com/261229/p19" rel="noopener">techmeme.com</a></p>          </dd>
+        </div>
+        <div class="qa">
+          <dt>攻击者怎么利用？</dt>
+          <dd>
+            <p class="qa-a">普通用户可指定su命令报错信息使用的字符集，Wakefield测试智能体利用这一点在密码提示前拿到root权限。</p>
+<ol class="qa-chain"><li>glibc自2000年起存在提权漏洞</li></ol><p class="step-by">据 <a href="https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html" rel="noopener">The Hacker News</a></p>          </dd>
+        </div>
+        <div class="qa">
+          <dt>接下来看什么能知道是否安全？</dt>
+          <dd>
+            <p class="qa-a">看各发行版是否发布修复包、是否有在野利用报告；已安装修复包的系统风险消除。</p>
+<ol class="qa-chain"><li><a href="#d-2026-12-30"><b>2026-12-30</b>多家媒体报道影响多数发行版</a></li><li><a href="#d-2026-12-10"><b>2026-12-10</b>Ubuntu和Debian已发修复包</a></li></ol><p class="step-by">据 <a href="https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html" rel="noopener">The Hacker News</a>、<a href="https://wakefield.co/research/glibc-local-privilege-escalation" rel="noopener">wakefield.co</a>、<a href="https://www.techmeme.com/261229/p19" rel="noopener">techmeme.com</a></p>          </dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+</div>
+
+<div class="frame split">
+  <div class="split-main">
+  <section class="sec" id="trail" aria-labelledby="h-trail">
+    <h2 class="sec-h" id="h-trail">经过<small>2 条，从 2026-12-10 一路到今天；实心点是当时的大事</small></h2>
+    <div class="trail" data-src="report">
+      <div class="day-g" id="d-2026-12-10">
+        <p class="day-d">12-10<small>2026 年</small></p>
+        <div>
+          <ul>
+            <li class="step">发布修复该漏洞的软件包<span class="step-by">据 <a href="https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html" rel="noopener">The Hacker News</a></span></li>
+          </ul>
+<div class="nums-day"><p class="num"><b>7.8</b><span>CVE-2026-136270的CVSS评分</span></p><p class="num"><b>2.2</b><span>受影响glibc起始版本</span></p></div>        </div>
+      </div>
+      <div class="gap"><p>中间 19 天没有新经过</p></div>
+      <div class="day-g" id="d-2026-12-30">
+        <p class="day-d">12-30<small>2026 年</small></p>
+        <div>
+          <ul>
+            <li class="step big">多家媒体报道漏洞可让多数发行版获root权限<span class="step-by">据 <a href="https://wakefield.co/research/glibc-local-privilege-escalation" rel="noopener">wakefield.co</a>、<a href="https://www.techmeme.com/261229/p19" rel="noopener">techmeme.com</a>、<a href="https://thedefiant.io/frontier/technology/major-linux-distributions-patch-26-year-old-glibc-flaw" rel="noopener">The Defiant</a></span></li>
+          </ul>
+<div class="nums-day"><p class="num"><b>26年</b><span>glibc漏洞存在时长</span></p></div>        </div>
+      </div>
+      <div class="gap"><p>中间 3 天没有新经过</p></div>
+      <div class="day-g is-today" id="d-2027-01-03">
+        <p class="day-d">今天<small>截至 05:00</small></p>
+        <div><p class="today-note">今天暂无新的经过。</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="sec" aria-labelledby="h-who">
+    <h2 class="sec-h" id="h-who">各方做了什么<small>经过里出现的几方，各列最近几步；点日子回到那一天</small></h2>
+    <div class="who" data-src="report">
+      <div class="who-row">
+        <p class="who-n">Ubuntu<small>1 步 · 首见 2026-12-10</small></p>
+        <ol><li><a href="#d-2026-12-10">2026-12-10</a>发布修复该漏洞的软件包</li></ol>
+      </div>
+      <div class="who-row">
+        <p class="who-n">Linux用户<small>1 步 · 首见 2026-12-30</small></p>
+        <ol><li><a href="#d-2026-12-30">2026-12-30</a>多家媒体报道漏洞可让多数发行版获root权限</li></ol>
+      </div>
+    </div>
+  </section>
+  </div>
+
+  <aside class="side stick" data-src="report">
+    <section class="sec" aria-labelledby="h-watch">
+      <h2 class="sec-h" id="h-watch">往后留意</h2>
+      <ul class="notes"><li>更多发行版是否发布glibc修复包</li><li>是否有在野利用报告</li></ul>
+    </section>
+    <section class="sec" aria-labelledby="h-open">
+      <h2 class="sec-h" id="h-open">尚无定论</h2>
+      <ul class="notes open"><li>报道称漏洞影响glibc 2.2至后续版本，但未列出全部受影响发行版清单。</li></ul>
+    </section>
+  </aside>
+</div>
+
+<div class="frame">
+  <section class="sec" id="sources" aria-labelledby="h-src">
+    <h2 class="sec-h" id="h-src">出处<small>10 家媒体，每家列最早的一篇；点标题读原文</small></h2>
+    <div data-src="outlet">
+      <table class="src"><tbody>
+        <tr><td class="src-d">2026-12-10</td><td class="src-o">The Hacker News</td><td class="src-t"><a href="https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html" rel="noopener">26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian</a></td></tr>
+        <tr><td class="src-d">2026-12-30</td><td class="src-o">BleepingComputer</td><td class="src-t"><a href="https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/" rel="noopener">26年历史的Linux glibc漏洞可让黑客获多数发行版root权限</a></td></tr>
+        <tr><td class="src-d">2026-12-30</td><td class="src-o">IT之家</td><td class="src-t"><a href="https://www.ithome.com/1/049/669.htm" rel="noopener">无需密码、直接拿下最高权限：潜伏 Linux 长达 26 年的高危漏洞曝光</a></td></tr>
+        <tr><td class="src-d">2026-12-30</td><td class="src-o">The Defiant</td><td class="src-t"><a href="https://thedefiant.io/frontier/technology/major-linux-distributions-patch-26-year-old-glibc-flaw" rel="noopener">主流Linux发行版修补26年历史的glibc漏洞</a></td></tr>
+        <tr><td class="src-d">2026-12-30</td><td class="src-o">siliconangle.com</td><td class="src-t"><a href="https://siliconangle.com/2026/12/29/26-year-old-gnu-c-library-bug-can-give-local-users-root-on-most-major-linux-distributions/" rel="noopener">26年历史的GNU C库漏洞可让本地用户获root权限</a></td></tr>
+        <tr><td class="src-d">2026-12-30</td><td class="src-o">techmeme.com</td><td class="src-t"><a href="https://www.techmeme.com/261229/p19" rel="noopener">研究人员披露已修补的26年glibc漏洞，本地用户可借UTF-7提权至root</a></td></tr>
+        <tr><td class="src-d">2026-12-30</td><td class="src-o">wakefield.co</td><td class="src-t"><a href="https://wakefield.co/research/glibc-local-privilege-escalation" rel="noopener">26 岁 glibc 漏洞无需密码即可获取 root</a></td></tr>
+        <tr><td class="src-d">2026-12-31</td><td class="src-o">Pasquale Pillitteri</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxNdlRueUdVcnB6YzVmMV8wTGhtNUtLaW95NFV4U0pvanNvRzhfQ0xDaGJTY3NScXpRR3VTbEVmajZrVGw0LVlUY2s3LW1JLVlSZ21xcTZiUVZNcy1zQmZHbUxwREZIYmZNNjdpR2g0dU5NZ0lqZDNhSEtydWc5d0l5eGc0TnVKNm9zTHJ0TGU0WUJIV2Ywa2ZsX3VB?oc=5" rel="noopener">glibc 潜伏26年的漏洞，无需密码即可拿到 Linux root 权限</a></td></tr>
+        <tr><td class="src-d">2026-12-31</td><td class="src-o">驱动之家</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRWGJnUEFQYmZmRExzdkRibDRQaUNXa1FuSEtBUmVsVFZKbjk5Z3FhT1NNdkhLd3F1MTZCaVdNSm5hYjZrX1RBamNVZnVmampnZHo5UmZZRzk?oc=5" rel="noopener">潜伏26年！Linux曝高危提权漏洞：无需密码即可获取root权限</a></td></tr>
+        <tr><td class="src-d">01-01</td><td class="src-o">Meteora Web</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxQM3ZyRzlFekNJcFdSTFpxdzlKQW1sTzFLdUN5Yng0c0xnYnBwQzJSTGxZemwxdTdXQnFzQ1lJbkdhNTIxbDBhQ09oWVljVTdGajVQbzVpckhJdU5QRUphMFNia0djclNhcWJVQ0c3NkxYeG13dXh2Y2Jab00wQkZNZGxCa2Ezdk9JMnZtLXVHNGR1Zw?oc=5" rel="noopener">CVE-2026-136270 glibc 漏洞可获取 Linux root 权限，如何修复</a></td></tr>
+      </tbody></table>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="h-also">
+    <h2 class="sec-h" id="h-also">同时还在进行<small>同领域里最近有新经过的 12 件，每条线右端是今天</small><a class="more" href="../">全部在来路 →</a></h2>
+    <div class="mini" data-src="report">
+<div class="mini-row">
+  <a class="mini-name" href="../../e/fkuz3a/">美国会与监管机构加密立法</a>
+  <span>第 34 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n1 big" style="left:0.0%"></i><i class="dot n1" style="left:6.9%"></i><i class="dot n1" style="left:10.34%"></i><i class="dot n1" style="left:13.79%"></i><i class="dot n1" style="left:17.24%"></i><i class="dot n2 big" style="left:24.14%"></i><i class="dot n1 big" style="left:34.48%"></i><i class="dot n1" style="left:37.93%"></i><i class="dot n1" style="left:44.83%"></i><i class="dot n1 big" style="left:51.72%"></i><i class="dot n1 big" style="left:62.07%"></i><i class="dot n1" style="left:65.52%"></i><i class="dot n2" style="left:79.31%"></i><i class="dot n1 big" style="left:82.76%"></i><i class="dot n1" style="left:86.21%"></i><i class="dot n1 big" style="left:93.1%"></i><i class="dot n2 big" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/jfjc55/">三部金融领域重要法律完成制定修改</a>
+  <span>第 10 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:68.97%"></i><i class="dot n1" style="left:68.97%"></i><i class="dot n1 big" style="left:79.31%"></i><i class="dot n1" style="left:86.21%"></i><i class="dot n2 big" style="left:89.66%"></i><i class="dot n2 big" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/wgejp8/">Snap就儿童安全指控与各州和解</a>
+  <span>第 7 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:79.31%"></i><i class="dot n2 big" style="left:79.31%"></i><i class="dot n1" style="left:86.21%"></i><i class="dot n2" style="left:89.66%"></i><i class="dot n2" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/hws2gh/">美国法官叫停Kalshi与Coinbase股票</a>
+  <span>第 62 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n1" style="left:17.24%"></i><i class="dot n1" style="left:37.93%"></i><i class="dot n2" style="left:62.07%"></i><i class="dot n1" style="left:75.86%"></i><i class="dot n3 big" style="left:86.21%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot n1 big" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/wnr4nz/">Elizabeth Holmes律师试图推翻定罪</a>
+  <span>第 17 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:44.83%"></i><i class="dot n1 big" style="left:44.83%"></i><i class="dot n1 big" style="left:79.31%"></i><i class="dot n2 big" style="left:82.76%"></i><i class="dot n1" style="left:86.21%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot n1" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/u6jedx/">法国国民议会网站遭网络攻击</a>
+  <span>第 5 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:86.21%"></i><i class="dot n3 big" style="left:86.21%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot n1" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/fmd7d8/">Citrix与Apache基金会遭入侵</a>
+  <span>第 28 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:6.9%"></i><i class="dot n1" style="left:6.9%"></i><i class="dot n2" style="left:20.69%"></i><i class="dot n1" style="left:34.48%"></i><i class="dot n1" style="left:37.93%"></i><i class="dot n1 big" style="left:44.83%"></i><i class="dot n2" style="left:48.28%"></i><i class="dot n1" style="left:62.07%"></i><i class="dot n1" style="left:65.52%"></i><i class="dot n1 big" style="left:72.41%"></i><i class="dot n1 big" style="left:75.86%"></i><i class="dot n1" style="left:79.31%"></i><i class="dot n2 big" style="left:82.76%"></i><i class="dot n3 big" style="left:86.21%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot n1" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/xxkyan/">特朗普签署预测市场禁令</a>
+  <span>第 41 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n1 big" style="left:0.0%"></i><i class="dot n3" style="left:6.9%"></i><i class="dot n2" style="left:10.34%"></i><i class="dot n2" style="left:13.79%"></i><i class="dot n1 big" style="left:34.48%"></i><i class="dot n1" style="left:37.93%"></i><i class="dot n1" style="left:51.72%"></i><i class="dot n1 big" style="left:58.62%"></i><i class="dot n1 big" style="left:62.07%"></i><i class="dot n1" style="left:75.86%"></i><i class="dot n1" style="left:82.76%"></i><i class="dot n2 big" style="left:86.21%"></i><i class="dot n1 big" style="left:89.66%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/f6zh5m/">外卖补贴“十条”落地</a>
+  <span>第 26 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:13.79%"></i><i class="dot n1" style="left:13.79%"></i><i class="dot n1" style="left:31.03%"></i><i class="dot n1" style="left:44.83%"></i><i class="dot n1" style="left:82.76%"></i><i class="dot n3 big" style="left:86.21%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/sqqup9/">朝鲜黑客借AI渗透币安</a>
+  <span>第 28 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:6.9%"></i><i class="dot n1 big" style="left:6.9%"></i><i class="dot n1 big" style="left:13.79%"></i><i class="dot n1" style="left:24.14%"></i><i class="dot n1 big" style="left:27.59%"></i><i class="dot n2 big" style="left:44.83%"></i><i class="dot n1 big" style="left:72.41%"></i><i class="dot n2 big" style="left:75.86%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/bbtt92/">法官驳回科技公司阻挠加州青少年社</a>
+  <span>第 18 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:41.38%"></i><i class="dot n1 big" style="left:41.38%"></i><i class="dot n1" style="left:79.31%"></i><i class="dot n2 big" style="left:89.66%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/h28has/">日产召回美国车辆</a>
+  <span>第 6 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:82.76%"></i><i class="dot n1" style="left:82.76%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot-now"></i></div>
+
+</div>
+    </div>
+  </section>
+</div>
+</main>
+<footer class="foot">
+  <div class="frame foot-in">
+    <div>
+      <p class="foot-h">led to today</p>
+      <p>记的是：今天的事，是怎么一路走到今天的。</p>
+      <p>由公开报道自动整理，以原文为准。起因、往后和各方说法是对报道的归纳；带日子的经过可以点出处去核对。</p>
+      <p>每小时整点后更新；本页截至 01-03 05:00（北京时间）。</p>
+      <p class="foot-links"><a href="../../e/">来路</a><a href="../../days/">往日</a><a href="../../about/">说明</a><a href="../../feed.xml">RSS 订阅</a></p>
+    </div>
+    <div>
+      <p class="foot-h">往日</p>
+      <p class="foot-days"><a href="../../2027/01/03/">01-03<small>周日</small></a><a href="../../2027/01/02/">01-02<small>周六</small></a><a href="../../2027/01/01/">01-01<small>周五</small></a><a href="../../2026/12/31/">2026-12-31<small>周四</small></a><a href="../../2026/12/30/">2026-12-30<small>周三</small></a><a href="../../2026/12/29/">2026-12-29<small>周二</small></a><a href="../../2026/12/28/">2026-12-28<small>周一</small></a></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

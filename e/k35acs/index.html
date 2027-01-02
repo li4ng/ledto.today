@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title data-src="report">谷歌Gemini模型代码被盗：来龙去脉 · led to today</title>
+<meta name="description" data-src="report" content="黑客窃取谷歌Gemini模型代码，Anthropic挫败类似入侵企图。谷歌承认黑客在圣诞假期用员工凭证进入云测试环境，复制了Gemini 4 Hydrogen和Carbon两款模型代码。谷歌称未发现篡改或客户数据泄露…">
+<link rel="canonical" href="https://ledto.today/e/k35acs/">
+<meta property="og:url" content="https://ledto.today/e/k35acs/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="led to today">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" data-src="report" content="谷歌Gemini模型代码被盗：来龙去脉 · led to today">
+<meta property="og:description" data-src="report" content="黑客窃取谷歌Gemini模型代码，Anthropic挫败类似入侵企图。谷歌承认黑客在圣诞假期用员工凭证进入云测试环境，复制了Gemini 4 Hydrogen和Carbon两款模型代码。谷歌称未发现篡改或客户数据泄露…">
+<meta property="article:published_time" content="2026-11-30">
+<meta property="article:modified_time" content="2026-12-31">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "author": {"@type": "Organization", "name": "led to today", "url": "https://ledto.today/"}, "dateModified": "2026-12-31", "datePublished": "2026-11-30", "description": "黑客窃取谷歌Gemini模型代码，Anthropic挫败类似入侵企图。谷歌承认黑客在圣诞假期用员工凭证进入云测试环境，复制了Gemini 4 Hydrogen和Carbon两款模型代码。谷歌称未发现篡改或客户数据泄露…", "headline": "谷歌Gemini模型代码被盗", "inLanguage": "zh-CN", "mainEntityOfPage": "https://ledto.today/e/k35acs/", "publisher": {"@type": "Organization", "name": "led to today", "url": "https://ledto.today/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://ledto.today/", "name": "led to today", "position": 1}, {"@type": "ListItem", "item": "https://ledto.today/e/", "name": "来路", "position": 2}, {"@type": "ListItem", "item": "https://ledto.today/e/k35acs/", "name": "谷歌Gemini模型代码被盗", "position": 3}]}]</script>
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css?v=2d89ca8e">
+<link rel="alternate" type="application/rss+xml" title="led to today" href="../../feed.xml">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="top">
+  <div class="frame top-in">
+    <a class="brand" href="../../" aria-label="led to today 首页">
+      <span class="brand-led">led to</span>
+      <svg width="30" height="12" viewBox="0 0 30 12" aria-hidden="true"><line class="brand-run" x1="1" y1="6" x2="21" y2="6"/><circle class="brand-dot" cx="24.5" cy="6" r="4.5"/></svg>
+      <span>today</span>
+    </a>
+    <nav class="nav" aria-label="栏目">
+      <a href="../../">今天</a>
+      <a href="../../e/" aria-current="page">来路</a>
+      <a href="../../days/">往日</a>
+      <a href="../../about/">说明</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="band">
+  <div class="frame head">
+    <div data-src="report">
+      <p class="crumb"><a href="../">来路</a><span>›</span><a href="../#a-tech">科技</a></p>
+      <h1 class="head-name">谷歌Gemini模型代码被盗</h1>
+<p class="head-now">黑客窃取谷歌Gemini模型代码，Anthropic挫败类似入侵企图。</p>      <p class="meta">
+<span>首见于 2026-11-30</span><span>第 35 天</span>        <span>89 家媒体报道</span>
+<span>截至 01-03 05:00</span>      </p>
+<p class="head-lead">谷歌承认黑客在圣诞假期用员工凭证进入云测试环境，复制了Gemini 4 Hydrogen和Carbon两款模型代码。谷歌称未发现篡改或客户数据泄露，FBI已介入，Anthropic称挫败类似攻击。</p>    </div>
+    <figure class="bars" aria-label="近 30 天每日报道篇数">
+      <figcaption>每日报道篇数<span>近 30 天，最多一天 93 篇</span></figcaption>
+      <div class="bars-plot"><i style="height:7px" class=" big" title="2026-12-05 · 8 篇 · 有当时的大事"></i><i style="height:7px" class="" title="2026-12-06 · 10 篇"></i><i style="height:10px" class=" big" title="2026-12-07 · 17 篇 · 有当时的大事"></i><i style="height:11px" class="" title="2026-12-08 · 19 篇"></i><i style="height:18px" class="" title="2026-12-09 · 34 篇"></i><i style="height:20px" class="" title="2026-12-10 · 39 篇"></i><i style="height:10px" class="" title="2026-12-11 · 17 篇"></i><i style="height:6px" class="" title="2026-12-12 · 6 篇"></i><i style="height:5px" class="" title="2026-12-13 · 4 篇"></i><i style="height:7px" class="" title="2026-12-14 · 10 篇"></i><i style="height:18px" class="" title="2026-12-15 · 34 篇"></i><i style="height:16px" class="" title="2026-12-16 · 29 篇"></i><i style="height:33px" class=" big" title="2026-12-17 · 67 篇 · 有当时的大事"></i><i style="height:14px" class="" title="2026-12-18 · 25 篇"></i><i style="height:27px" class=" big" title="2026-12-19 · 54 篇 · 有当时的大事"></i><i style="height:8px" class="" title="2026-12-20 · 12 篇"></i><i style="height:12px" class=" big" title="2026-12-21 · 21 篇 · 有当时的大事"></i><i style="height:23px" class="" title="2026-12-22 · 45 篇"></i><i style="height:14px" class="" title="2026-12-23 · 26 篇"></i><i style="height:10px" class="" title="2026-12-24 · 17 篇"></i><i style="height:13px" class="" title="2026-12-25 · 22 篇"></i><i style="height:9px" class="" title="2026-12-26 · 14 篇"></i><i style="height:10px" class="" title="2026-12-27 · 16 篇"></i><i style="height:18px" class=" big" title="2026-12-28 · 35 篇 · 有当时的大事"></i><i style="height:23px" class=" big" title="2026-12-29 · 45 篇 · 有当时的大事"></i><i style="height:44px" class=" big" title="2026-12-30 · 93 篇 · 有当时的大事"></i><i style="height:32px" class=" big" title="2026-12-31 · 66 篇 · 有当时的大事"></i><i style="height:12px" class="" title="01-01 · 20 篇"></i><i style="height:17px" class="" title="01-02 · 31 篇"></i><i style="height:6px" class="now" title="01-03 · 7 篇"></i></div>
+      <p class="bars-ax"><span>2026-12-05</span><span>今天截至 05:00，未满一天</span></p>
+<p class="bars-key"><i></i>深色的那天有当时的大事</p>    </figure>
+  </div>
+</section>
+
+<div class="frame">
+  <section class="sec" aria-labelledby="h-path">
+    <h2 class="sec-h" id="h-path">一路到今天<small>起因和往后是对报道的归纳；线上的点是带日子的经过，下面逐条列出</small></h2>
+    <div class="path" data-src="report">
+      <div class="path-col path-cause">
+        <span class="path-h">起因</span>
+        <div class="node"><p class="node-t">两款Gemini 4代码被复制</p><p class="node-more">Hydrogen和Carbon的代码副本被窃</p><p class="node-how">→ 触发调查、范围未明、同类攻击、板块受益</p></div>
+      </div>
+      <div class="path-col path-line">
+        <p class="path-cap">首见于 2026-11-30 · 22 条经过</p>
+        <div class="track" aria-hidden="true"><i class="track-run" style="left:0"></i><i class="dot n1 big" style="left:0.0%"></i><i class="dot n1 big" style="left:2.94%"></i><i class="dot n2 big" style="left:5.88%"></i><i class="dot n1 big" style="left:14.71%"></i><i class="dot n1" style="left:17.65%"></i><i class="dot n1 big" style="left:20.59%"></i><i class="dot n1 big" style="left:50.0%"></i><i class="dot n1 big" style="left:55.88%"></i><i class="dot n3 big" style="left:61.76%"></i><i class="dot n1 big" style="left:82.35%"></i><i class="dot n1 big" style="left:85.29%"></i><i class="dot n3 big" style="left:88.24%"></i><i class="dot n3 big" style="left:91.18%"></i><i class="dot-now"></i></div>
+
+        <div class="path-ax" aria-hidden="true"><span style="left:0%">2026-11-30</span><span style="left:50.0%">2026-12-17</span><span class="now" style="left:100%">今天</span></div>
+        <ol class="recent" aria-label="最近几步">
+<li><b>2026-12-29</b>确认黑客窃取Gemini 4 Hydrogen和Carbon代码</li><li><b>2026-12-30</b>向SEC提交8-K，列为重大网络安全事件</li><li><b>2026-12-31</b>称检测并挫败多起类似入侵企图，无东西被盗</li>        </ol>
+      </div>
+      <div class="path-col path-now">
+        <span class="path-h">到今天</span>
+        <div class="node"><p class="node-t">FBI调查，谷歌配合</p><p class="node-more">安全团队已阻断访问，正配合执法部门</p></div>
+        <div class="node"><p class="node-t">权重是否外流未说明</p><p class="node-more">谷歌称无篡改或客户数据泄露，未提模型权重</p></div>
+        <div class="node"><p class="node-t">Anthropic称挫败类似攻击</p><p class="node-more">无迹象显示有东西被盗</p></div>
+      </div>
+      <div class="path-col path-next">
+        <span class="path-h">往后</span>
+        <div class="node"><p class="node-how">监管跟进 →</p><p class="node-t">国会听证与立法压力</p><p class="node-more">舒默呼吁立法，五大AI公司2月9日赴众议院作证</p></div>
+        <div class="node"><p class="node-how">板块受益 →</p><p class="node-t">网安股继续受益</p><p class="node-more">代码失窃推动网络安全ETF创52周新高</p></div>
+        <div class="node"><p class="node-how">行业警觉 →</p><p class="node-t">AI实验室加强防御</p><p class="node-more">专家称领先AI公司成重点网络间谍目标</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="who" aria-labelledby="h-who">
+    <h2 class="sec-h" id="h-who">各方做了什么<small>一列是一方，从上往下是先后；箭头是「因为这个，才有那个」；蓝底的是当时的大事。点一格看那天的出处</small></h2>
+<p class="swim-old">前面还有 8 步（2026-11-30–2026-12-17），两周前的、后来没再接上，先收起来了，都在下面<a href="#trail">经过</a>里。</p>    <div class="swim-scroll" data-src="report">
+      <div class="swim">
+        <svg class="swim-lines" aria-hidden="true"></svg>
+        <div class="swim-grid" style="grid-template-columns:auto repeat(6,minmax(150px,1fr))">
+<div class="swim-band" style="grid-column:2;grid-row:1 / span 10"></div><div class="swim-band" style="grid-column:3;grid-row:1 / span 10"></div><div class="swim-band" style="grid-column:4;grid-row:1 / span 10"></div><div class="swim-band" style="grid-column:5;grid-row:1 / span 10"></div><div class="swim-band" style="grid-column:6;grid-row:1 / span 10"></div><div class="swim-band" style="grid-column:7;grid-row:1 / span 10"></div><p class="swim-lane" style="grid-column:2;grid-row:1">谷歌</p><p class="swim-lane" style="grid-column:3;grid-row:1">FBI</p><p class="swim-lane" style="grid-column:4;grid-row:1">Anthropic</p><p class="swim-lane" style="grid-column:5;grid-row:1">Alphabet</p><p class="swim-lane" style="grid-column:6;grid-row:1">投资者</p><p class="swim-lane" style="grid-column:7;grid-row:1">开发者</p><p class="swim-step" style="grid-column:1;grid-row:2">12/19</p><p class="swim-step" style="grid-column:1;grid-row:3">12/21</p><p class="swim-step" style="grid-column:1;grid-row:4"></p><p class="swim-step" style="grid-column:1;grid-row:5">12/28</p><p class="swim-step" style="grid-column:1;grid-row:6">12/29</p><p class="swim-step" style="grid-column:1;grid-row:7">12/30</p><p class="swim-step" style="grid-column:1;grid-row:8">12/30–31</p><p class="swim-step" style="grid-column:1;grid-row:9"></p><p class="swim-step" style="grid-column:1;grid-row:10"></p><div class="swim-cell" data-step="0" style="grid-column:7;grid-row:2"><a class="swim-box big" href="#d-2026-12-19" data-id="e9">Artificial Analysis测Helium最高档55分，追平Opus 5.5</a></div><div class="swim-cell" data-step="1" style="grid-column:6;grid-row:3"><a class="swim-box big" href="#d-2026-12-21" data-id="e10" data-after="e9">Helium早期评测获好评，Alphabet盘前涨超4%</a></div><div class="swim-cell" data-step="2" style="grid-column:5;grid-row:4"><a class="swim-box big" href="#d-2026-12-21" data-id="e11" data-after="e10">股价涨约2.6%，四日累计涨约10%</a></div><div class="swim-cell" data-step="2" style="grid-column:6;grid-row:4"><a class="swim-box big" href="#d-2026-12-21" data-id="e12">Alphabet涨约2.6%，四日约10%，年初至今仍跌7%</a></div><div class="swim-cell" data-step="3" style="grid-column:2;grid-row:5"><a class="swim-box big" href="#d-2026-12-28" data-id="e13">新版《生成式AI禁用政策》定于2027年1月5日生效</a></div><div class="swim-cell" data-step="4" style="grid-column:2;grid-row:6"><a class="swim-box big" href="#d-2026-12-29" data-id="e14">确认黑客窃取Gemini 4 Hydrogen和Carbon代码</a></div><div class="swim-cell" data-step="5" style="grid-column:2;grid-row:7"><a class="swim-box" href="#d-2026-12-30" data-id="e17" data-after="e14">称安全团队已阻断访问，正配合执法调查</a></div><div class="swim-cell" data-step="5" style="grid-column:3;grid-row:7"><a class="swim-box big" href="#d-2026-12-30" data-id="e16" data-after="e14">介入调查谷歌Gemini模型代码失窃事件</a></div><div class="swim-cell" data-step="5" style="grid-column:5;grid-row:7"><a class="swim-box big" href="#d-2026-12-30" data-id="e15" data-after="e14">向SEC提交8-K，列为重大网络安全事件</a></div><div class="swim-cell" data-step="6" style="grid-column:4;grid-row:8"><a class="swim-box big" href="#d-2026-12-31" data-id="e19" data-after="e14">称检测并挫败多起类似入侵企图，无东西被盗</a></div><div class="swim-cell" data-step="6" style="grid-column:5;grid-row:8"><a class="swim-box big" href="#d-2026-12-30" data-id="e18">在SEC文件披露事件，股价跌约1.6%，安全股涨2%</a></div><div class="swim-cell" data-step="7" style="grid-column:2;grid-row:9"><a class="swim-box" href="#d-2026-12-31" data-id="e21" data-after="e15">舒默呼吁国会立法，在泄露后加强AI护栏</a></div><div class="swim-cell" data-step="7" style="grid-column:6;grid-row:9"><a class="swim-box" href="#d-2026-12-31" data-id="e20" data-after="e19">网安板块连续第二天大涨，思科创历史新高</a></div><div class="swim-cell" data-step="8" style="grid-column:2;grid-row:10"><a class="swim-box" href="#d-2026-12-31" data-id="e22" data-after="e14">称未发现模型篡改或客户数据被访问，权重未提</a></div>        </div>
+      </div>
+    </div>
+    <div class="who swim-narrow" data-src="report">
+      <div class="who-row">
+        <p class="who-n">谷歌<small>9 步 · 首见 2026-12-02</small></p>
+        <ol><li><a href="#d-2026-12-29">2026-12-29</a>确认黑客窃取Gemini 4 Hydrogen和Carbon代码</li><li><a href="#d-2026-12-30">2026-12-30</a>称安全团队已阻断访问，正配合执法调查</li><li><a href="#d-2026-12-31">2026-12-31</a>舒默呼吁国会立法，在泄露后加强AI护栏</li><li><a href="#d-2026-12-31">2026-12-31</a>称未发现模型篡改或客户数据被访问，权重未提</li></ol>
+      </div>
+      <div class="who-row">
+        <p class="who-n">FBI<small>3 步 · 首见 2026-12-01</small></p>
+        <ol><li><a href="#d-2026-12-01">2026-12-01</a>启动Countershift行动，为期90天覆盖55个地区办公室</li><li><a href="#d-2026-12-06">2026-12-06</a>警告黑客用自主AI框架攻击政府与关键基础设施</li><li><a href="#d-2026-12-30">2026-12-30</a>介入调查谷歌Gemini模型代码失窃事件</li></ol>
+      </div>
+      <div class="who-row">
+        <p class="who-n">Anthropic<small>2 步 · 首见 2026-11-30</small></p>
+        <ol><li><a href="#d-2026-11-30">2026-11-30</a>披露AI发现下一代加密标准理论弱点，被视为限制诱因</li><li><a href="#d-2026-12-31">2026-12-31</a>称检测并挫败多起类似入侵企图，无东西被盗</li></ol>
+      </div>
+      <div class="who-row">
+        <p class="who-n">Alphabet<small>3 步 · 首见 2026-12-21</small></p>
+        <ol><li><a href="#d-2026-12-21">2026-12-21</a>股价涨约2.6%，四日累计涨约10%</li><li><a href="#d-2026-12-30">2026-12-30</a>向SEC提交8-K，列为重大网络安全事件</li><li><a href="#d-2026-12-30">2026-12-30</a>在SEC文件披露事件，股价跌约1.6%，安全股涨2%</li></ol>
+      </div>
+      <div class="who-row">
+        <p class="who-n">投资者<small>3 步 · 首见 2026-12-21</small></p>
+        <ol><li><a href="#d-2026-12-21">2026-12-21</a>Helium早期评测获好评，Alphabet盘前涨超4%</li><li><a href="#d-2026-12-21">2026-12-21</a>Alphabet涨约2.6%，四日约10%，年初至今仍跌7%</li><li><a href="#d-2026-12-31">2026-12-31</a>网安板块连续第二天大涨，思科创历史新高</li></ol>
+      </div>
+      <div class="who-row">
+        <p class="who-n">NSA<small>1 步 · 首见 2026-12-02</small></p>
+        <ol><li><a href="#d-2026-12-02">2026-12-02</a>联合CISA、ONCD建议加速后量子加密迁移</li></ol>
+      </div>
+      <div class="who-row">
+        <p class="who-n">开发者<small>1 步 · 首见 2026-12-19</small></p>
+        <ol><li><a href="#d-2026-12-19">2026-12-19</a>Artificial Analysis测Helium最高档55分，追平Opus 5.5</li></ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="faq" aria-labelledby="h-faq">
+    <h2 class="sec-h" id="h-faq">常见问题<small>对报道的归纳，一问一答；回答下面是它依据的那几步</small></h2>
+    <div data-src="report">
+<p class="faq-line">黑客在圣诞假期用员工凭证进入谷歌云测试环境，复制了Gemini 4 Hydrogen和Carbon两款模型代码；谷歌称无篡改或客户数据泄露，FBI介入，Anthropic称挫败类似攻击。</p>      <dl class="faq">
+        <div class="qa">
+          <dt>到底被偷走了什么？</dt>
+          <dd>
+            <p class="qa-a">谷歌称被复制的是Gemini 4 Hydrogen和Carbon两款模型的代码副本，不是模型本身；谷歌未说明模型权重是否外流，只称未发现篡改或客户数据被访问。</p>
+<ol class="qa-chain"><li>员工凭证漏洞被利用</li><li><a href="#d-2026-12-29"><b>2026-12-29</b>复制两款Gemini 4代码</a></li><li><a href="#d-2026-12-30"><b>2026-12-30</b>谷歌列为重大网络安全事件</a></li></ol><p class="step-by">据 <a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" rel="noopener">Google</a>、<a href="https://www.ithome.com/1/049/424.htm" rel="noopener">IT之家</a>、<a href="https://www.investing.com/news/sec-filings/alphabet-reports-cyber-intrusion-affecting-gemini-ai-model-code-93CH-5106135" rel="noopener">Investing.com</a></p>          </dd>
+        </div>
+        <div class="qa">
+          <dt>黑客是怎么进来的？</dt>
+          <dd>
+            <p class="qa-a">攻击者利用涉及员工凭证的漏洞进入独立云测试环境，而非攻破模型本身；入侵发生在平安夜和圣诞节两天，安全团队随后阻断访问。</p>
+<ol class="qa-chain"><li>员工凭证漏洞被利用</li><li>圣诞假期进入测试环境</li></ol><p class="step-by">据<a href="https://www.huxiu.com/article/4918258.html" rel="noopener">虎嗅</a>、<a href="https://wallstreetcn.com/articles/3789192" rel="noopener">华尔街见闻</a></p>          </dd>
+        </div>
+        <div class="qa">
+          <dt>其他AI公司也中招了吗？</dt>
+          <dd>
+            <p class="qa-a">Anthropic称检测并挫败多起类似入侵企图，无迹象显示有东西被盗；专家称领先AI公司正成为重点网络间谍目标。</p>
+<ol class="qa-chain"><li><a href="#d-2026-12-31"><b>2026-12-31</b>Anthropic称挫败类似攻击</a></li></ol><p class="step-by">据 <a href="https://www.investing.com/news/stock-market-news/anthropic-foiled-hack-attempts-similar-to-google-breach--report-5107716" rel="noopener">Investing.com</a>、<a href="https://www.techmeme.com/261230/p29" rel="noopener">techmeme.com</a>、<a href="https://wallstreetcn.com/articles/3789259" rel="noopener">华尔街见闻</a></p>          </dd>
+        </div>
+        <div class="qa">
+          <dt>接下来看什么能知道答案？</dt>
+          <dd>
+            <p class="qa-a">看FBI调查是否确认权重外流、2月9日众议院听证上五大AI公司怎么说，以及Alphabet四季度财报是否给出财务影响数字。</p>
+<ol class="qa-chain"><li><a href="#d-2026-12-30"><b>2026-12-30</b>FBI介入调查</a></li><li><a href="#d-2026-12-31"><b>2026-12-31</b>舒默呼吁立法加强AI护栏</a></li></ol><p class="step-by">据 <a href="https://www.mitrade.com/en/articulo/news/live-news/article-8-2335205-20261225" rel="noopener">Mitrade</a>、<a href="https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54" rel="noopener">Financial Times</a>、<a href="https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model" rel="noopener">Decrypt</a></p>          </dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+</div>
+
+<div class="frame split">
+  <div class="split-main">
+  <section class="sec" id="trail" aria-labelledby="h-trail">
+    <h2 class="sec-h" id="h-trail">经过<small>22 条，从 2026-11-30 一路到今天；实心点是当时的大事</small></h2>
+    <div class="trail" data-src="report">
+      <div class="day-g" id="d-2026-11-30">
+        <p class="day-d">11-30<small>2026 年</small></p>
+        <div>
+          <ul>
+            <li class="step big">披露AI发现下一代加密标准理论弱点，被视为限制诱因<span class="step-by">据 <a href="https://timesofindia.indiatimes.com/technology/tech-news/google-bans-gemini-carbon-and-neon-ai-models-from-helping-crack-encryption-that-anthropics-al-found-weakness-in/articleshow/137095068.cms" rel="noopener">The Times of India</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="day-g" id="d-2026-12-01">
+        <p class="day-d">12-01<small>2026 年</small></p>
+        <div>
+          <ul>
+            <li class="step big">启动Countershift行动，为期90天覆盖55个地区办公室<span class="step-by">据 <a href="https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks" rel="noopener">Axios</a>、<a href="https://wallstreetcn.com/articles/3787073" rel="noopener">华尔街见闻</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="day-g" id="d-2026-12-02">
+        <p class="day-d">12-02<small>2026 年</small></p>
+        <div>
+          <ul>
+            <li class="step big">联合CISA、ONCD建议加速后量子加密迁移<span class="step-by">据 <a href="https://timesofindia.indiatimes.com/technology/tech-news/google-bans-gemini-carbon-and-neon-ai-models-from-helping-crack-encryption-that-anthropics-al-found-weakness-in/articleshow/137095068.cms" rel="noopener">The Times of India</a></span></li>
+            <li class="step">与亚马逊、苹果等八家公司联署支持加密指引<span class="step-by">据 <a href="https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography" rel="noopener">Cointelegraph</a>、<a href="https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html" rel="noopener">CNBC</a>、<a href="https://qz.com/big-tech-nsa-post-quantum-encryption-upgrades-120326" rel="noopener">Quartz</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="day-g" id="d-2026-12-05">
+        <p class="day-d">12-05<small>2026 年</small></p>
+        <div>
+          <ul>
+            <li class="step big">与Mozilla宣布弃用椭圆曲线P-256，2027年3月15日起Chrome不再信任<span class="step-by">据 <a href="https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707" rel="noopener">The Register</a>、<a href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html" rel="noopener">Schneier on Security</a>、<a href="https://www.ithome.com/1/037/396.htm" rel="noopener">IT之家</a></span></li>
+          </ul>
+<div class="nums-day"><p class="num"><b>2027年3月15日</b><span>Chrome不再信任P-256证书的起始日</span></p></div>        </div>
+      </div>
+      <div class="day-g" id="d-2026-12-06">
+        <p class="day-d">12-06<small>2026 年</small></p>
+        <div>
+          <ul>
+            <li class="step">警告黑客用自主AI框架攻击政府与关键基础设施<span class="step-by">据 <a href="https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets" rel="noopener">Bloomberg</a>、<a href="https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html" rel="noopener">The Hacker News</a>、<a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kbWgtakpweDM5czFEcnJXMlFyMXhKVVM5aG9XSXZFNElOcXVBVTl1RjFINnNqWGhmQWpvVVNGY1VVaDZFRFhGNm1UYlROWGxNem5aZ1VfZ3E5d3EwMHN4WVRzTllBQdIBZkFVX3lxTE5kbWgtakpweDM5czFEcnJXMlFyMXhKVVM5aG9XSXZFNElOcXVBVTl1RjFINnNqWGhmQWpvVVNGY1VVaDZFRFhGNm1UYlROWGxNem5aZ1VfZ3E5d3EwMHN4WVRzTllBQQ?oc=5" rel="noopener">大紀元</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="day-g" id="d-2026-12-07">
+        <p class="day-d">12-07<small>2026 年</small></p>
+        <div>
+          <ul>
+            <li class="step big">与OpenAI、Anthropic应NSA要求暂停AI密码学研究<span class="step-by">据 <a href="https://qz.com/nsa-ai-encryption-research-restrictions-google-pause-120726" rel="noopener">Quartz</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="gap"><p>中间 9 天没有新经过</p></div>
+      <div class="day-g" id="d-2026-12-17">
+        <p class="day-d">12-17<small>2026 年</small></p>
+        <div>
+          <ul>
+            <li class="step big">推出网络安全模型Gemini Titanium，48小时报出超100个零日漏洞<span class="step-by">据 <a href="https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html" rel="noopener">CNBC</a>、<a href="https://www.marketwatch.com/story/google-unveils-new-ai-cybersecurity-model-that-it-says-is-so-powerful-you-arent-allowed-to-use-it-614789e0" rel="noopener">MarketWatch</a>、<a href="https://www.ithome.com/1/043/183.htm" rel="noopener">IT之家</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="day-g" id="d-2026-12-19">
+        <p class="day-d">12-19<small>2026 年</small></p>
+        <div>
+          <ul>
+            <li class="step big">Artificial Analysis测Helium最高档55分，追平Opus 5.5<span class="step-by">据<a href="https://wallstreetcn.com/articles/3788483" rel="noopener">华尔街见闻</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="day-g" id="d-2026-12-21">
+        <p class="day-d">12-21<small>2026 年</small></p>
+        <div>
+          <ul>
+            <li class="step big">Helium早期评测获好评，Alphabet盘前涨超4%<span class="step-by">据 <a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxNb1dxR1dMeEViUGhtaU5SR0pVbjBZZXdYVkhzZXlyOU8yelNRZ0kydGViMS1jZzBMR1RfOFdRcjg5UGFtQTZpclFrSkNBeGhUdzdBOWxQOFF3SVl5cEpkNEJDNld1ai1fcHJabXhCVFlUTnctZzdKUXB4a014blFwUVdkbTR1YzFDOFZqNEQ0RmIxR0ZzR285TlhUc3BHa3Q4ZGdZ?oc=5" rel="noopener">Yahoo Finance</a>、<a href="https://www.investing.com/news/stock-market-news/alphabet-jumps-as-googles-gemini-helium-wins-praise-for-lower-costs-5098366" rel="noopener">Investing.com</a>、<a href="https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-google-parent-alphabet-rises-on-praise-for-gemini-helium-ai-model/" rel="noopener">The Motley Fool</a></span></li>
+            <li class="step big">股价涨约2.6%，四日累计涨约10%<span class="step-by">据 <a href="https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c" rel="noopener">MarketWatch</a>、<a href="https://www.morningstar.com/news/marketwatch/2026122192/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches" rel="noopener">Morningstar</a></span></li>
+            <li class="step big">Alphabet涨约2.6%，四日约10%，年初至今仍跌7%<span class="step-by">据 <a href="https://www.morningstar.com/news/marketwatch/2026122192/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches" rel="noopener">Morningstar</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="day-g" id="d-2026-12-24">
+        <p class="day-d">12-24<small>2026 年</small></p>
+        <div>
+          <ul>
+          </ul>
+<div class="nums-day"><p class="num"><b>292.91 美元</b><span>Alphabet 12月24日收盘价</span></p></div>        </div>
+      </div>
+      <div class="gap"><p>中间 3 天没有新经过</p></div>
+      <div class="day-g" id="d-2026-12-28">
+        <p class="day-d">12-28<small>2026 年</small></p>
+        <div>
+          <ul>
+            <li class="step big">新版《生成式AI禁用政策》定于2027年1月5日生效<span class="step-by">据 <a href="https://policies.google.com/terms/generative-ai/use-policy/update?hl=en-US" rel="noopener">policies.google.com</a></span></li>
+          </ul>
+<div class="nums-day"><p class="num"><b>2027年1月5日</b><span>新版《生成式AI禁用政策》生效日</span></p></div>        </div>
+      </div>
+      <div class="day-g" id="d-2026-12-29">
+        <p class="day-d">12-29<small>2026 年</small></p>
+        <div>
+          <ul>
+            <li class="step big">确认黑客窃取Gemini 4 Hydrogen和Carbon代码<span class="step-by">据 <a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" rel="noopener">Google</a>、<a href="https://www.ithome.com/1/049/424.htm" rel="noopener">IT之家</a>、<a href="https://www.investing.com/news/sec-filings/alphabet-reports-cyber-intrusion-affecting-gemini-ai-model-code-93CH-5106135" rel="noopener">Investing.com</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="day-g" id="d-2026-12-30">
+        <p class="day-d">12-30<small>2026 年</small></p>
+        <div>
+          <ul>
+            <li class="step big">向SEC提交8-K，列为重大网络安全事件<span class="step-by">据<a href="https://www.huxiu.com/article/4918289.html" rel="noopener">虎嗅</a>、<a href="https://wallstreetcn.com/articles/3789192" rel="noopener">华尔街见闻</a></span></li>
+            <li class="step big">介入调查谷歌Gemini模型代码失窃事件<span class="step-by">据 <a href="https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54" rel="noopener">Financial Times</a>、<a href="https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model" rel="noopener">Decrypt</a>、<a href="https://www.semafor.com/article/12/29/2026/google-says-some-gemini-code-stolen" rel="noopener">Semafor</a></span></li>
+            <li class="step">称安全团队已阻断访问，正配合执法调查<span class="step-by">据<a href="https://wallstreetcn.com/articles/3789192" rel="noopener">华尔街见闻</a>、<a href="https://www.huxiu.com/article/4918338.html" rel="noopener">虎嗅</a></span></li>
+            <li class="step big">在SEC文件披露事件，股价跌约1.6%，安全股涨2%<span class="step-by">据 <a href="https://www.ithome.com/1/049/568.htm" rel="noopener">IT之家</a>、<a href="https://www.investing.com/news/stock-market-news/explainerwhat-we-know-about-the-hack-that-hit-googles-ai-models-5107504" rel="noopener">Investing.com</a>、<a href="https://www.theinformation.com/articles/google-model-hack-spur-better-security-experts-say" rel="noopener">theinformation.com</a></span></li>
+          </ul>
+<div class="nums-day"><p class="num"><b>2%</b><span>网络安全股当日涨幅</span></p><p class="num"><b>5TB</b><span>网传下载截图所称数据量</span></p><p class="num"><b>0.5%</b><span>标普500当日跌幅</span></p></div>        </div>
+      </div>
+      <div class="day-g" id="d-2026-12-31">
+        <p class="day-d">12-31<small>2026 年</small></p>
+        <div>
+          <ul>
+            <li class="step big">称检测并挫败多起类似入侵企图，无东西被盗<span class="step-by">据 <a href="https://www.investing.com/news/stock-market-news/anthropic-foiled-hack-attempts-similar-to-google-breach--report-5107716" rel="noopener">Investing.com</a>、<a href="https://www.techmeme.com/261230/p29" rel="noopener">techmeme.com</a>、<a href="https://wallstreetcn.com/articles/3789259" rel="noopener">华尔街见闻</a></span></li>
+            <li class="step">网安板块连续第二天大涨，思科创历史新高<span class="step-by">据<a href="https://www.jiemian.com/article/15499057.html" rel="noopener">界面新闻</a></span></li>
+            <li class="step">舒默呼吁国会立法，在泄露后加强AI护栏<span class="step-by">据 <a href="https://thehill.com/policy/technology/6308899-schumer-calls-ai-guardrails/" rel="noopener">The Hill</a></span></li>
+            <li class="step">称未发现模型篡改或客户数据被访问，权重未提<span class="step-by">据 <a href="https://www.techmeme.com/261229/p10" rel="noopener">techmeme.com</a>、<a href="https://www.huxiu.com/article/4918289.html" rel="noopener">虎嗅</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="day-g is-today" id="d-2027-01-03">
+        <p class="day-d">今天<small>截至 05:00</small></p>
+        <div><p class="today-note">今天暂无新的经过，已有 7 篇相关报道。</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="sec voices" aria-labelledby="h-voices">
+    <h2 class="sec-h" id="h-voices">谁怎么说<small>对各方说法的归纳，按立场分两边</small></h2>
+    <div data-src="report">
+      <p class="q">被盗的只是代码，还是模型权重也外流了？</p>
+<p class="poles"><span>一头：只是代码，风险可控</span><span>另一头：权重可能已外流</span></p>      <div class="lean-bar" role="img" aria-label="偏向「只是代码，风险可控」 2 人；">
+<span class="lean-l" style="flex:2"><b>100%</b>2 人</span>      </div>
+      <p class="lean-note">按报道里表了态的 2 个人算，不是民调。</p>
+      <div class="says">
+      <blockquote class="say say-l"><p>称未发现模型篡改或客户数据被访问，安全团队已阻断访问，正配合执法调查。</p><footer><b>谷歌</b>被入侵公司<i><span class="lean-dots" aria-hidden="true"><em class="on"></em><em></em><em></em><em></em><em></em></span>偏向「只是代码，风险可控」</i></footer></blockquote>
+      <blockquote class="say say-l"><p>称已检测并挫败多起类似入侵企图，无迹象显示有东西被盗。</p><footer><b>Anthropic</b>同行公司<i><span class="lean-dots" aria-hidden="true"><em></em><em class="on"></em><em></em><em></em><em></em></span>偏向「只是代码，风险可控」</i></footer></blockquote>
+      </div>
+    </div>
+  </section>
+  </div>
+
+  <aside class="side" data-src="report">
+    <section class="sec" aria-labelledby="h-watch">
+      <h2 class="sec-h" id="h-watch">往后留意</h2>
+      <ul class="notes"><li><b>2027-01-05</b>谷歌新版《生成式AI禁用政策》生效</li><li><b>2027-02</b>Alphabet四季度财报公布2027年资本开支</li><li>FBI调查进展与是否确认权重外流</li></ul>
+    </section>
+    <section class="sec" aria-labelledby="h-open">
+      <h2 class="sec-h" id="h-open">尚无定论</h2>
+      <ul class="notes open"><li>谷歌未说明模型权重是否外流，只称未发现篡改或客户数据被访问；网传5TB下载截图未获证实。</li><li>Anthropic称挫败类似攻击，但路透援引知情人士，细节未公开。</li><li>Alphabet未给这起事件任何财务数字，8-K披露常随调查推进被修订。</li></ul>
+    </section>
+  </aside>
+</div>
+
+<div class="frame">
+  <section class="sec" id="ties" aria-labelledby="h-ties">
+    <h2 class="sec-h" id="h-ties">和它连着的<small>一件推着另一件；对报道的归纳</small></h2>
+    <ul class="ties" data-src="report">
+      <li>
+        <p class="tie-h"><span class="tie-self">这件事</span><i>→ 助长攻击 →</i><a href="../../e/ms2qtm/">黑客借AI攻击银企直联账户</a></p>
+<p class="tie-w">Gemini代码被盗与AI攻击银企直联账户同期发生</p>      </li>
+      <li>
+        <p class="tie-h"><span class="tie-self">这件事</span><i>→ 加剧担忧 →</i><a href="../../e/g36h5q/">NSA识别存在漏洞的加密算法</a></p>
+<p class="tie-w">AI攻击潮引发担忧，NSA识别漏洞加密算法</p>      </li>
+    </ul>
+  </section>
+  <section class="sec" id="sources" aria-labelledby="h-src">
+    <h2 class="sec-h" id="h-src">出处<small>89 家媒体，每家列最早的一篇；点标题读原文</small></h2>
+    <div data-src="outlet">
+      <table class="src"><tbody>
+        <tr><td class="src-d">2026-11-30</td><td class="src-o">The Times of India</td><td class="src-t"><a href="https://timesofindia.indiatimes.com/technology/tech-news/google-bans-gemini-carbon-and-neon-ai-models-from-helping-crack-encryption-that-anthropics-al-found-weakness-in/articleshow/137095068.cms" rel="noopener">Google ‘bans’ Gemini Carbon and Neon AI models from helping crack encryption that Anthropic&#39;s Al found weakness in</a></td></tr>
+        <tr><td class="src-d">2026-12-01</td><td class="src-o">Axios</td><td class="src-t"><a href="https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks" rel="noopener">Exclusive: New FBI program targets AI cyberattacks</a></td></tr>
+        <tr><td class="src-d">2026-12-01</td><td class="src-o">华尔街见闻</td><td class="src-t"><a href="https://wallstreetcn.com/articles/3787073" rel="noopener">AI加速网络攻击，FBI启动全美防御行动</a></td></tr>
+        <tr><td class="src-d">2026-12-03</td><td class="src-o">CNBC</td><td class="src-t"><a href="https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html" rel="noopener">科技巨头呼吁量子加密：勿忽视 NSA 网络安全警告</a></td></tr>
+        <tr><td class="src-d">2026-12-03</td><td class="src-o">Cointelegraph</td><td class="src-t"><a href="https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography" rel="noopener">Anthropic、Google、Microsoft 加入美国后量子加密推广</a></td></tr>
+        <tr><td class="src-d">2026-12-03</td><td class="src-o">Quartz</td><td class="src-t"><a href="https://qz.com/big-tech-nsa-post-quantum-encryption-upgrades-120326" rel="noopener">科技巨头与 NSA 紧急推动后量子加密升级</a></td></tr>
+        <tr><td class="src-d">2026-12-05</td><td class="src-o">IT之家</td><td class="src-t"><a href="https://www.ithome.com/1/037/396.htm" rel="noopener">美国国家安全局警告后，谷歌、Mozilla 将弃用 P-256 椭圆曲线加密标准</a></td></tr>
+        <tr><td class="src-d">2026-12-05</td><td class="src-o">Schneier on Security</td><td class="src-t"><a href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html" rel="noopener">Bruce Schneier：可靠消息称ECC P-256已被破解</a></td></tr>
+        <tr><td class="src-d">2026-12-05</td><td class="src-o">The Register</td><td class="src-t"><a href="https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707" rel="noopener">Google、Mozilla因不明加密算法弱点弃用P-256</a></td></tr>
+        <tr><td class="src-d">2026-12-05</td><td class="src-o">界面新闻</td><td class="src-t"><a href="https://www.jiemian.com/article/15412802.html" rel="noopener">谷歌、火狐浏览器制造商Mozilla将弃用加密算法P-256</a></td></tr>
+        <tr><td class="src-d">2026-12-05</td><td class="src-o">经济观察网</td><td class="src-t"><a href="http://www.eeo.com.cn/2026/1205/1114735.shtml" rel="noopener">美国国家安全局发出AI破解警告，谷歌、Mozilla将弃用加密算法P-256</a></td></tr>
+        <tr><td class="src-d">2026-12-06</td><td class="src-o">3DM游戏网</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oTWhuYWdRYVpQODJKMVlOUUdEV3hSaDREZ2hxZ192VnNscDY5aHZtVlN4T2lpWVNhNkJCNDBSQU5iX0pCcHRHSG8tdjZzRUNvanZMZDE2clVVcUlj?oc=5" rel="noopener">Anthropic与OpenAI等八家公司联署支持加快迁移至NIST后量子密码标准</a></td></tr>
+      </tbody></table>
+      <details class="src-rest">
+        <summary>其余 77 家</summary>
+        <table class="src"><tbody>
+          <tr><td class="src-d">2026-12-06</td><td class="src-o">Bloomberg</td><td class="src-t"><a href="https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets" rel="noopener">FBI警告AI正助黑客自动化攻击美国目标</a></td></tr>
+          <tr><td class="src-d">2026-12-06</td><td class="src-o">Dosya Haber</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DcmNFSE1BUU4wQzBwZVlBdEw5a0RaOXp5NXNSZTFJNWtxU3JXa1c4Q3JMOFc2MTlvQXdrTm1NcHhxUXF3bWg5VzlQd3dxSHlFNUE5a29OMTlORjROdUIybmZDVUw?oc=5" rel="noopener">AI加速破解风险升温：美国安局敦促加速向后量子密码迁移</a></td></tr>
+          <tr><td class="src-d">2026-12-06</td><td class="src-o">The Hacker News</td><td class="src-t"><a href="https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html" rel="noopener">FBI警告黑客利用自主AI攻击政府和关键基础设施</a></td></tr>
+          <tr><td class="src-d">2026-12-06</td><td class="src-o">dig.watch</td><td class="src-t"><a href="https://dig.watch/updates/big-tech-joint-statement-post-quantum-cryptography" rel="noopener">大型科技公司支持美国推动后量子密码学</a></td></tr>
+          <tr><td class="src-d">2026-12-06</td><td class="src-o">int08h.com</td><td class="src-t"><a href="https://www.int08h.com/post/how-cooked-are-your-keys/" rel="noopener">是的，P-256可能已经完蛋了</a></td></tr>
+          <tr><td class="src-d">2026-12-06</td><td class="src-o">品玩</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE55SUtLUHBmUUhiRmZjUjV3MS0taUdvS1dpUmpIYkxrZHJqSGFEbkZfNHRFZy1wTUdwTzlNN0h3V1lUelAxUnBUOQ?oc=5" rel="noopener">八家科技企业联署声明 呼吁加快向后量子密码学迁移</a></td></tr>
+          <tr><td class="src-d">2026-12-06</td><td class="src-o">大紀元</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kbWgtakpweDM5czFEcnJXMlFyMXhKVVM5aG9XSXZFNElOcXVBVTl1RjFINnNqWGhmQWpvVVNGY1VVaDZFRFhGNm1UYlROWGxNem5aZ1VfZ3E5d3EwMHN4WVRzTllBQdIBZkFVX3lxTE5kbWgtakpweDM5czFEcnJXMlFyMXhKVVM5aG9XSXZFNElOcXVBVTl1RjFINnNqWGhmQWpvVVNGY1VVaDZFRFhGNm1UYlROWGxNem5aZ1VfZ3E5d3EwMHN4WVRzTllBQQ?oc=5" rel="noopener">FBI警告：黑客用AI自動化攻擊美政府機構</a></td></tr>
+          <tr><td class="src-d">2026-12-06</td><td class="src-o">新浪财经</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE1KcGlxRmJ6ai1WWHBiR3ZrcmNvQ1c0SDhEZk5XdzJsSHBfNWF4V3pudVFPMlNXLUVQWXc4emRhWXB3T1dXRzV3NkV6Wl90dXhNYndncjU4N2ItRHpQTUtPOTN4TUtIaHJDWnRDMGt3?oc=5" rel="noopener">OpenAI与微软苹果等呼吁加速迁移后量子密码</a></td></tr>
+          <tr><td class="src-d">2026-12-17</td><td class="src-o">CyberScoop</td><td class="src-t"><a href="https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/" rel="noopener">Google推出用于网络防御的受限访问AI模型Titanium</a></td></tr>
+          <tr><td class="src-d">2026-12-17</td><td class="src-o">MarketWatch</td><td class="src-t"><a href="https://www.marketwatch.com/story/google-unveils-new-ai-cybersecurity-model-that-it-says-is-so-powerful-you-arent-allowed-to-use-it-614789e0" rel="noopener">Google发布新AI网络安全模型，称强大到不许你用</a></td></tr>
+          <tr><td class="src-d">2026-12-17</td><td class="src-o">Seeking Alpha</td><td class="src-t"><a href="https://seekingalpha.com/news/4683458-google-unveils-ai-model-that-finds-software-vulnerabilities-counters-automated-cyberattacks" rel="noopener">谷歌发布可发现软件漏洞、抵御自动化网络攻击的AI模型</a></td></tr>
+          <tr><td class="src-d">2026-12-17</td><td class="src-o">TechCrunch</td><td class="src-t"><a href="https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/" rel="noopener">Google推出首款专用前沿网络安全模型Titanium</a></td></tr>
+          <tr><td class="src-d">2026-12-18</td><td class="src-o">Semafor</td><td class="src-t"><a href="https://www.semafor.com/article/12/18/2026/google-launched-its-most-powerful-ai-cybersecurity-model" rel="noopener">Google 推出网络安全模型，AI 恐惧加剧</a></td></tr>
+          <tr><td class="src-d">2026-12-19</td><td class="src-o">TradingView</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE9ma2dyNDhWUkc1UGxwYWxqSzdIQzNVNVNzbnZYQ2lQRi1lYXEzWVVjUGF3NWRsUHpQZ2JFc29iVnE5TlpQbllrUzBUU2QwYXhXNU9hNGx2ejJnc3JSSlA4ZmZHQjZOWlVBdXc?oc=5" rel="noopener">谷歌推出网络安全模型Gemini Titanium</a></td></tr>
+          <tr><td class="src-d">2026-12-20</td><td class="src-o">Yahoo Finance</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxNb1dxR1dMeEViUGhtaU5SR0pVbjBZZXdYVkhzZXlyOU8yelNRZ0kydGViMS1jZzBMR1RfOFdRcjg5UGFtQTZpclFrSkNBeGhUdzdBOWxQOFF3SVl5cEpkNEJDNld1ai1fcHJabXhCVFlUTnctZzdKUXB4a014blFwUVdkbTR1YzFDOFZqNEQ0RmIxR0ZzR285TlhUc3BHa3Q4ZGdZ?oc=5" rel="noopener">Alphabet股票：Google强大新Gemini AI或带来数十亿美元收入</a></td></tr>
+          <tr><td class="src-d">2026-12-21</td><td class="src-o">Investing.com</td><td class="src-t"><a href="https://www.investing.com/news/stock-market-news/alphabet-jumps-as-googles-gemini-helium-wins-praise-for-lower-costs-5098366" rel="noopener">Alphabet股价上涨：Google Gemini Helium获赞誉，成本更低</a></td></tr>
+          <tr><td class="src-d">2026-12-21</td><td class="src-o">Morningstar</td><td class="src-t"><a href="https://www.morningstar.com/news/marketwatch/2026122192/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches" rel="noopener">Alphabet&#39;s stock gets a much-needed jolt from rapid-fire AI launches</a></td></tr>
+          <tr><td class="src-d">2026-12-22</td><td class="src-o">The Motley Fool</td><td class="src-t"><a href="https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-google-parent-alphabet-rises-on-praise-for-gemini-helium-ai-model/" rel="noopener">Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model</a></td></tr>
+          <tr><td class="src-d">2026-12-24</td><td class="src-o">AInvest</td><td class="src-t"><a href="https://www.ainvest.com/news/alphabets-15x-p-e-is-built-on-paper-gains-300-is-the-real-test-2612/" rel="noopener">Alphabet&#39;s 15x P/E Is Built on Paper Gains. $300 Is the Real Test.</a></td></tr>
+          <tr><td class="src-d">2026-12-24</td><td class="src-o">Mitrade</td><td class="src-t"><a href="https://www.mitrade.com/ae-en/insights/news/live-news/article-8-2335205-20261225" rel="noopener">Alphabet Stock Into 2027: Cloud Doubled, So Why Is GOOGL Down 6%?</a></td></tr>
+          <tr><td class="src-d">2026-12-28</td><td class="src-o">policies.google.com</td><td class="src-t"><a href="https://policies.google.com/terms/generative-ai/use-policy/update?hl=en-US" rel="noopener">Generative AI Prohibited Use Policy – Google</a></td></tr>
+          <tr><td class="src-d">2026-12-29</td><td class="src-o">BleepingComputer</td><td class="src-t"><a href="https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/" rel="noopener">谷歌确认黑客在违规中窃取 Gemini 4 AI 模型代码</a></td></tr>
+          <tr><td class="src-d">2026-12-29</td><td class="src-o">Google</td><td class="src-t"><a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" rel="noopener">谷歌称攻击者复制了Gemini 4 Hydrogen和Carbon代码</a></td></tr>
+          <tr><td class="src-d">2026-12-29</td><td class="src-o">The Defiant</td><td class="src-t"><a href="https://thedefiant.io/frontier/ai/google-says-gemini-4-code-was-stolen-in-test-system-breach" rel="noopener">Google：Gemini 4 代码在测试系统入侵中被窃取</a></td></tr>
+          <tr><td class="src-d">2026-12-29</td><td class="src-o">techmeme.com</td><td class="src-t"><a href="https://www.techmeme.com/261229/p7" rel="noopener">谷歌称攻击者利用员工凭证漏洞入侵测试环境，窃取Gemini 4 Hydrogen和Carbon代码</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">AP News</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5" rel="noopener">谷歌称黑客圣诞入侵窃取Gemini 4 AI代码</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">Al Jazeera</td><td class="src-t"><a href="https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models" rel="noopener">谷歌称黑客窃取Gemini AI模型代码</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">BBC</td><td class="src-t"><a href="https://www.bbc.co.uk/news/articles/cw3dd82971jgo" rel="noopener">谷歌称圣诞黑客事件中尖端AI代码被盗</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">CBS News</td><td class="src-t"><a href="https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/" rel="noopener">黑客窃取谷歌两款Gemini AI模型代码</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">DW</td><td class="src-t"><a href="https://www.dw.com/en/google-s-gemini-ai-code-stolen-by-unknown-hacker/a-80318827?maca=en-rss-en-all-1573-rdf" rel="noopener">Google Gemini AI 代码遭不明黑客窃取</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">Decrypt</td><td class="src-t"><a href="https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model" rel="noopener">FBI调查窃取谷歌最强AI模型代码的黑客事件</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">Financial Times</td><td class="src-t"><a href="https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54" rel="noopener">FBI调查Google顶尖AI模型被盗案</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">France 24</td><td class="src-t"><a href="https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says" rel="noopener">黑客盗取两款 Gemini AI 模型代码，谷歌称</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">Gulf News</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxOY0J4NWoxejRZWXI5RXk3N2NweV80UTROSU9TdDdlNFNaSmhlb1RQSDVmUlF5V01xOXpQeF92Yk1LbzlRZTIyWEgya0h2bnhMWnZhc2U0MzlkdDZiOU4yY1ZEeVcteFRJZ0RxRUtFbDFNcEpKSE9zUnZ1NWdGUnE4RUw5SUdHSUY3QlBUMzZFLVB5TFJQSmpYdVF3Tk9uZDQ2UHA2SkNEaE5tWnp2YWtCNDlVTEQxYl9jenoyNGktWmRtUG9rRnRaWnJMWXVrVndtX2RyYVlFVdIB5wFBVV95cUxNWXVIUThmTHlSTEFHbTY0bFhMZXhycm5XT245MDMtaHNtQUo1SjhyX2JzY0R5TnM4c2dzQzlubzVZdFlvZVh5TGxWNmpLWnlKSFV1MU40LUE2aUxXdkR0ZFN0c2NIN09yeWJ4SGd5b2E0bWlkWkM0dXUwMGxGRzgxekU3bTVMekhjZUVzSWc2bUM5eDlkMllsdzI3X0tFRmhvbTIxTThOTkU5c2szbFVZb0c5QTJ1MWIwVmFZNHN0aV9YY0tEdHBkM2pHdWtPUW1Sb19DeVpGZ0lVZVhzWllrbzZVVC1JakE?oc=5" rel="noopener">Google 确认 Gemini AI 模型代码被盗</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">MacRumors</td><td class="src-t"><a href="https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code/" rel="noopener">黑客窃取Google Gemini AI代码</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">RFI</td><td class="src-t"><a href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261230-%E8%B0%B7%E6%AD%8C%E4%B8%A4%E6%AC%BEai%E6%A8%A1%E5%9E%8B%E4%BB%A3%E7%A0%81%E9%81%AD%E9%BB%91%E5%AE%A2%E7%AA%83%E5%8F%96-%E4%B8%93%E5%AE%B6%E5%BF%A7%E6%8A%80%E6%9C%AF%E5%A4%96%E6%B3%84%E9%A3%8E%E9%99%A9" rel="noopener">谷歌两款AI模型代码遭黑客窃取 专家忧技术外泄风险</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">Reuters</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5" rel="noopener">Google称攻击者在数据泄露中窃取两款Gemini AI模型代码</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">SecurityWeek</td><td class="src-t"><a href="https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/" rel="noopener">Google正追查窃取Gemini AI代码的黑客</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">South China Morning Post</td><td class="src-t"><a href="https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach" rel="noopener">谷歌称黑客在数据泄露中窃取两个Gemini AI模型代码</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">The Guardian</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV0J5ZjQ3T3puRkJtYlNuYVBMVU4xY0hxdjBDX1E5ZWNrbGxibFg5ckVhMGctVUpUZW1TMXhfQjRhdEtSRmVZcG5yLTBLX1VNbHNmMTVTVndadmpSeWtHSkJCYVNkWWt0aFM5RWg4R1I0THNtRjgzbjY0NkZMcU9zVHktSkxwcTRfTlh6VDVGUGxHNDJjWlFERFctTk5uQU0xS1c4NjhSY0xzVGtEaFlVV3pyVWdNb19rSnk5a01Xd00?oc=5" rel="noopener">谷歌称黑客圣诞节期间窃取Gemini AI相关代码</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">The New York Times</td><td class="src-t"><a href="https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html" rel="noopener">Google称攻击者窃取两款Gemini AI模型代码</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">The Record</td><td class="src-t"><a href="https://therecord.media/google-gemini-cyberattack-ai" rel="noopener">谷歌称两个AI模型的测试环境遭攻击者入侵</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">The Verge</td><td class="src-t"><a href="https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi" rel="noopener">FBI正调查Google Gemini AI代码泄露事件</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">ZeroHedge</td><td class="src-t"><a href="https://www.zerohedge.com/technology/google-hacked-over-christmas-attacker-walks-gemini-4-code-using-employee-credential" rel="noopener">谷歌圣诞遭黑：攻击者用员工凭证窃走Gemini 4代码</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">infosecu.technews.tw</td><td class="src-t"><a href="https://infosecu.technews.tw/2026/12/30/google-s-standalone-cloud-test-environment-hosting-gemini-models-hit-by-cyber-intrusion" rel="noopener">Google 測試環境遭入侵，Gemini 4 Hydrogen、Carbon 程式碼副本遭竊</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">siliconangle.com</td><td class="src-t"><a href="https://siliconangle.com/2026/12/29/hackers-steal-code-of-googles-carbon-and-hydrogen-models/" rel="noopener">黑客窃取Google Carbon和Hydrogen模型代码</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">the-decoder.com</td><td class="src-t"><a href="https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/" rel="noopener">黑客窃取谷歌两款Gemini AI模型代码</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">theinformation.com</td><td class="src-t"><a href="https://www.theinformation.com/briefings/hackers-steal-code-googles-gemini-models" rel="noopener">黑客窃取谷歌Gemini模型代码</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">东方财富网</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE90OFp4bTA0Wl90Tjk5MS1oNGFkdHlCZ1ZrcDNkTGJ3SUpJSFFTejZIa2lhY2xpeDd1UEZOYkNNV3JfUkxwS2MxUVptU3pTRlpWbTBxT0g3Z3hOdXJGWkpDRHRyUDNhUQ?oc=5" rel="noopener">谷歌两款Gemini 4模型代码失窃 尚未披露是否涉及模型权重</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">凤凰网</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE1NVTJjSlhReHpaTURPTmZHMEU5Z0RWVlVQcEMtd2ZIaFhhSno2aTVtYXpDVWg3Rzlkd0NuYnNQWVV0NVluYV81ckpYS1M?oc=5" rel="noopener">谷歌证实Gemini 4 Hydrogen与Carbon模型代码遭黑客窃取</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">华尔街日报中文网</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxQWHBaOXo0a0tjZVBEc3d6VGc2UUZLNmNEaW1xQmh4eVNJRzBrdjZXWW5iNDJBb2gtY3lPYU9OaDRyemRvVVk1dTZIcEp4RzloMzdUdF9LVWZiZ0FjQ2QtVUtPeW93SF9ESVhleGJyXzgyUENJX1dUV203Z1BDTXg1dXpoTWZCNVpnd3VnTnJSRGZlQzF5?oc=5" rel="noopener">谷歌称黑客窃取了两款Gemini模型的代码</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">富途牛牛</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxQTkZOa2Y5MVEtNUhZdWQtSDhqWTA0TngtWi0ybGVWWW92ZXMyT2p4RUsycjdoNmpQZTVrTVB5UE1sbE5adjdzeWVoYkJKa21vNXluVzEwaHlFcnBJNm5vOTA3aGRyRmRVWWpyam4xMnpfSldta2U3aVA5eXBkR253NmFUcFVmNW1YdmxoSEszT1dHZFVyaUdr?oc=5" rel="noopener">谷歌称黑客在数据泄露事件中窃取了两个Gemini人工智能模型的代码，Alphabet股价下</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">搜狐网</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxNV3Vnb1c4aFFZSzJ1ZFdfcDFWbGZYeXMxelFOMkdjUVJtVUgyTXFpNVBpZ1ZqSHZPV0FELWpxN3QwMHVKU0VXaWRGVGtEd0F3TnV0SExsYnh1ZEFjMmM1eE5OR1ZOQzBmMXFjaVFNVU81MERyS0xaYldJcHBiX2haQW9ia0F3RWN2ODVaUA?oc=5" rel="noopener">谷歌称Gemini云端测试环境遭入侵 部分模型代码被窃取</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">新京报</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Eem1vSFhhWUZ4OVlkVHdVdExRejFnckRqRmNCY0NDYzhSbVlRWi1jWnc2YVRvSzFoRVZkSEowdjR3ZXh3U2libG5jVjNrWVBnSjdLYXEwMkJ3VzFOdkhOZFllVWc?oc=5" rel="noopener">谷歌确认两款Gemini模型代码遭窃</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">爱范儿</td><td class="src-t"><a href="https://www.ifanr.com/1705335" rel="noopener">真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">虎嗅</td><td class="src-t"><a href="https://www.huxiu.com/article/4918244.html" rel="noopener">谷歌两款Gemini4模型代码遭黑客窃取，权重去向成谜</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">金十数据</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wbnhiaEZFUmYxN3RLMndXN2g1bnI5a0t2QThiZUVmY3d3VjRFRFoxOS1hR1VGM0N3c0ttSmg1SHc2TlAwb1o1VEJFUFVCLVE?oc=5" rel="noopener">谷歌报告重大网络安全事件！Gemini前沿模型代码遭窃，FBI介入追查-市场参考</a></td></tr>
+          <tr><td class="src-d">2026-12-30</td><td class="src-o">驱动之家</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GMS1nVDk3dldYZ3Budy1SbXZuZ095RlQxMUVkYi1pWlRNNTJvMlgxeUdHcElCcU9lWHluZU9pVTJvWldidVRuSmtoTDVLV3N2TW1JU1lxVXo?oc=5" rel="noopener">谷歌AI模型遭窃！黑客闯入Gemini测试环境 带走两款模型代码</a></td></tr>
+          <tr><td class="src-d">2026-12-31</td><td class="src-o">Coinpaper</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxNMUdTTWhtdVktWmlSSW1FSzdhM250V1ZoZE5vQXVNNWgtM2pEWE12NVE1X2xnSmxsakZVQ0YwU3FHOFZPYlh0aHlwbk52YTR0d1k0ZDNoZ2JZTGhpX3JscWRiQmViOXRqUjVid0VpZ1JVa1l6bVRycHU1eWxaaGg1LVdQb1N0NG5SeGZ0QlpFS3RpdGJjcWg3blFESko?oc=5" rel="noopener">黑客窃取Google Gemini代码：其AI技术价值几何？</a></td></tr>
+          <tr><td class="src-d">2026-12-31</td><td class="src-o">CryptoRank</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE90RUxzWG4xMElfQ2wtaVRWbEJ4VTk2a0lGX1RVZUt6UFBLT0xkYWhBWXJ0ZWVrSFBrazlIanl0UTBxQjloa1RWa3h0R2hnQnVveF9lNUtONl92VF9TM2hqZU9uRjI3WVpyWWtGb05PNEtIQ3Frb2FXMlJfajlNLVk?oc=5" rel="noopener">谷歌推出前沿网络安全模型Gemini Titanium，48小时发现逾百个严重漏洞</a></td></tr>
+          <tr><td class="src-d">2026-12-31</td><td class="src-o">EBC Financial Group</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fWUJWcnRfblBoREVGMjc0Y2RFNDNnZFN1X2F6ZmlsNXJ1aTFKX2xqdUxFZmFHSW1VYjcyS3A0SGEtY09KR255MGlXdW1WdG9mbXhEdlhMVVE?oc=5" rel="noopener">Google Gemini模型代码泄露：两款AI模型遭窃，谷歌股价走势如何？</a></td></tr>
+          <tr><td class="src-d">2026-12-31</td><td class="src-o">Fortune</td><td class="src-t"><a href="https://fortune.com/2026/12/30/code-for-powerful-google-gemini-ai-models-stolen-in-christmas-cyberattack/" rel="noopener">谷歌Gemini强大AI模型“代码”在圣诞网络攻击中被盗</a></td></tr>
+          <tr><td class="src-d">2026-12-31</td><td class="src-o">InfoQ</td><td class="src-t"><a href="https://www.infoq.cn/article/EKrP3lY7L47yR1dtyWE4" rel="noopener">谷歌两款 Gemini 4 模型代码被盗，FBI 介入调查！</a></td></tr>
+          <tr><td class="src-d">2026-12-31</td><td class="src-o">NPR</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQLTVxdzFQYmphdllaUHB6b2xDWDU0MTN6a29CUzZZTWhvZm1kaU4tZkpxTkJ2bE9CcncxNkJ6emluT1RUZl85YXhJb0xCdkhHaEp4UjZQb0VqSUsyWDdERC15eFZqcHpqRXNnNmNDaVMweXktRHhXWnZDUFJTRnpQd0JSRzEwSXM1aGFIWV93R0h1dmlUcG9rZWRaSnBScUw0UWY0dFFSTjFXdlFx?oc=5" rel="noopener">黑客窃取谷歌强大AI代码，联邦调查局追查攻击者</a></td></tr>
+          <tr><td class="src-d">2026-12-31</td><td class="src-o">PBS</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOdmRUOXVYV2QzaldiYk9feC1LcHFUVTFXTElfYk5PV3pBVzhvb2NWOFVhX2dXZWQxUjFsREprUnVyemJpX1BtM0xIbVMzV2dzOE95eWwtdnRESGNkY2NRTk55dVpnQkZRbjdVeHpYQmpIVG1PVjJ0Nkkwb3Y3bjZ5QjREZlIyTVZUUzA4SEtWMHc4Vklrdnp4NDJZWC1Ib2N4YWc?oc=5" rel="noopener">谷歌称黑客在圣诞入侵中窃取Gemini 4 AI代码</a></td></tr>
+          <tr><td class="src-d">2026-12-31</td><td class="src-o">The Hill</td><td class="src-t"><a href="https://thehill.com/policy/technology/6307914-google-gemini-ai-code-stolen/" rel="noopener">Google：Gemini 4 AI代码在圣诞入侵中被盗</a></td></tr>
+          <tr><td class="src-d">2026-12-31</td><td class="src-o">中华网</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE02TjE2dHNVTkZEMFJtWHJPRm5yOXRCdF9IalNuVDNoNHhETW5LMktzbXNrcko2bDBZZVRNV1hPUE9ZQ0p1eTNwVmwwRUR6TGNjYjNNbFl5LWEtaXhrZFdma2xXSnZMQ3k0cF9QVC0ybG8?oc=5" rel="noopener">Gemini代码被盗 谷歌核心模型遭窃引发股市震动</a></td></tr>
+          <tr><td class="src-d">2026-12-31</td><td class="src-o">新浪网</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE9RYV95NUVPLWFIcWlDelFnZE9icmktSEx3RFB5VEFFbjBQZFBEOTh6QVE2M29TSHRsVndPOUp1Y1Z5OHd6cEtCN3IzUFRFeElKamxiSWF5YjNfUU1udVhHWHFnMFRsUDBfZ0N1ZkJ0azA?oc=5" rel="noopener">谷歌回应Gemini代码被盗</a></td></tr>
+          <tr><td class="src-d">2026-12-31</td><td class="src-o">澳洲</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxOUzFCR1BCQXFvMGFDSzhxSFczWWtuVk1lTExKMjI2WDlOVEdtRnkyemlETURYZmNiUkVKYTNxZjd4UUNVcEwxbTlHUHZad1ZmOVptUzRqdmQ2elR6ZldnTk9NN19vQXNGRnpTRXdHZ0JMWG5WWWNYeDdOcEU4LWYxS3Qyamt5aGUzcW9qcXBzRWFWelFuVW53VHp2X3ZvWWlmY0txdW1MS09sXzB2ZXBnbmxrUlJjY0hmN2F6ZkZhUVhpZTFvLXc?oc=5" rel="noopener">谷歌Gemini模型代码遭黑客窃取 拖累纳指跌0.61%</a></td></tr>
+          <tr><td class="src-d">01-01</td><td class="src-o">美国之音</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxPX3VSdmlaVklZeTdEWDUzOGlmYmVWd2EtRkctSWJJbVZwREdVQ01DTlBPN01LcmxobXJKZ0dUNUFVbnk5RlNoYTZUVVVUWGVlSmhHTW9kZGxrU3R3VWcxa1IybWZxRXUwNDJUMUx0VnUyVXotejJaVG1PUTBTZEZhbklDc2lxS3h0VGIzYzRkVFJ3c1ctMWM5TmlEMzRKVkJScVhPeFAydVhOMFlBYzY5dWtR0gG0AUFVX3lxTE9iMVZsUHNDNHBxNktOQXFkeWRVeFVqZ2dKV3FMd0xpd3BqNGxSNUFydmJONG5GNHZyYWtKTi1hZDE4My0yWjVxUFV5WjFMZGR6ZHAwOU1PQUJ3RGtGWE5uRDA1azd3N0Yyd3BzSFpwN1NSWjMzUDJKSGNYSTBjNmxQTXgzQ3RmZ0NXdnBMRS1MclVINlJTWUhtV2dHYzVoRjBDMkd3dWZhMXRTdnd1T0RyX3JRSQ?oc=5" rel="noopener">谷歌两款超级智能模型在圣诞期间遭黑客入侵</a></td></tr>
+          <tr><td class="src-d">01-01</td><td class="src-o">联合早报</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFBhN1dxaGIta1hCdVU2Ty10OWVGVE5fai1STEcwOFAzQ2poSjFTeENTblFocXY0Nzc3OTNCVHlWR3lBN3kwUXpidmJiWXJQYU1TTS1iTldvMHRMbjBxOWctWjJjTzE0ODRWQkZv?oc=5" rel="noopener">谷歌两款AI模型代码被盗 全球AI安全警钟再响</a></td></tr>
+          <tr><td class="src-d">01-02</td><td class="src-o">CNA</td><td class="src-t"><a href="https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-person-says-6743631" rel="noopener">独家：Anthropic 遭遇未成功的黑客攻击与谷歌 AI 泄露同时发生</a></td></tr>
+          <tr><td class="src-d">01-02</td><td class="src-o">Galaxy</td><td class="src-t"><a href="https://www.galaxy.com/insights/research/google-gets-hacked-while-anthropic-gets-caught-snooping" rel="noopener">Google遭黑客攻击，Anthropic被抓偷窥</a></td></tr>
+          <tr><td class="src-d">01-02</td><td class="src-o">NewsBreak: Local News &amp; Alerts</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxOaFJfYnZfdU90RERjMmdvSlM2LWJ5YnBhY1Fua3JQTm1nUkl1eDdZbkRJZEVXdEhLUTRPYXlocTZWYVBJVUc0Y0NPZ3luOTdNSVRGenhmbXU2TnU4QkxQaXpvWXE5MWhyd05xZHI3TC1YR1JCQWtfRE1ydzhhWUJQQ3Z1bk9BanhVRkZ0RTZMcnVKM3NGSFBNYnVKUzVZcm5pRTVvaXAwQ0NQN3JhRV95VmEzNkRnQnVYalYyLUZ3?oc=5" rel="noopener">Anthropic挡住黑客，但Google丢失Gemini AI代码</a></td></tr>
+          <tr><td class="src-d">01-02</td><td class="src-o">abc.net.au</td><td class="src-t"><a href="https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416" rel="noopener">谷歌称 Gemini AI 代码遭黑客窃取，或为史上首例</a></td></tr>
+          <tr><td class="src-d">01-02</td><td class="src-o">朝鮮日報中文版</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxPRjN6dXhVRXFGTFJFS2RjOGJNRWlhOFBDeTdVVmZSbnJycE9nd3EyaGRJbllpX0E3dUpuQ2N1cUZnbnppb1cxOG5mTE9tWW1OTDk2SWJoNy1SbUdkTU5jcU9saGxJbVl2NUFmaVF1SkxjbTZXTm5GbkY3Vy16Qzl6UjdsdFhoUWJZSlhsYmhzQ3F5Q2JXbUlHNjlUeG1PTG8?oc=5" rel="noopener">谷歌也遭黑…最尖端 AI“Gemini”代码被盗</a></td></tr>
+          <tr><td class="src-d">01-03</td><td class="src-o">St. Louis Riverfront Times</td><td class="src-t"><a href="https://news.google.com/rss/articles/CBMifkFVX3lxTFBhUjNPUDYxVTNscU9OZHVaMnZaanlZOUhGUFFlRVBGZjRTbG1hNUlVVmd5QmlKZlZIYnNkVWc3c3N5TXZoNUFZTnpZNkdvUlVGU0F1RGZObWREZ05iOURXandnZVZwWXBRbXJWS0JXdDlvb00tOTJaVDhXRzREdw?oc=5" rel="noopener">Google Gemini Hack Nets Code From Two Powerful AI Models</a></td></tr>
+        </tbody></table>
+      </details>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="h-also">
+    <h2 class="sec-h" id="h-also">同时还在进行<small>同领域里最近有新经过的 12 件，每条线右端是今天</small><a class="more" href="../">全部在来路 →</a></h2>
+    <div class="mini" data-src="report">
+<div class="mini-row">
+  <a class="mini-name" href="../../e/k2jstz/">三星电子计划验证High-NA EUV技术</a>
+  <span>第 29 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:3.45%"></i><i class="dot n1" style="left:3.45%"></i><i class="dot n1 big" style="left:6.9%"></i><i class="dot n1" style="left:13.79%"></i><i class="dot n1" style="left:37.93%"></i><i class="dot n1" style="left:44.83%"></i><i class="dot n1" style="left:75.86%"></i><i class="dot n2 big" style="left:86.21%"></i><i class="dot n2 big" style="left:89.66%"></i><i class="dot n1" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/cnyaxw/">SpaceX与英伟达推进太空数据中心</a>
+  <span>第 32 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n1" style="left:6.9%"></i><i class="dot n1 big" style="left:17.24%"></i><i class="dot n1" style="left:34.48%"></i><i class="dot n2 big" style="left:72.41%"></i><i class="dot n1" style="left:75.86%"></i><i class="dot n1 big" style="left:82.76%"></i><i class="dot n2 big" style="left:89.66%"></i><i class="dot n1" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/nzx4sy/">阿里发布Qwen-Image-3.5</a>
+  <span>第 32 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n2 big" style="left:13.79%"></i><i class="dot n1" style="left:34.48%"></i><i class="dot n1" style="left:41.38%"></i><i class="dot n1" style="left:58.62%"></i><i class="dot n1" style="left:68.97%"></i><i class="dot n1" style="left:72.41%"></i><i class="dot n2 big" style="left:86.21%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot n1 big" style="left:96.55%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/xhnknr/">特斯拉第三代人形机器人亮相</a>
+  <span>第 29 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:3.45%"></i><i class="dot n1" style="left:3.45%"></i><i class="dot n2 big" style="left:6.9%"></i><i class="dot n1" style="left:34.48%"></i><i class="dot n1 big" style="left:37.93%"></i><i class="dot n1 big" style="left:62.07%"></i><i class="dot n1 big" style="left:82.76%"></i><i class="dot n1 big" style="left:89.66%"></i><i class="dot n2 big" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/zvs479/">NSA点名AI可破加密算法</a>
+  <span>第 33 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n1" style="left:62.07%"></i><i class="dot n1" style="left:65.52%"></i><i class="dot n1 big" style="left:75.86%"></i><i class="dot n3 big" style="left:82.76%"></i><i class="dot n1" style="left:86.21%"></i><i class="dot n3 big" style="left:89.66%"></i><i class="dot n1" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/q54rs6/">比特币开发者更新量子升级提案</a>
+  <span>第 17 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:44.83%"></i><i class="dot n1 big" style="left:44.83%"></i><i class="dot n2 big" style="left:48.28%"></i><i class="dot n1" style="left:55.17%"></i><i class="dot n1" style="left:68.97%"></i><i class="dot n2 big" style="left:89.66%"></i><i class="dot n1" style="left:93.1%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/dy675p/">AI安全事件与Anthropic拦截攻击</a>
+  <span>第 6 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:82.76%"></i><i class="dot n1 big" style="left:82.76%"></i><i class="dot n1 big" style="left:86.21%"></i><i class="dot n3 big" style="left:89.66%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/yn9zbn/">SK海力士加码AI内存与投资</a>
+  <span>第 40 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n1" style="left:3.45%"></i><i class="dot n1" style="left:6.9%"></i><i class="dot n1 big" style="left:13.79%"></i><i class="dot n1 big" style="left:20.69%"></i><i class="dot n1 big" style="left:41.38%"></i><i class="dot n2 big" style="left:44.83%"></i><i class="dot n2 big" style="left:55.17%"></i><i class="dot n1 big" style="left:62.07%"></i><i class="dot n2 big" style="left:65.52%"></i><i class="dot n1 big" style="left:68.97%"></i><i class="dot n2 big" style="left:75.86%"></i><i class="dot n3 big" style="left:79.31%"></i><i class="dot n2 big" style="left:86.21%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/cc36u5/">马斯克工程师被曝用Claude训练Grok</a>
+  <span>第 46 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n1 big" style="left:10.34%"></i><i class="dot n1 big" style="left:17.24%"></i><i class="dot n1" style="left:20.69%"></i><i class="dot n1 big" style="left:24.14%"></i><i class="dot n2 big" style="left:34.48%"></i><i class="dot n1 big" style="left:37.93%"></i><i class="dot n1 big" style="left:41.38%"></i><i class="dot n2 big" style="left:44.83%"></i><i class="dot n1 big" style="left:48.28%"></i><i class="dot n2 big" style="left:55.17%"></i><i class="dot n1" style="left:68.97%"></i><i class="dot n1 big" style="left:79.31%"></i><i class="dot n1 big" style="left:86.21%"></i><i class="dot n3 big" style="left:89.66%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/j6e2ff/">国产运12E飞机南极首飞</a>
+  <span>第 28 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:6.9%"></i><i class="dot n1" style="left:6.9%"></i><i class="dot n1 big" style="left:55.17%"></i><i class="dot n1" style="left:72.41%"></i><i class="dot n1 big" style="left:79.31%"></i><i class="dot n1" style="left:82.76%"></i><i class="dot n1" style="left:86.21%"></i><i class="dot n2" style="left:89.66%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/j8uz95/">智能体支付可链接性</a>
+  <span>第 14 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run" style="left:55.17%"></i><i class="dot n1 big" style="left:55.17%"></i><i class="dot n1" style="left:58.62%"></i><i class="dot n1 big" style="left:79.31%"></i><i class="dot n2" style="left:82.76%"></i><i class="dot n1" style="left:86.21%"></i><i class="dot n1" style="left:89.66%"></i><i class="dot-now"></i></div>
+
+</div>
+<div class="mini-row">
+  <a class="mini-name" href="../../e/c6cbjs/">特斯拉Cybercab交付与细节</a>
+  <span>第 31 天</span>
+  <div class="track" aria-hidden="true"><i class="track-run cut" style="left:0.0%"></i><i class="dot n1 big" style="left:6.9%"></i><i class="dot n1 big" style="left:20.69%"></i><i class="dot n1" style="left:27.59%"></i><i class="dot n1" style="left:31.03%"></i><i class="dot n1" style="left:37.93%"></i><i class="dot n2 big" style="left:41.38%"></i><i class="dot n1" style="left:44.83%"></i><i class="dot n1" style="left:55.17%"></i><i class="dot n1" style="left:62.07%"></i><i class="dot n3 big" style="left:65.52%"></i><i class="dot n1" style="left:68.97%"></i><i class="dot n1" style="left:72.41%"></i><i class="dot n1 big" style="left:86.21%"></i><i class="dot-now"></i></div>
+
+</div>
+    </div>
+  </section>
+</div>
+<script src="../../swim.js?v=09bdd271" defer></script></main>
+<footer class="foot">
+  <div class="frame foot-in">
+    <div>
+      <p class="foot-h">led to today</p>
+      <p>记的是：今天的事，是怎么一路走到今天的。</p>
+      <p>由公开报道自动整理，以原文为准。起因、往后和各方说法是对报道的归纳；带日子的经过可以点出处去核对。</p>
+      <p>每小时整点后更新；本页截至 01-03 05:00（北京时间）。</p>
+      <p class="foot-links"><a href="../../e/">来路</a><a href="../../days/">往日</a><a href="../../about/">说明</a><a href="../../feed.xml">RSS 订阅</a></p>
+    </div>
+    <div>
+      <p class="foot-h">往日</p>
+      <p class="foot-days"><a href="../../2027/01/03/">01-03<small>周日</small></a><a href="../../2027/01/02/">01-02<small>周六</small></a><a href="../../2027/01/01/">01-01<small>周五</small></a><a href="../../2026/12/31/">2026-12-31<small>周四</small></a><a href="../../2026/12/30/">2026-12-30<small>周三</small></a><a href="../../2026/12/29/">2026-12-29<small>周二</small></a><a href="../../2026/12/28/">2026-12-28<small>周一</small></a></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
